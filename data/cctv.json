@@ -1,0 +1,12 @@
+{
+ "layer": "cctv",
+ "source": {
+  "name": "OpenCCTV / public camera directories",
+  "url": "https://osirisai.live"
+ },
+ "fetched_at": "2026-12-03T10:17:05Z",
+ "count": 0,
+ "items": [],
+ "status": "no_public_cameras",
+ "note": "Myanmar has CCTV networks (e.g. Yangon's traffic system at 154 junctions, run from a closed control centre), but zero cameras are published as public live streams. This layer is intentionally empty."
+}

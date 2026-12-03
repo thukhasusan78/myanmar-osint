@@ -1,0 +1,80 @@
+{
+ "layer": "markets",
+ "source": {
+  "name": "open.er-api.com + gold-api.com + Yahoo Finance",
+  "url": "https://open.er-api.com/v6/latest/USD"
+ },
+ "fetched_at": "2026-12-03T10:17:02Z",
+ "count": 4,
+ "items": [
+  {
+   "id": "markets:usd-mmk",
+   "layer": "markets",
+   "lat": null,
+   "lon": null,
+   "title": "USD/MMK reference rate 2100.778896",
+   "time": "Thu, 03 Dec 2026 00:02:31 +0000",
+   "severity": null,
+   "summary": "US dollar to Myanmar kyat, open.er-api.com reference rate. This is the reference rate; the street rate in Myanmar differs.",
+   "props": {
+    "pair": "USD/MMK",
+    "rate": 2100.778896,
+    "base": "USD",
+    "provider": "open.er-api.com",
+    "rate_kind": "reference (not street rate)"
+   }
+  },
+  {
+   "id": "markets:xau-usd",
+   "layer": "markets",
+   "lat": null,
+   "lon": null,
+   "title": "Gold (XAU) $3718.060059/oz",
+   "time": "2026-12-03T10:16:42Z",
+   "severity": null,
+   "summary": "Spot gold 3718.060059 USD per troy ounce (gold-api.com).",
+   "props": {
+    "pair": "XAU/USD",
+    "price": 3718.060059,
+    "unit": "USD per troy ounce",
+    "provider": "gold-api.com"
+   }
+  },
+  {
+   "id": "markets:bz",
+   "layer": "markets",
+   "lat": null,
+   "lon": null,
+   "title": "Brent crude $91.1/bbl",
+   "time": "2026-12-03T10:07:01Z",
+   "severity": null,
+   "summary": "Brent crude futures 91.1 USD/bbl (prev close 92.66).",
+   "props": {
+    "pair": "Brent crude/USD",
+    "price": 91.1,
+    "previous_close": 92.66,
+    "unit": "USD per barrel",
+    "provider": "Yahoo Finance chart API",
+    "symbol": "BZ=F"
+   }
+  },
+  {
+   "id": "markets:cl",
+   "layer": "markets",
+   "lat": null,
+   "lon": null,
+   "title": "WTI crude $85.69/bbl",
+   "time": "2026-12-03T10:07:02Z",
+   "severity": null,
+   "summary": "WTI crude futures 85.69 USD/bbl (prev close 86.99).",
+   "props": {
+    "pair": "WTI crude/USD",
+    "price": 85.69,
+    "previous_close": 86.99,
+    "unit": "USD per barrel",
+    "provider": "Yahoo Finance chart API",
+    "symbol": "CL=F"
+   }
+  }
+ ]
+}

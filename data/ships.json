@@ -1,0 +1,12 @@
+{
+ "layer": "ships",
+ "source": {
+  "name": "AISStream (aisstream.io)",
+  "url": "https://aisstream.io"
+ },
+ "fetched_at": "2026-12-03T10:17:05Z",
+ "count": 0,
+ "items": [],
+ "status": "not_configured",
+ "note": "No free no-key AIS API exists. Layer is ready: set AISSTREAM_API_KEY (free key from aisstream.io) and the AISStream websocket collector plugs in here. No ship positions are shown until then."
+}

@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MYANMAR OSINT — Live Monitor</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#05070B; --panel:rgba(10,15,20,.88); --hair:rgba(255,255,255,.08);
+    --gold:#D4AF37; --gold2:#C9A227; --cyan:#22D3EE; --grn:#00E676;
+    --red:#EF4444; --pink:#EC4899;
+    --txt:#F2F5F7; --sec:#8A94A6; --dim:#5A6472;
+    --info:#4da3ff; --watch:#ffd24d; --warning:#ff9f43; --critical:#EF4444;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --sans:"Inter",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  html,body{height:100%; background:var(--bg); color:var(--txt);
+    font-family:var(--sans); overflow:hidden}
+  /* ---- map: the entire viewport, edge to edge; all UI floats above it ---- */
+  #map{position:fixed; inset:0; z-index:0; background:var(--bg)}
+  .leaflet-container{font:inherit; background:var(--bg)}
+  .leaflet-control-attribution{background:rgba(5,7,11,.72)!important; color:var(--dim)!important;
+    font-family:var(--mono); font-size:9px; padding:1px 5px}
+  .leaflet-control-attribution a{color:var(--dim)!important}
+  .leaflet-bottom .leaflet-control{margin-bottom:56px}
+  .leaflet-right .leaflet-control{margin-right:12px}
+  .leaflet-control-scale-line{background:rgba(10,15,20,.72); color:var(--sec);
+    border:1px solid rgba(255,255,255,.28); border-top:none;
+    font-family:var(--mono); font-size:9px; backdrop-filter:blur(6px)}
+  /* ---- shared floating-panel chrome ---- */
+  .fpanel{background:var(--panel); border:1px solid var(--hair); border-radius:10px;
+    box-shadow:0 10px 34px rgba(0,0,0,.55); backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px)}
+  /* ---- top bar ---- */
+  #topbar{position:fixed; top:0; left:0; right:0; height:56px; z-index:1000;
+    display:flex; align-items:flex-start; gap:22px; padding:9px 16px 0;
+    background:linear-gradient(to bottom, rgba(5,7,11,.92), rgba(5,7,11,0));
+    pointer-events:none}
+  #topbar .wordmark{font-weight:800; font-size:17px; letter-spacing:.22em; color:var(--txt);
+    line-height:1.1; white-space:nowrap}
+  #topbar .wordmark b{color:var(--gold); font-weight:800}
+  #topbar .sub{font-family:var(--mono); font-size:8.5px; letter-spacing:.3em;
+    color:var(--dim); margin-top:3px; white-space:nowrap}
+  #topbar .spacer{flex:1}
+  .stat{text-align:right}
+  .stat .v{font-family:var(--mono); font-size:15px; font-weight:700; color:var(--cyan);
+    font-variant-numeric:tabular-nums; line-height:1.15}
+  .stat .v.grn{color:var(--grn)}
+  .stat .l{font-family:var(--mono); font-size:8.5px; letter-spacing:.22em; color:var(--dim)}
+  .stat .z{font-family:var(--mono); font-size:10px; color:var(--sec);
+    font-variant-numeric:tabular-nums}
+  .statusbox{display:flex; align-items:center; gap:7px; padding-top:3px;
+    font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--txt);
+    white-space:nowrap}
+  .livedot{width:8px; height:8px; border-radius:50%; background:var(--grn);
+    box-shadow:0 0 8px var(--grn); animation:pulse-dot 1.8s ease-in-out infinite}
+  @keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.35}}
+  /* ---- layers card ---- */
+  #layers-card{position:fixed; top:66px; left:12px; width:252px; z-index:1000;
+    max-height:calc(100dvh - 66px - 64px); display:flex; flex-direction:column; overflow:hidden}
+  #layers-head{display:flex; align-items:center; gap:8px; padding:10px 12px;
+    cursor:pointer; user-select:none; flex:0 0 auto}
+  #layers-head .t{font-family:var(--mono); font-size:11px; font-weight:700;
+    letter-spacing:.24em; color:var(--txt)}
+  #layers-head .tot{font-family:var(--mono); font-size:10px; color:var(--cyan);
+    font-variant-numeric:tabular-nums}
+  #layers-head .btns{margin-left:auto; display:flex; gap:5px}
+  .pillbtn{font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--sec);
+    background:rgba(255,255,255,.04); border:1px solid var(--hair); border-radius:20px;
+    padding:3px 9px; cursor:pointer}
+  .pillbtn:hover{color:var(--gold); border-color:rgba(212,175,55,.45)}
+  #layers-chev{width:8px; height:8px; flex:0 0 8px; margin-left:2px;
+    border-right:1.5px solid var(--sec); border-bottom:1.5px solid var(--sec);
+    transform:rotate(-135deg); transition:transform .18s}
+  #layers-card.collapsed #layers-chev{transform:rotate(45deg)}
+  #layers-card.collapsed #layers-body{display:none}
+  #layers-body{overflow-y:auto; padding:2px 8px 10px; scrollbar-width:thin}
+  .layer{padding:8px 6px 7px; border-top:1px solid rgba(255,255,255,.045);
+    cursor:pointer; user-select:none}
+  .layer:first-child{border-top:none}
+  .layer.off .nm, .layer.off .ct{opacity:.38}
+  .layer .r1{display:flex; align-items:center; gap:8px}
+  .pill{width:27px; height:15px; flex:0 0 27px; border-radius:20px; position:relative;
+    background:#232b38; border:1px solid var(--hair); transition:background .15s}
+  .pill .knob{position:absolute; top:2px; left:2px; width:9px; height:9px; border-radius:50%;
+    background:#aeb9c6; transition:left .15s, background .15s}
+  .layer:not(.off) .pill .knob{left:14px; background:#fff}
+  .layer .nm{font-family:var(--mono); font-size:11px; letter-spacing:.1em; color:var(--txt);
+    flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .layer .ct{font-family:var(--mono); font-size:12px; color:var(--cyan);
+    font-variant-numeric:tabular-nums}
+  .layer .r2{display:flex; align-items:center; gap:7px; margin-top:4px; padding-left:35px}
+  .layer .up{font-family:var(--mono); font-size:9px; color:var(--dim); letter-spacing:.04em}
+  .badge{font-family:var(--mono); font-size:8px; letter-spacing:.16em; padding:1.5px 6px;
+    border-radius:3px; border:1px solid var(--hair); color:var(--sec)}
+  .badge.live{color:var(--grn); border-color:rgba(0,230,118,.4)}
+  .badge.fallback{color:var(--warning); border-color:rgba(255,159,67,.4)}
+  .layer .note{font-size:10px; color:var(--gold2); margin-top:4px; padding-left:35px;
+    line-height:1.5}
+  #news-sec{border-top:1px solid rgba(255,255,255,.07); margin-top:4px; padding:9px 6px 2px}
+  #news-sec .nh{font-family:var(--mono); font-size:9.5px; letter-spacing:.22em;
+    color:var(--pink); margin-bottom:7px}
+  .newsitem{padding:6px 2px; border-top:1px solid rgba(255,255,255,.04);
+    font-size:11.5px; line-height:1.45}
+  .newsitem:first-of-type{border-top:none}
+  .newsitem a{color:var(--txt); text-decoration:none}
+  .newsitem a:hover{color:var(--pink)}
+  .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:9px; margin-top:2px}
+  #card-foot{font-size:9.5px; color:var(--dim); line-height:1.6;
+    padding:9px 6px 0; border-top:1px solid rgba(255,255,255,.045); margin-top:6px}
+  /* ---- marker dressing ---- */
+  .wxicon{background:rgba(10,15,20,.88); border:1px solid var(--hair); color:var(--txt);
+    border-radius:6px; font-family:var(--mono); font-size:11px; padding:2px 5px;
+    text-align:center; font-variant-numeric:tabular-nums; white-space:nowrap;
+    backdrop-filter:blur(4px)}
+  .wxicon small{display:block; color:var(--dim); font-size:8.5px; letter-spacing:.14em}
+  .planeicon{color:var(--cyan); font-size:15px; line-height:1;
+    text-shadow:0 0 6px rgba(34,211,238,.8), 0 0 3px #000}
+  .saticon{color:var(--grn); font-size:10px; line-height:1;
+    text-shadow:0 0 6px rgba(0,230,118,.8), 0 0 3px #000}
+  .qpulse{width:38px; height:38px; border-radius:50%; border:2px solid var(--red);
+    animation:qp 2s ease-out infinite}
+  @keyframes qp{0%{transform:scale(.28); opacity:.95}100%{transform:scale(1); opacity:0}}
+  /* ---- detail card ---- */
+  #detail{position:fixed; right:12px; bottom:62px; width:340px; z-index:1100;
+    max-height:calc(100dvh - 140px); overflow-y:auto; padding:14px 16px; display:none}
+  #detail h2{font-family:var(--mono); font-size:13px; font-weight:700; line-height:1.45;
+    color:var(--gold); margin-bottom:7px; padding-right:20px}
+  #detail .row{font-family:var(--mono); font-size:10px; letter-spacing:.05em;
+    color:var(--sec); margin-bottom:4px}
+  #detail .row b{color:var(--txt); font-weight:500}
+  #detail .sum{font-size:12px; line-height:1.6; margin:9px 0 4px; color:var(--txt)}
+  #detail table{width:100%; border-collapse:collapse; font-size:11px; margin-top:6px}
+  #detail td{border-top:1px solid rgba(255,255,255,.06); padding:4px 2px;
+    vertical-align:top; word-break:break-word}
+  #detail td.k{font-family:var(--mono); font-size:10px; color:var(--dim); width:38%}
+  #detail .x{position:absolute; top:9px; right:12px; cursor:pointer; color:var(--sec);
+    font-size:14px; line-height:1; padding:2px}
+  #detail .x:hover{color:var(--txt)}
+  .sev{display:inline-block; padding:1px 7px; border-radius:3px; font-family:var(--mono);
+    font-size:9px; letter-spacing:.14em; color:#04121a; font-weight:700}
+  /* ---- zoom control ---- */
+  #zoomctl{position:fixed; top:66px; right:12px; z-index:1000; display:flex;
+    flex-direction:column; overflow:hidden}
+  #zoomctl button{width:32px; height:32px; background:transparent; border:none;
+    color:var(--txt); font-family:var(--mono); font-size:16px; cursor:pointer; line-height:1}
+  #zoomctl button + button{border-top:1px solid var(--hair)}
+  #zoomctl button:hover{color:var(--gold)}
+  /* ---- view switcher ---- */
+  #viewswitch{position:fixed; left:12px; bottom:62px; z-index:1000; display:flex;
+    padding:3px; gap:2px}
+  #viewswitch button{font-family:var(--mono); font-size:10px; letter-spacing:.18em;
+    padding:5px 13px; border:none; border-radius:7px; background:transparent;
+    color:var(--sec); cursor:pointer}
+  #viewswitch button.on{background:rgba(212,175,55,.16); color:var(--gold)}
+  /* ---- bottom status strip ---- */
+  #statusbar{position:fixed; left:0; right:0; bottom:24px; height:26px; z-index:900;
+    display:flex; align-items:center; gap:14px; padding:0 12px;
+    background:rgba(5,7,11,.88); border-top:1px solid rgba(255,255,255,.05);
+    font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--sec);
+    white-space:nowrap; overflow:hidden}
+  #statusbar .pos{color:var(--cyan); font-variant-numeric:tabular-nums}
+  #statusbar .srcs{margin-left:auto; color:var(--dim)}
+  /* ---- bottom ticker ---- */
+  #tickerbar{position:fixed; left:0; right:0; bottom:0; height:24px; z-index:950;
+    background:#000; border-top:1px solid rgba(255,255,255,.07); overflow:hidden}
+  #ticker-viewport{position:absolute; inset:0 74px 0 0; overflow:hidden;
+    display:flex; align-items:center}
+  #ticker-track{display:inline-flex; align-items:center; gap:34px; white-space:nowrap;
+    font-family:var(--mono); font-size:10.5px; will-change:transform;
+    animation:tickmove 55s linear infinite}
+  #tickerbar:hover #ticker-track{animation-play-state:paused}
+  @keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .tk .tl{color:var(--dim); letter-spacing:.14em; font-size:9px; margin-right:7px}
+  .tk b{font-weight:700; color:var(--txt)}
+  .tk b.gold{color:var(--gold)} .tk b.cyan{color:var(--cyan)}
+  .tk b.red{color:var(--red)} .tk b.grn{color:var(--grn)}
+  .tk .thead{color:var(--sec)}
+  .tk .tl.pink{color:var(--pink)} .tk .tl.red{color:var(--red)}
+  .tsep{color:var(--dim); font-size:9px}
+  #online-pin{position:absolute; top:0; right:0; bottom:0; width:74px; z-index:2;
+    background:#000; border-left:1px solid rgba(255,255,255,.07);
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    font-family:var(--mono); font-size:9px; letter-spacing:.18em; color:var(--grn)}
+  #online-pin .odot{width:6px; height:6px; border-radius:50%; background:var(--grn);
+    box-shadow:0 0 6px var(--grn); animation:pulse-dot 1.8s ease-in-out infinite}
+  /* ---- mobile: map stays the hero, panels float and collapse ---- */
+  @media (max-width:720px){
+    #topbar{height:48px; padding:7px 10px 0; gap:12px}
+    #topbar .wordmark{font-size:13.5px}
+    #topbar .sub, #topbar .zulu-stat, #topbar .ent-stat{display:none}
+    .stat .v{font-size:13px}
+    #layers-card{top:56px; left:8px; right:8px; width:auto;
+      max-height:calc(100dvh - 56px - 58px)}
+    #zoomctl{top:56px; right:8px}
+    #detail{left:0; right:0; bottom:50px; width:auto; max-height:55dvh;
+      border-radius:12px 12px 0 0; border-left:none; border-right:none; border-bottom:none}
+    #viewswitch{left:8px; bottom:58px}
+    #statusbar .srcs{display:none}
+    #statusbar{bottom:24px; padding:0 8px}
+    .leaflet-bottom .leaflet-control{margin-bottom:52px}
+  }
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div id="topbar">
+  <div>
+    <div class="wordmark">MYANMAR <b>OSINT</b></div>
+    <div class="sub">OPEN SOURCE INTELLIGENCE — LIVE MONITOR</div>
+  </div>
+  <div class="spacer"></div>
+  <div class="stat ent-stat"><div class="v grn" id="ent-count">0</div><div class="l">ENTITIES</div></div>
+  <div class="stat"><div class="v">10</div><div class="l">LAYERS</div></div>
+  <div class="stat"><div class="v" id="clock-mmt">--:--:--</div><div class="l">MYANMAR · MMT</div></div>
+  <div class="stat zulu-stat"><div class="z" id="clock-zulu">--:--:--Z</div><div class="l">ZULU</div></div>
+  <div class="statusbox"><span class="livedot"></span>STATUS: LIVE</div>
+</div>
+
+<div id="layers-card" class="fpanel">
+  <div id="layers-head">
+    <span class="t">LAYERS</span>
+    <span class="tot" id="lh-total">0 ENT</span>
+    <span class="btns">
+      <button class="pillbtn" id="btn-all" type="button">ALL</button>
+      <button class="pillbtn" id="btn-none" type="button">NONE</button>
+    </span>
+    <span id="layers-chev"></span>
+  </div>
+  <div id="layers-body">
+    <div id="layers"></div>
+    <div id="news-sec">
+      <div class="nh">LATEST HEADLINES — GDELT 24H</div>
+      <div id="newslist"><div class="newsitem">Loading…</div></div>
+    </div>
+    <div id="card-foot">USD/MMK is the reference rate — the street rate in Myanmar differs.
+      River discharge is GloFAS modelled data at the nearest grid cell, not a gauge reading.
+      Snapshot layers refresh when the collector runs; live layers poll every 120 s.</div>
+  </div>
+</div>
+
+<div id="zoomctl" class="fpanel">
+  <button id="z-in" type="button" title="Zoom in">+</button>
+  <button id="z-out" type="button" title="Zoom out">−</button>
+</div>
+
+<div id="viewswitch" class="fpanel">
+  <button id="vs-map" class="on" type="button">MAP</button>
+  <button id="vs-sat" type="button">SAT</button>
+</div>
+
+<div id="detail" class="fpanel"><span class="x" id="detail-x">×</span><div id="detail-body"></div></div>
+
+<div id="statusbar">
+  <span class="pos" id="cursorpos">LAT — · LON —</span>
+  <span id="zoomlvl">ZOOM 6</span>
+  <span class="srcs">SOURCES: USGS · NASA FIRMS · ADSB.LOL · OPEN-METEO · GLOFAS · CELESTRAK · GDELT · ER-API · GOLD-API · YAHOO FINANCE</span>
+</div>
+
+<div id="tickerbar">
+  <div id="ticker-viewport"><div id="ticker-track"></div></div>
+  <div id="online-pin"><span class="odot"></span>ONLINE</div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/satellite.js@4.1.3/dist/satellite.min.js"></script>
+<script>
+"use strict";
+/* Myanmar OSINT dashboard.
+   Data strategy (matches collector/collect.py + JARVIS_API.md):
+   - CORS-verified feeds are fetched LIVE from the browser:
+     USGS earthquakes, GDELT news, USD/MMK (er-api), gold (gold-api.com).
+     If a live fetch fails, the layer falls back to its data/*.json snapshot.
+   - The rest are read from collector snapshots in data/*.json:
+     fires (NASA FIRMS), flights (adsb.lol), weather + rivers (Open-Meteo),
+     satellites (CelesTrak TLE), oil (Yahoo via collector), ships, cctv.
+   Snapshot files are re-read every 120 s, so a collector running on a
+   timer keeps this view current. Satellite positions are computed
+   client-side from the TLE snapshot with satellite.js. */
+const BBOX = {latMin: 9.5, latMax: 28.6, lonMin: 92.0, lonMax: 101.2};
+const SEV_COLOR = {info:"#4da3ff", watch:"#ffd24d", warning:"#ff9f43", critical:"#EF4444"};
+const REFRESH_MS = 120000;
+
+const map = L.map("map", {zoomControl:false, attributionControl:true})
+  .setView([19.0, 96.2], 6);
+map.attributionControl.setPrefix(false);
+map.createPane("refpane");   map.getPane("refpane").style.zIndex = 240;
+map.createPane("termpane");  map.getPane("termpane").style.zIndex = 260;
+const esriDark = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  {attribution:"Esri, © OpenStreetMap contributors", maxZoom: 18});
+const esriSat = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+  {attribution:"Esri, Maxar, Earthstar Geographics, © OpenStreetMap contributors", maxZoom: 18});
+const esriRef = L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+  {attribution:"Esri, © OpenStreetMap contributors", maxZoom: 18, pane:"refpane"});
+let baseLayer = esriDark;
+esriDark.addTo(map); esriRef.addTo(map);
+L.control.scale({position:"bottomright", imperial:false}).addTo(map);
+L.rectangle([[BBOX.latMin, BBOX.lonMin],[BBOX.latMax, BBOX.lonMax]],
+  {color:"#22D3EE", weight:1, dashArray:"4 5", fill:false, opacity:.45}).addTo(map);
+
+/* ------------------------------------------------------ day/night shade */
+let termLayer = null;
+function updateTerminator(){
+  const now = new Date();
+  const rad = Math.PI / 180;
+  const start = Date.UTC(now.getUTCFullYear(), 0, 0);
+  const doy = Math.floor((now.getTime() - start) / 86400000) + 1;
+  const decl = -23.44 * Math.cos(2 * Math.PI * (doy + 10) / 365) * rad;
+  const utcH = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
+  let subLon = 180 - utcH * 15;                       // subsolar longitude
+  subLon = ((subLon + 540) % 360) - 180;
+  const pts = [];
+  for (let lon = -180; lon <= 180; lon += 2){
+    const H = (lon - subLon) * rad;
+    let lat = Math.atan(-Math.cos(H) / Math.tan(decl)) / rad;
+    if (!isFinite(lat)) lat = (Math.cos(H) > 0 ? -90 : 90) * (decl >= 0 ? 1 : -1);
+    lat = Math.max(-89.9, Math.min(89.9, lat));
+    pts.push([lat, lon]);
+  }
+  const pole = decl >= 0 ? -90 : 90;                  // pole in darkness
+  pts.push([pole, 180], [pole, -180]);
+  if (termLayer) termLayer.setLatLngs(pts);
+  else termLayer = L.polygon(pts, {pane:"termpane", stroke:false,
+    fillColor:"#000000", fillOpacity:.22, interactive:false}).addTo(map);
+}
+
+/* ------------------------------------------------------------ chrome UI */
+document.getElementById("z-in").addEventListener("click", () => map.zoomIn());
+document.getElementById("z-out").addEventListener("click", () => map.zoomOut());
+const vsMap = document.getElementById("vs-map"), vsSat = document.getElementById("vs-sat");
+function setBase(sat){
+  const next = sat ? esriSat : esriDark;
+  if (next === baseLayer) return;
+  map.removeLayer(baseLayer); next.addTo(map); baseLayer = next;
+  vsMap.classList.toggle("on", !sat); vsSat.classList.toggle("on", sat);
+}
+vsMap.addEventListener("click", () => setBase(false));
+vsSat.addEventListener("click", () => setBase(true));
+map.on("mousemove", e => {
+  document.getElementById("cursorpos").textContent =
+    "LAT " + e.latlng.lat.toFixed(4) + " · LON " + e.latlng.lng.toFixed(4);
+});
+map.on("zoomend", () =>
+  document.getElementById("zoomlvl").textContent = "ZOOM " + map.getZoom());
+const layersCard = document.getElementById("layers-card");
+if (window.innerWidth < 720) layersCard.classList.add("collapsed");
+document.getElementById("layers-head").addEventListener("click", e => {
+  if (e.target.closest(".pillbtn")) return;
+  layersCard.classList.toggle("collapsed");
+});
+
+/* ------------------------------------------------------------- layers */
+const groups = {};   // layer -> L.layerGroup
+const state = {};    // layer -> {count, updated, mode, visible}
+const LAYER_DEFS = [
+  {id:"earthquakes", name:"EARTHQUAKES",    color:"#EF4444"},
+  {id:"fires",       name:"FIRES (FIRMS)",  color:"#ff9f43"},
+  {id:"flights",     name:"FLIGHTS (ADS-B)",color:"#22D3EE"},
+  {id:"weather",     name:"WEATHER",        color:"#ffd24d"},
+  {id:"rivers",      name:"RIVERS (GLOFAS)",color:"#4da3ff"},
+  {id:"satellites",  name:"SATELLITES",     color:"#00E676"},
+  {id:"news",        name:"NEWS (GDELT)",   color:"#EC4899"},
+  {id:"markets",     name:"MARKETS",        color:"#D4AF37"},
+  {id:"ships",       name:"SHIPS (AIS)",    color:"#b48cff"},
+  {id:"cctv",        name:"CCTV",           color:"#8fa6ba"},
+];
+const panel = document.getElementById("layers");
+for (const def of LAYER_DEFS){
+  state[def.id] = {count:0, updated:null, mode:"snapshot", visible:true};
+  if (def.id !== "news" && def.id !== "markets"){
+    groups[def.id] = L.layerGroup().addTo(map);
+  }
+  const el = document.createElement("div");
+  el.className = "layer"; el.id = "row-" + def.id;
+  el.innerHTML = `<div class="r1"><span class="pill" style="background:${def.color}22">
+      <span class="knob"></span></span>
+    <span class="nm">${def.name}</span><span class="ct" id="ct-${def.id}">0</span></div>
+    <div class="r2"><span class="up" id="up-${def.id}">—</span>
+    <span class="badge" id="badge-${def.id}">SNAPSHOT</span></div>
+    <div class="note" id="note-${def.id}"></div>`;
+  el.title = "Click to toggle layer";
+  el.addEventListener("click", () => applyVisibility(def.id, !state[def.id].visible));
+  panel.appendChild(el);
+  // pill track takes the layer colour while the layer is on
+  const pill = el.querySelector(".pill");
+  const syncPill = () => pill.style.background =
+    state[def.id].visible ? def.color : "#232b38";
+  syncPill();
+  el.addEventListener("click", syncPill);
+}
+function applyVisibility(id, on){
+  const s = state[id]; s.visible = on;
+  document.getElementById("row-" + id).classList.toggle("off", !on);
+  if (id === "news"){
+    document.getElementById("news-sec").style.display = on ? "" : "none";
+  } else if (id === "markets"){
+    document.getElementById("tickerbar").style.display = on ? "" : "none";
+  } else if (groups[id]){
+    if (on) groups[id].addTo(map); else map.removeLayer(groups[id]);
+  }
+  const def = LAYER_DEFS.find(d => d.id === id);
+  const pill = document.querySelector("#row-" + id + " .pill");
+  if (pill && def) pill.style.background = on ? def.color : "#232b38";
+}
+function setAllVisibility(on){
+  for (const def of LAYER_DEFS) applyVisibility(def.id, on);
+}
+document.getElementById("btn-all").addEventListener("click", () => setAllVisibility(true));
+document.getElementById("btn-none").addEventListener("click", () => setAllVisibility(false));
+document.getElementById("note-ships").textContent =
+  "Not configured — needs a free AIS key (aisstream.io). No ship positions are shown until then.";
+document.getElementById("note-cctv").textContent =
+  "0 public cameras in Myanmar. Government CCTV networks exist but their feeds are closed; nothing is published as a public live stream.";
+
+function fmtTime(iso){
+  if (!iso) return "—";
+  const d = new Date(iso); if (isNaN(d)) return iso;
+  return d.toLocaleString("en-GB", {timeZone:"Asia/Yangon"}) + " MMT";
+}
+function fmtRow(iso){
+  if (!iso) return "no data yet";
+  const d = new Date(iso); if (isNaN(d)) return iso;
+  return "updated " + d.toLocaleString("en-GB", {timeZone:"Asia/Yangon",
+    day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit",
+    hour12:false}) + " MMT";
+}
+function updateEntities(){
+  let total = 0;
+  for (const def of LAYER_DEFS) total += state[def.id].count || 0;
+  document.getElementById("ent-count").textContent = total;
+  document.getElementById("lh-total").textContent = total + " ENT";
+}
+function setRow(id, count, updatedIso, mode){
+  const s = state[id]; s.count = count; s.updated = updatedIso; s.mode = mode;
+  document.getElementById("ct-" + id).textContent = count;
+  document.getElementById("up-" + id).textContent = fmtRow(updatedIso);
+  const b = document.getElementById("badge-" + id);
+  b.textContent = mode === "live" ? "LIVE" : mode === "fallback" ? "FALLBACK" : "SNAPSHOT";
+  b.className = "badge" + (mode === "live" ? " live" : mode === "fallback" ? " fallback" : "");
+  updateEntities();
+}
+function esc(s){
+  return String(s ?? "").replace(/[&<>"']/g,
+    c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function showDetail(it, sourceName){
+  const d = document.getElementById("detail");
+  const sev = it.severity
+    ? `<span class="sev" style="background:${SEV_COLOR[it.severity] || "#999"}">${it.severity.toUpperCase()}</span>` : "";
+  let rows = "";
+  for (const [k, v] of Object.entries(it.props || {})){
+    if (v === null || v === undefined || typeof v === "object") continue;
+    rows += `<tr><td class="k">${esc(k)}</td><td>${esc(v)}</td></tr>`;
+  }
+  const coords = (it.lat !== null && it.lat !== undefined && it.lon !== null && it.lon !== undefined)
+    ? `<div class="row">COORDS&nbsp; <b>${Number(it.lat).toFixed(4)}, ${Number(it.lon).toFixed(4)}</b></div>` : "";
+  document.getElementById("detail-body").innerHTML =
+    `<h2>${esc(it.title || "")}</h2>
+     <div class="row">LAYER&nbsp;&nbsp; <b>${esc((it.layer || "").toUpperCase())}</b> ${sev}</div>
+     ${coords}
+     <div class="row">TIME&nbsp;&nbsp;&nbsp; <b>${esc(fmtTime(it.time))}</b></div>
+     <div class="row">SOURCE&nbsp; <b>${esc(sourceName || "")}</b></div>
+     <div class="sum">${esc(it.summary || "")}</div>
+     <table>${rows}</table>`;
+  d.style.display = "block";
+}
+document.getElementById("detail-x").addEventListener("click", () =>
+  document.getElementById("detail").style.display = "none");
+
+function plotItems(id, items, sourceName, markerFn){
+  const g = groups[id]; g.clearLayers();
+  for (const it of items){
+    if (it.lat === null || it.lon === null) continue;
+    const m = markerFn(it);
+    m.on("click", () => showDetail(it, sourceName));
+    m.addTo(g);
+  }
+}
+const sevMarker = (it, base) => L.circleMarker([it.lat, it.lon], {
+  radius: base || 6, color: SEV_COLOR[it.severity] || "#4da3ff",
+  weight: 1.5, fillColor: SEV_COLOR[it.severity] || "#4da3ff", fillOpacity: .55});
+
+/* --------------------------------------------------------------- ticker */
+const TICK = {gold:null, mmk:null, brent:null, wti:null};
+window._latestQuake = null;
+window._newsHeads = [];
+function buildTicker(){
+  const money = (v, dec) => v == null ? "—" :
+    "$" + Number(v).toLocaleString("en-US", {maximumFractionDigits:dec});
+  const parts = [];
+  parts.push(`<span class="tk"><span class="tl">GOLD XAU</span><b class="gold">${money(TICK.gold, 2)}/oz</b></span>`);
+  parts.push(`<span class="tk"><span class="tl">USD/MMK</span><b class="cyan">${TICK.mmk == null ? "—" : Number(TICK.mmk).toLocaleString("en-US", {maximumFractionDigits:0})}</b></span>`);
+  parts.push(`<span class="tk"><span class="tl">BRENT</span><b>${money(TICK.brent, 2)}</b></span>`);
+  parts.push(`<span class="tk"><span class="tl">WTI</span><b>${money(TICK.wti, 2)}</b></span>`);
+  const q = window._latestQuake;
+  parts.push(q
+    ? `<span class="tk"><span class="tl red">LATEST QUAKE</span><b class="red">M${q.props.mag} — ${esc(q.title)}</b></span>`
+    : `<span class="tk"><span class="tl">EARTHQUAKES</span><b class="grn">NO EARTHQUAKES IN MYANMAR TODAY</b></span>`);
+  for (const h of window._newsHeads)
+    parts.push(`<span class="tk"><span class="tl pink">NEWS</span><span class="thead">${esc(h)}</span></span>`);
+  const half = parts.join('<span class="tsep">//</span>');
+  document.getElementById("ticker-track").innerHTML =
+    half + '<span class="tsep">//</span>' + half + '<span class="tsep">//</span>';
+}
+function setTicker(gold, mmk, brent, wti){
+  if (gold != null) TICK.gold = gold;
+  if (mmk != null) TICK.mmk = mmk;
+  if (brent != null) TICK.brent = brent;
+  if (wti != null) TICK.wti = wti;
+  buildTicker();
+}
+
+/* ---------------------------------------------------------- snapshots */
+async function loadSnapshot(id){
+  try {
+    const r = await fetch(`data/${id}.json`, {cache:"no-store"});
+    if (!r.ok) throw new Error("snapshot " + id + " HTTP " + r.status);
+    return await r.json();
+  } catch(e){
+    // Standalone single-file build: when the snapshot file cannot be
+    // fetched (e.g. the page was opened on its own), fall back to the
+    // copy embedded by build_single_file.py. Fetch stays first choice.
+    if (window.__EMBEDDED_SNAPSHOT__ &&
+        window.__EMBEDDED_SNAPSHOT__[id] !== undefined)
+      return window.__EMBEDDED_SNAPSHOT__[id];
+    throw e;
+  }
+}
+async function snapshotLayer(id, markerFn){
+  try {
+    const doc = await loadSnapshot(id);
+    plotItems(id, doc.items || [], doc.source && doc.source.name, markerFn);
+    setRow(id, doc.count ?? (doc.items || []).length, doc.fetched_at, "snapshot");
+    return doc;
+  } catch(e){ setRow(id, 0, null, "snapshot"); return null; }
+}
+
+/* -------------------------------------------------------- earthquakes */
+function quakeItems(geojson){
+  const out = [];
+  for (const f of geojson.features || []){
+    const c = (f.geometry || {}).coordinates || [];
+    if (c.length < 2) continue;
+    const [lon, lat] = c, p = f.properties || {}, mag = p.mag || 0;
+    if (lat < BBOX.latMin || lat > BBOX.latMax || lon < BBOX.lonMin || lon > BBOX.lonMax) continue;
+    out.push({id:"earthquakes:" + f.id, layer:"earthquakes", lat, lon,
+      title: p.place || "Earthquake",
+      time: p.time ? new Date(p.time).toISOString() : null,
+      severity: mag >= 6 ? "critical" : mag >= 5 ? "warning" : mag >= 4 ? "watch" : "info",
+      summary: `M${mag} earthquake, depth ${c[2]} km`,
+      props:{mag, depth_km: c[2], tsunami: p.tsunami, felt: p.felt, url: p.url}});
+  }
+  return out;
+}
+function quakeMarkerFn(newest){
+  return it => {
+    if (newest && it.id === newest.id){
+      // pulsing ring on the newest quake (non-interactive dressing)
+      L.marker([it.lat, it.lon], {interactive:false,
+        icon: L.divIcon({className:"", iconSize:[38,38], iconAnchor:[19,19],
+          html:'<div class="qpulse"></div>'})}).addTo(groups.earthquakes);
+    }
+    return sevMarker(it, 3 + (it.props.mag || 0));
+  };
+}
+function noteLatestQuake(items){
+  window._latestQuake = items.length
+    ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
+  buildTicker();
+}
+async function refreshQuakes(){
+  const urls = [
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
+    "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"];
+  try {
+    const seen = new Set(), items = [];
+    for (const u of urls){
+      const gj = await (await fetch(u)).json();
+      for (const it of quakeItems(gj)) if (!seen.has(it.id)){ seen.add(it.id); items.push(it); }
+    }
+    const newest = items.length
+      ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
+    plotItems("earthquakes", items, "USGS (live)", quakeMarkerFn(newest));
+    setRow("earthquakes", items.length, new Date().toISOString(), "live");
+    noteLatestQuake(items);
+  } catch(e){
+    const doc = await snapshotLayer("earthquakes", it => sevMarker(it, 6));
+    if (doc){
+      setRow("earthquakes", doc.count ?? (doc.items || []).length, doc.fetched_at, "fallback");
+      noteLatestQuake(doc.items || []);
+    }
+  }
+}
+
+/* -------------------------------------------------------------- fires */
+function fireMarker(it){
+  // soft glow halo under the core dot (halo ignores pointer events)
+  L.circleMarker([it.lat, it.lon], {radius: 10, stroke:false,
+    fillColor:"#ff9f43", fillOpacity:.16, interactive:false}).addTo(groups.fires);
+  return L.circleMarker([it.lat, it.lon], {
+    radius: 3.5, color:"#ff9f43", weight:1,
+    fillColor: (it.props.frp_mw || 0) >= 50 ? "#ff5252" : "#ffb347", fillOpacity:.85});
+}
+
+/* ------------------------------------------------------------ flights */
+function planeMarker(it){
+  const rot = it.props.track || 0;
+  const icon = L.divIcon({className:"", iconSize:[16,16], iconAnchor:[8,8],
+    html:`<div class="planeicon" style="transform:rotate(${rot}deg)">▲</div>`});
+  return L.marker([it.lat, it.lon], {icon});
+}
+
+/* ------------------------------------------------------------ weather */
+function weatherMarker(it){
+  const icon = L.divIcon({className:"", iconSize:[86,34], iconAnchor:[43,17],
+    html:`<div class="wxicon"><small>${(it.props.city || "").toUpperCase()}</small>${it.props.temperature_c}°C</div>`});
+  return L.marker([it.lat, it.lon], {icon});
+}
+
+/* ------------------------------------------------------------- rivers */
+const riverMarker = it => L.circleMarker([it.lat, it.lon], {
+  radius: 7, color:"#4da3ff", weight:1.5, fillColor:"#4da3ff", fillOpacity:.5});
+
+/* --------------------------------------------------------- satellites */
+let satRecords = [];
+async function loadSatellites(){
+  await snapshotLayer("satellites", () => null).catch(() => null);
+  // snapshotLayer plotted nothing (satellite items carry no fixed lat/lon);
+  // rebuild from the raw file for TLE propagation instead:
+  try {
+    const raw = await loadSnapshot("satellites");
+    satRecords = (raw.items || []).map(it => {
+      try { return {item: it, rec: satellite.twoline2satrec(it.props.tle_line1, it.props.tle_line2)}; }
+      catch(e){ return null; }
+    }).filter(Boolean);
+    setRow("satellites", satRecords.length, raw.fetched_at, "snapshot");
+  } catch(e){ /* row already set */ }
+}
+function tickSatellites(){
+  const note = document.getElementById("note-satellites");
+  if (!satRecords.length){
+    note.textContent = "No TLE snapshot loaded yet.";
+    return;
+  }
+  const g = groups.satellites; g.clearLayers();
+  const now = new Date(), gst = satellite.gstime(now);
+  let over = 0;
+  for (const {item: it, rec} of satRecords){
+    try {
+      const pv = satellite.propagate(rec, now);
+      if (!pv.position) continue;
+      const geo = satellite.eciToGeodetic(pv.position, gst);
+      const lat = satellite.degreesLat(geo.latitude);
+      const lon = satellite.degreesLong(geo.longitude);
+      if (lat < BBOX.latMin - 2 || lat > BBOX.latMax + 2 ||
+          lon < BBOX.lonMin - 2 || lon > BBOX.lonMax + 2) continue;
+      over++;
+      const disp = {...it, lat, lon,
+        props: {...it.props, altitude_km: Math.round(geo.height),
+                computed_at: now.toISOString()}};
+      const icon = L.divIcon({className:"", iconSize:[10,10], iconAnchor:[5,5],
+        html:`<div class="saticon">◆</div>`});
+      const m = L.marker([lat, lon], {icon});
+      m.on("click", () => showDetail(disp, "CelesTrak TLE + satellite.js"));
+      m.addTo(g);
+    } catch(e){ /* decayed/bad TLE — skip */ }
+  }
+  // count stays the tracked total; overhead rides the note line so the
+  // row never shows a bare, misleading 0 while objects are tracked.
+  note.textContent = `${satRecords.length} tracked · ${over} over Myanmar now`;
+}
+
+/* --------------------------------------------------------------- news */
+function renderNews(items){
+  const box = document.getElementById("newslist");
+  window._newsHeads = items.slice(0, 5).map(it => it.title);
+  buildTicker();
+  if (!items.length){ box.innerHTML = `<div class="newsitem">No Myanmar articles in the last 24 h.</div>`; return; }
+  box.innerHTML = items.slice(0, 25).map(it =>
+    `<div class="newsitem"><a href="${esc(it.props.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+     <div class="meta">${esc(it.props.domain || "")} · ${esc(fmtTime(it.time))}</div></div>`).join("");
+}
+async function refreshNews(){
+  const url = "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=25&format=json&sort=DateDesc&timespan=24h";
+  try {
+    const d = await (await fetch(url)).json();
+    const items = (d.articles || []).map(a => {
+      const sd = a.seendate || "";
+      const iso = sd.length === 16
+        ? `${sd.slice(0,4)}-${sd.slice(4,6)}-${sd.slice(6,8)}T${sd.slice(9,11)}:${sd.slice(11,13)}:${sd.slice(13,15)}Z` : null;
+      return {title: a.title, time: iso,
+        props:{url: a.url, domain: a.domain}};
+    });
+    renderNews(items);
+    setRow("news", items.length, new Date().toISOString(), "live");
+  } catch(e){
+    try {
+      const doc = await loadSnapshot("news");
+      renderNews(doc.items || []);
+      setRow("news", (doc.items || []).length, doc.fetched_at, "fallback");
+    } catch(e2){ /* keep last list */ }
+  }
+}
+
+/* ------------------------------------------------------------ markets */
+async function refreshMarkets(){
+  let snapAt = null;
+  // Oil always comes from the collector snapshot (Yahoo has no open CORS).
+  try {
+    const doc = await loadSnapshot("markets");
+    snapAt = doc.fetched_at;
+    const by = {}; for (const it of doc.items || []) by[it.id] = it;
+    setTicker(null, null,
+      by["markets:bz"] && by["markets:bz"].props.price,
+      by["markets:cl"] && by["markets:cl"].props.price);
+    window._snapMarkets = by;
+  } catch(e){ /* ticker keeps last values */ }
+  // FX + gold are CORS-open: fetch live, fall back to snapshot values.
+  try {
+    const fx = await (await fetch("https://open.er-api.com/v6/latest/USD")).json();
+    setTicker(null, fx.rates && fx.rates.MMK, null, null);
+  } catch(e){ const b = window._snapMarkets; if (b && b["markets:usd-mmk"]) setTicker(null, b["markets:usd-mmk"].props.rate, null, null); }
+  try {
+    const g = await (await fetch("https://api.gold-api.com/price/XAU")).json();
+    setTicker(g.price, null, null, null);
+  } catch(e){ const b = window._snapMarkets; if (b && b["markets:xau-usd"]) setTicker(b["markets:xau-usd"].props.price, null, null, null); }
+  setRow("markets", 4, snapAt || new Date().toISOString(), "live");
+}
+
+/* --------------------------------------------------------------- clock */
+function tickClock(){
+  const now = new Date();
+  document.getElementById("clock-mmt").textContent =
+    now.toLocaleTimeString("en-GB", {timeZone:"Asia/Yangon"});
+  document.getElementById("clock-zulu").textContent =
+    now.toISOString().slice(11, 19) + "Z";
+}
+
+/* ------------------------------------------------------------ refresh */
+async function refreshSnapshots(){
+  await snapshotLayer("fires", fireMarker);
+  await snapshotLayer("flights", planeMarker);
+  await snapshotLayer("weather", weatherMarker);
+  await snapshotLayer("rivers", riverMarker);
+  await snapshotLayer("ships", () => null);
+  await snapshotLayer("cctv", () => null);
+  await loadSatellites();
+  await refreshMarkets();
+}
+async function refreshAll(){
+  tickClock();
+  await refreshQuakes();
+  await refreshNews();
+  await refreshSnapshots();
+}
+buildTicker();
+refreshAll();
+tickSatellites();
+updateTerminator();
+setInterval(tickClock, 1000);
+setInterval(tickSatellites, 5000);
+setInterval(updateTerminator, 60000);
+setInterval(refreshAll, REFRESH_MS);
+</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+{
+ "layer": "weather",
+ "source": {
+  "name": "Open-Meteo Forecast API",
+  "url": "https://api.open-meteo.com"
+ },
+ "fetched_at": "2026-12-03T10:15:05Z",
+ "count": 10,
+ "items": [
+  {
+   "id": "weather:yangon",
+   "layer": "weather",
+   "lat": 16.8409,
+   "lon": 96.1735,
+   "title": "Yangon — Mainly clear, 30.2°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Yangon: 30.2°C, humidity 60%, wind 9.0 km/h; today 22.5–31.5°C, rain chance 0%",
+   "props": {
+    "city": "Yangon",
+    "temperature_c": 30.2,
+    "humidity_pct": 60,
+    "weather_code": 1,
+    "weather_label": "Mainly clear",
+    "wind_kmh": 9.0,
+    "today_min_c": 22.5,
+    "today_max_c": 31.5,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:mandalay",
+   "layer": "weather",
+   "lat": 21.9162,
+   "lon": 96.0844,
+   "title": "Mandalay — Clear sky, 25.3°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Mandalay: 25.3°C, humidity 65%, wind 5.8 km/h; today 17.4–26.9°C, rain chance 0%",
+   "props": {
+    "city": "Mandalay",
+    "temperature_c": 25.3,
+    "humidity_pct": 65,
+    "weather_code": 0,
+    "weather_label": "Clear sky",
+    "wind_kmh": 5.8,
+    "today_min_c": 17.4,
+    "today_max_c": 26.9,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:naypyidaw",
+   "layer": "weather",
+   "lat": 19.7633,
+   "lon": 96.1735,
+   "title": "Naypyidaw — Overcast, 26.1°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Naypyidaw: 26.1°C, humidity 60%, wind 13.3 km/h; today 19.0–28.4°C, rain chance 0%",
+   "props": {
+    "city": "Naypyidaw",
+    "temperature_c": 26.1,
+    "humidity_pct": 60,
+    "weather_code": 3,
+    "weather_label": "Overcast",
+    "wind_kmh": 13.3,
+    "today_min_c": 19.0,
+    "today_max_c": 28.4,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:bago",
+   "layer": "weather",
+   "lat": 17.335,
+   "lon": 96.4814,
+   "title": "Bago — Mainly clear, 30.3°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Bago: 30.3°C, humidity 53%, wind 8.5 km/h; today 22.4–31.8°C, rain chance 0%",
+   "props": {
+    "city": "Bago",
+    "temperature_c": 30.3,
+    "humidity_pct": 53,
+    "weather_code": 1,
+    "weather_label": "Mainly clear",
+    "wind_kmh": 8.5,
+    "today_min_c": 22.4,
+    "today_max_c": 31.8,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:mawlamyine",
+   "layer": "weather",
+   "lat": 16.4905,
+   "lon": 97.6278,
+   "title": "Mawlamyine — Overcast, 31.5°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Mawlamyine: 31.5°C, humidity 56%, wind 11.8 km/h; today 24.8–33.5°C, rain chance 0%",
+   "props": {
+    "city": "Mawlamyine",
+    "temperature_c": 31.5,
+    "humidity_pct": 56,
+    "weather_code": 3,
+    "weather_label": "Overcast",
+    "wind_kmh": 11.8,
+    "today_min_c": 24.8,
+    "today_max_c": 33.5,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:pathein",
+   "layer": "weather",
+   "lat": 16.7792,
+   "lon": 94.732,
+   "title": "Pathein — Overcast, 27.9°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Pathein: 27.9°C, humidity 62%, wind 11.9 km/h; today 22.5–29.6°C, rain chance 0%",
+   "props": {
+    "city": "Pathein",
+    "temperature_c": 27.9,
+    "humidity_pct": 62,
+    "weather_code": 3,
+    "weather_label": "Overcast",
+    "wind_kmh": 11.9,
+    "today_min_c": 22.5,
+    "today_max_c": 29.6,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:taunggyi",
+   "layer": "weather",
+   "lat": 20.78,
+   "lon": 97.0364,
+   "title": "Taunggyi — Mainly clear, 20.0°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Taunggyi: 20.0°C, humidity 63%, wind 5.9 km/h; today 9.2–22.1°C, rain chance 0%",
+   "props": {
+    "city": "Taunggyi",
+    "temperature_c": 20.0,
+    "humidity_pct": 63,
+    "weather_code": 1,
+    "weather_label": "Mainly clear",
+    "wind_kmh": 5.9,
+    "today_min_c": 9.2,
+    "today_max_c": 22.1,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:monywa",
+   "layer": "weather",
+   "lat": 22.1167,
+   "lon": 95.1333,
+   "title": "Monywa — Clear sky, 24.1°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Monywa: 24.1°C, humidity 60%, wind 6.9 km/h; today 17.2–25.9°C, rain chance 0%",
+   "props": {
+    "city": "Monywa",
+    "temperature_c": 24.1,
+    "humidity_pct": 60,
+    "weather_code": 0,
+    "weather_label": "Clear sky",
+    "wind_kmh": 6.9,
+    "today_min_c": 17.2,
+    "today_max_c": 25.9,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:myitkyina",
+   "layer": "weather",
+   "lat": 25.3833,
+   "lon": 97.4,
+   "title": "Myitkyina — Clear sky, 21.1°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Myitkyina: 21.1°C, humidity 72%, wind 3.0 km/h; today 13.1–23.9°C, rain chance 0%",
+   "props": {
+    "city": "Myitkyina",
+    "temperature_c": 21.1,
+    "humidity_pct": 72,
+    "weather_code": 0,
+    "weather_label": "Clear sky",
+    "wind_kmh": 3.0,
+    "today_min_c": 13.1,
+    "today_max_c": 23.9,
+    "rain_probability_pct": 0
+   }
+  },
+  {
+   "id": "weather:sittwe",
+   "layer": "weather",
+   "lat": 20.1526,
+   "lon": 92.8677,
+   "title": "Sittwe — Clear sky, 27.7°C",
+   "time": "2026-12-03T16:45",
+   "severity": null,
+   "summary": "Sittwe: 27.7°C, humidity 54%, wind 15.2 km/h; today 22.3–29.9°C, rain chance 0%",
+   "props": {
+    "city": "Sittwe",
+    "temperature_c": 27.7,
+    "humidity_pct": 54,
+    "weather_code": 0,
+    "weather_label": "Clear sky",
+    "wind_kmh": 15.2,
+    "today_min_c": 22.3,
+    "today_max_c": 29.9,
+    "rain_probability_pct": 0
+   }
+  }
+ ]
+}

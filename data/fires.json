@@ -1,0 +1,1474 @@
+{
+ "layer": "fires",
+ "source": {
+  "name": "NASA FIRMS (MODIS C6.1, 24h)",
+  "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis/csv/MODIS_C6_1_Global_24h.csv"
+ },
+ "fetched_at": "2026-12-03T10:14:53Z",
+ "count": 73,
+ "items": [
+  {
+   "id": "fires:2026-12-03-0815-26.6202-100.1500",
+   "layer": "fires",
+   "lat": 26.62016,
+   "lon": 100.14998,
+   "title": "Fire detection (FRP 76.98 MW)",
+   "time": "2026-12-03T08:15:00Z",
+   "severity": "warning",
+   "summary": "MODIS active-fire pixel, brightness 311.6 K, confidence 62%",
+   "props": {
+    "brightness_k": "311.6",
+    "frp_mw": 76.98,
+    "confidence": "62",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-03",
+    "acq_time": "0815"
+   }
+  },
+  {
+   "id": "fires:2026-12-03-0813-23.2799-99.6234",
+   "layer": "fires",
+   "lat": 23.27993,
+   "lon": 99.6234,
+   "title": "Fire detection (FRP 52.21 MW)",
+   "time": "2026-12-03T08:13:00Z",
+   "severity": "warning",
+   "summary": "MODIS active-fire pixel, brightness 303.09 K, confidence 55%",
+   "props": {
+    "brightness_k": "303.09",
+    "frp_mw": 52.21,
+    "confidence": "55",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-03",
+    "acq_time": "0813"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-28.0556-95.4342",
+   "layer": "fires",
+   "lat": 28.0556,
+   "lon": 95.43416,
+   "title": "Fire detection (FRP 45.21 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 341.91 K, confidence 87%",
+   "props": {
+    "brightness_k": "341.91",
+    "frp_mw": 45.21,
+    "confidence": "87",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-03-0815-26.1629-100.3998",
+   "layer": "fires",
+   "lat": 26.16294,
+   "lon": 100.3998,
+   "title": "Fire detection (FRP 32.02 MW)",
+   "time": "2026-12-03T08:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 301.71 K, confidence 44%",
+   "props": {
+    "brightness_k": "301.71",
+    "frp_mw": 32.02,
+    "confidence": "44",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-03",
+    "acq_time": "0815"
+   }
+  },
+  {
+   "id": "fires:2026-12-03-0815-27.5243-101.1971",
+   "layer": "fires",
+   "lat": 27.52427,
+   "lon": 101.19714,
+   "title": "Fire detection (FRP 30.66 MW)",
+   "time": "2026-12-03T08:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 302.01 K, confidence 35%",
+   "props": {
+    "brightness_k": "302.01",
+    "frp_mw": 30.66,
+    "confidence": "35",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-03",
+    "acq_time": "0815"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-13.9449-98.1425",
+   "layer": "fires",
+   "lat": 13.94493,
+   "lon": 98.14247,
+   "title": "Fire detection (FRP 28.97 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 333.84 K, confidence 87%",
+   "props": {
+    "brightness_k": "333.84",
+    "frp_mw": 28.97,
+    "confidence": "87",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-03-0815-26.1654-100.4056",
+   "layer": "fires",
+   "lat": 26.16541,
+   "lon": 100.40563,
+   "title": "Fire detection (FRP 28.27 MW)",
+   "time": "2026-12-03T08:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 301.25 K, confidence 28%",
+   "props": {
+    "brightness_k": "301.25",
+    "frp_mw": 28.27,
+    "confidence": "28",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-03",
+    "acq_time": "0815"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-13.9436-98.1335",
+   "layer": "fires",
+   "lat": 13.94362,
+   "lon": 98.13351,
+   "title": "Fire detection (FRP 26.07 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 331.6 K, confidence 86%",
+   "props": {
+    "brightness_k": "331.6",
+    "frp_mw": 26.07,
+    "confidence": "86",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.8944-100.3708",
+   "layer": "fires",
+   "lat": 19.89437,
+   "lon": 100.37081,
+   "title": "Fire detection (FRP 26.06 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 319.98 K, confidence 80%",
+   "props": {
+    "brightness_k": "319.98",
+    "frp_mw": 26.06,
+    "confidence": "80",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-28.0644-95.4326",
+   "layer": "fires",
+   "lat": 28.06439,
+   "lon": 95.43256,
+   "title": "Fire detection (FRP 18.97 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 322.5 K, confidence 82%",
+   "props": {
+    "brightness_k": "322.5",
+    "frp_mw": 18.97,
+    "confidence": "82",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.7451-95.9552",
+   "layer": "fires",
+   "lat": 16.74511,
+   "lon": 95.95517,
+   "title": "Fire detection (FRP 17.22 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 321.46 K, confidence 79%",
+   "props": {
+    "brightness_k": "321.46",
+    "frp_mw": 17.22,
+    "confidence": "79",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.0242-100.8385",
+   "layer": "fires",
+   "lat": 19.0242,
+   "lon": 100.83847,
+   "title": "Fire detection (FRP 17.09 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 314.45 K, confidence 73%",
+   "props": {
+    "brightness_k": "314.45",
+    "frp_mw": 17.09,
+    "confidence": "73",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.4111-96.6226",
+   "layer": "fires",
+   "lat": 17.41115,
+   "lon": 96.62259,
+   "title": "Fire detection (FRP 15.8 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 323.9 K, confidence 81%",
+   "props": {
+    "brightness_k": "323.9",
+    "frp_mw": 15.8,
+    "confidence": "81",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-25.0605-93.8493",
+   "layer": "fires",
+   "lat": 25.06051,
+   "lon": 93.84931,
+   "title": "Fire detection (FRP 13.98 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 312.93 K, confidence 73%",
+   "props": {
+    "brightness_k": "312.93",
+    "frp_mw": 13.98,
+    "confidence": "73",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.5164-99.9630",
+   "layer": "fires",
+   "lat": 19.51643,
+   "lon": 99.96304,
+   "title": "Fire detection (FRP 13.74 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 313.84 K, confidence 74%",
+   "props": {
+    "brightness_k": "313.84",
+    "frp_mw": 13.74,
+    "confidence": "74",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-15.5362-100.5917",
+   "layer": "fires",
+   "lat": 15.53624,
+   "lon": 100.59174,
+   "title": "Fire detection (FRP 12.89 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 317.29 K, confidence 72%",
+   "props": {
+    "brightness_k": "317.29",
+    "frp_mw": 12.89,
+    "confidence": "72",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.5547-100.1055",
+   "layer": "fires",
+   "lat": 19.55475,
+   "lon": 100.10548,
+   "title": "Fire detection (FRP 12.74 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 313.51 K, confidence 73%",
+   "props": {
+    "brightness_k": "313.51",
+    "frp_mw": 12.74,
+    "confidence": "73",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-27.3774-95.3347",
+   "layer": "fires",
+   "lat": 27.37737,
+   "lon": 95.33473,
+   "title": "Fire detection (FRP 11.7 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 314.55 K, confidence 75%",
+   "props": {
+    "brightness_k": "314.55",
+    "frp_mw": 11.7,
+    "confidence": "75",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.9862-96.3412",
+   "layer": "fires",
+   "lat": 18.98619,
+   "lon": 96.34116,
+   "title": "Fire detection (FRP 11.25 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 316.79 K, confidence 75%",
+   "props": {
+    "brightness_k": "316.79",
+    "frp_mw": 11.25,
+    "confidence": "75",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.6977-101.1552",
+   "layer": "fires",
+   "lat": 17.6977,
+   "lon": 101.15521,
+   "title": "Fire detection (FRP 11.02 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 306.32 K, confidence 63%",
+   "props": {
+    "brightness_k": "306.32",
+    "frp_mw": 11.02,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-26.8606-94.8395",
+   "layer": "fires",
+   "lat": 26.8606,
+   "lon": 94.83949,
+   "title": "Fire detection (FRP 11.02 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 313.45 K, confidence 74%",
+   "props": {
+    "brightness_k": "313.45",
+    "frp_mw": 11.02,
+    "confidence": "74",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-20.0958-100.3453",
+   "layer": "fires",
+   "lat": 20.09576,
+   "lon": 100.34529,
+   "title": "Fire detection (FRP 10.8 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 304.84 K, confidence 60%",
+   "props": {
+    "brightness_k": "304.84",
+    "frp_mw": 10.8,
+    "confidence": "60",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.6080-100.1235",
+   "layer": "fires",
+   "lat": 19.608,
+   "lon": 100.1235,
+   "title": "Fire detection (FRP 10.7 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 312.4 K, confidence 66%",
+   "props": {
+    "brightness_k": "312.4",
+    "frp_mw": 10.7,
+    "confidence": "66",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-12.3917-99.6805",
+   "layer": "fires",
+   "lat": 12.39165,
+   "lon": 99.68053,
+   "title": "Fire detection (FRP 10.26 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 316.32 K, confidence 72%",
+   "props": {
+    "brightness_k": "316.32",
+    "frp_mw": 10.26,
+    "confidence": "72",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.6736-95.5550",
+   "layer": "fires",
+   "lat": 16.67356,
+   "lon": 95.55502,
+   "title": "Fire detection (FRP 10.25 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "watch",
+   "summary": "MODIS active-fire pixel, brightness 313.35 K, confidence 69%",
+   "props": {
+    "brightness_k": "313.35",
+    "frp_mw": 10.25,
+    "confidence": "69",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-15.5387-100.5847",
+   "layer": "fires",
+   "lat": 15.53872,
+   "lon": 100.58469,
+   "title": "Fire detection (FRP 9.96 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 314.57 K, confidence 68%",
+   "props": {
+    "brightness_k": "314.57",
+    "frp_mw": 9.96,
+    "confidence": "68",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-20.2067-100.2629",
+   "layer": "fires",
+   "lat": 20.20669,
+   "lon": 100.26292,
+   "title": "Fire detection (FRP 9.58 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 304.06 K, confidence 58%",
+   "props": {
+    "brightness_k": "304.06",
+    "frp_mw": 9.58,
+    "confidence": "58",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-27.3146-97.4780",
+   "layer": "fires",
+   "lat": 27.31463,
+   "lon": 97.47803,
+   "title": "Fire detection (FRP 8.67 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 306.95 K, confidence 64%",
+   "props": {
+    "brightness_k": "306.95",
+    "frp_mw": 8.67,
+    "confidence": "64",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-27.6420-96.2542",
+   "layer": "fires",
+   "lat": 27.64203,
+   "lon": 96.2542,
+   "title": "Fire detection (FRP 8.64 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.82 K, confidence 68%",
+   "props": {
+    "brightness_k": "308.82",
+    "frp_mw": 8.64,
+    "confidence": "68",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.9000-96.3801",
+   "layer": "fires",
+   "lat": 18.90004,
+   "lon": 96.3801,
+   "title": "Fire detection (FRP 8.24 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 314.23 K, confidence 73%",
+   "props": {
+    "brightness_k": "314.23",
+    "frp_mw": 8.24,
+    "confidence": "73",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.1111-96.2396",
+   "layer": "fires",
+   "lat": 17.11113,
+   "lon": 96.23964,
+   "title": "Fire detection (FRP 7.91 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 314.58 K, confidence 70%",
+   "props": {
+    "brightness_k": "314.58",
+    "frp_mw": 7.91,
+    "confidence": "70",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.3624-96.3586",
+   "layer": "fires",
+   "lat": 17.36242,
+   "lon": 96.35864,
+   "title": "Fire detection (FRP 7.81 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 312.58 K, confidence 67%",
+   "props": {
+    "brightness_k": "312.58",
+    "frp_mw": 7.81,
+    "confidence": "67",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.9033-96.3419",
+   "layer": "fires",
+   "lat": 18.90328,
+   "lon": 96.34192,
+   "title": "Fire detection (FRP 7.59 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 313.35 K, confidence 72%",
+   "props": {
+    "brightness_k": "313.35",
+    "frp_mw": 7.59,
+    "confidence": "72",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-26.9275-92.3045",
+   "layer": "fires",
+   "lat": 26.9275,
+   "lon": 92.30447,
+   "title": "Fire detection (FRP 7.32 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 307.16 K, confidence 63%",
+   "props": {
+    "brightness_k": "307.16",
+    "frp_mw": 7.32,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.6141-95.0019",
+   "layer": "fires",
+   "lat": 16.61411,
+   "lon": 95.00191,
+   "title": "Fire detection (FRP 7.22 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.91 K, confidence 65%",
+   "props": {
+    "brightness_k": "310.91",
+    "frp_mw": 7.22,
+    "confidence": "65",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-22.8350-98.0690",
+   "layer": "fires",
+   "lat": 22.835,
+   "lon": 98.06897,
+   "title": "Fire detection (FRP 7.18 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 305.73 K, confidence 62%",
+   "props": {
+    "brightness_k": "305.73",
+    "frp_mw": 7.18,
+    "confidence": "62",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-15.5402-100.5961",
+   "layer": "fires",
+   "lat": 15.54021,
+   "lon": 100.59608,
+   "title": "Fire detection (FRP 7.1 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 312 K, confidence 48%",
+   "props": {
+    "brightness_k": "312",
+    "frp_mw": 7.1,
+    "confidence": "48",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.8739-95.9569",
+   "layer": "fires",
+   "lat": 16.87387,
+   "lon": 95.95689,
+   "title": "Fire detection (FRP 6.96 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.86 K, confidence 63%",
+   "props": {
+    "brightness_k": "310.86",
+    "frp_mw": 6.96,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.0877-99.9731",
+   "layer": "fires",
+   "lat": 16.08773,
+   "lon": 99.97309,
+   "title": "Fire detection (FRP 6.42 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.08 K, confidence 61%",
+   "props": {
+    "brightness_k": "310.08",
+    "frp_mw": 6.42,
+    "confidence": "61",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.2473-100.0212",
+   "layer": "fires",
+   "lat": 19.24727,
+   "lon": 100.02121,
+   "title": "Fire detection (FRP 6.16 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.19 K, confidence 57%",
+   "props": {
+    "brightness_k": "308.19",
+    "frp_mw": 6.16,
+    "confidence": "57",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.6591-95.7586",
+   "layer": "fires",
+   "lat": 17.65905,
+   "lon": 95.75864,
+   "title": "Fire detection (FRP 6.06 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 311.12 K, confidence 63%",
+   "props": {
+    "brightness_k": "311.12",
+    "frp_mw": 6.06,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-12.5417-98.7869",
+   "layer": "fires",
+   "lat": 12.54172,
+   "lon": 98.78692,
+   "title": "Fire detection (FRP 6.02 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.75 K, confidence 64%",
+   "props": {
+    "brightness_k": "310.75",
+    "frp_mw": 6.02,
+    "confidence": "64",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-12.5430-98.7959",
+   "layer": "fires",
+   "lat": 12.54301,
+   "lon": 98.79588,
+   "title": "Fire detection (FRP 5.93 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.75 K, confidence 64%",
+   "props": {
+    "brightness_k": "310.75",
+    "frp_mw": 5.93,
+    "confidence": "64",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-27.6406-96.2437",
+   "layer": "fires",
+   "lat": 27.64061,
+   "lon": 96.24374,
+   "title": "Fire detection (FRP 5.89 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 304.81 K, confidence 60%",
+   "props": {
+    "brightness_k": "304.81",
+    "frp_mw": 5.89,
+    "confidence": "60",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.3147-96.7198",
+   "layer": "fires",
+   "lat": 17.3147,
+   "lon": 96.71976,
+   "title": "Fire detection (FRP 5.81 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 312.45 K, confidence 61%",
+   "props": {
+    "brightness_k": "312.45",
+    "frp_mw": 5.81,
+    "confidence": "61",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.8273-95.7663",
+   "layer": "fires",
+   "lat": 17.82726,
+   "lon": 95.76627,
+   "title": "Fire detection (FRP 5.74 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 312.02 K, confidence 66%",
+   "props": {
+    "brightness_k": "312.02",
+    "frp_mw": 5.74,
+    "confidence": "66",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-27.8756-96.2700",
+   "layer": "fires",
+   "lat": 27.87561,
+   "lon": 96.27003,
+   "title": "Fire detection (FRP 5.72 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 306.05 K, confidence 63%",
+   "props": {
+    "brightness_k": "306.05",
+    "frp_mw": 5.72,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.4201-96.7425",
+   "layer": "fires",
+   "lat": 17.42014,
+   "lon": 96.74245,
+   "title": "Fire detection (FRP 5.71 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 312.86 K, confidence 68%",
+   "props": {
+    "brightness_k": "312.86",
+    "frp_mw": 5.71,
+    "confidence": "68",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-19.2296-99.9685",
+   "layer": "fires",
+   "lat": 19.22962,
+   "lon": 99.96848,
+   "title": "Fire detection (FRP 5.63 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.4 K, confidence 35%",
+   "props": {
+    "brightness_k": "308.4",
+    "frp_mw": 5.63,
+    "confidence": "35",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.3161-96.7289",
+   "layer": "fires",
+   "lat": 17.31606,
+   "lon": 96.72886,
+   "title": "Fire detection (FRP 5.6 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 311.7 K, confidence 61%",
+   "props": {
+    "brightness_k": "311.7",
+    "frp_mw": 5.6,
+    "confidence": "61",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.2972-95.2152",
+   "layer": "fires",
+   "lat": 18.2972,
+   "lon": 95.21525,
+   "title": "Fire detection (FRP 5.6 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.87 K, confidence 46%",
+   "props": {
+    "brightness_k": "308.87",
+    "frp_mw": 5.6,
+    "confidence": "46",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-13.7657-99.4694",
+   "layer": "fires",
+   "lat": 13.76568,
+   "lon": 99.46939,
+   "title": "Fire detection (FRP 5.46 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 309.49 K, confidence 59%",
+   "props": {
+    "brightness_k": "309.49",
+    "frp_mw": 5.46,
+    "confidence": "59",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.9047-96.3511",
+   "layer": "fires",
+   "lat": 18.90465,
+   "lon": 96.3511,
+   "title": "Fire detection (FRP 5.4 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 311.15 K, confidence 57%",
+   "props": {
+    "brightness_k": "311.15",
+    "frp_mw": 5.4,
+    "confidence": "57",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.4657-99.9698",
+   "layer": "fires",
+   "lat": 16.46572,
+   "lon": 99.9698,
+   "title": "Fire detection (FRP 5.38 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 304.11 K, confidence 46%",
+   "props": {
+    "brightness_k": "304.11",
+    "frp_mw": 5.38,
+    "confidence": "46",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.2750-95.4935",
+   "layer": "fires",
+   "lat": 18.27499,
+   "lon": 95.49351,
+   "title": "Fire detection (FRP 5.36 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.19 K, confidence 65%",
+   "props": {
+    "brightness_k": "310.19",
+    "frp_mw": 5.36,
+    "confidence": "65",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-25.7892-96.6682",
+   "layer": "fires",
+   "lat": 25.7892,
+   "lon": 96.66818,
+   "title": "Fire detection (FRP 5.15 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 305.4 K, confidence 61%",
+   "props": {
+    "brightness_k": "305.4",
+    "frp_mw": 5.15,
+    "confidence": "61",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.8409-96.3430",
+   "layer": "fires",
+   "lat": 18.84087,
+   "lon": 96.34298,
+   "title": "Fire detection (FRP 5.11 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.77 K, confidence 28%",
+   "props": {
+    "brightness_k": "310.77",
+    "frp_mw": 5.11,
+    "confidence": "28",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-23.6106-97.8136",
+   "layer": "fires",
+   "lat": 23.61058,
+   "lon": 97.81363,
+   "title": "Fire detection (FRP 5.11 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 301.48 K, confidence 47%",
+   "props": {
+    "brightness_k": "301.48",
+    "frp_mw": 5.11,
+    "confidence": "47",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.9637-95.1568",
+   "layer": "fires",
+   "lat": 17.96371,
+   "lon": 95.15675,
+   "title": "Fire detection (FRP 5.04 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.34 K, confidence 58%",
+   "props": {
+    "brightness_k": "308.34",
+    "frp_mw": 5.04,
+    "confidence": "58",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-15.8159-99.6834",
+   "layer": "fires",
+   "lat": 15.81588,
+   "lon": 99.68341,
+   "title": "Fire detection (FRP 4.95 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.36 K, confidence 64%",
+   "props": {
+    "brightness_k": "310.36",
+    "frp_mw": 4.95,
+    "confidence": "64",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0915-25.0376-96.3067",
+   "layer": "fires",
+   "lat": 25.03756,
+   "lon": 96.30667,
+   "title": "Fire detection (FRP 4.84 MW)",
+   "time": "2026-12-02T09:15:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 305.92 K, confidence 59%",
+   "props": {
+    "brightness_k": "305.92",
+    "frp_mw": 4.84,
+    "confidence": "59",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0915"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-14.6420-99.4698",
+   "layer": "fires",
+   "lat": 14.64204,
+   "lon": 99.46983,
+   "title": "Fire detection (FRP 4.82 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 306.85 K, confidence 39%",
+   "props": {
+    "brightness_k": "306.85",
+    "frp_mw": 4.82,
+    "confidence": "39",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.0187-96.7370",
+   "layer": "fires",
+   "lat": 17.01873,
+   "lon": 96.73702,
+   "title": "Fire detection (FRP 4.74 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 307.88 K, confidence 26%",
+   "props": {
+    "brightness_k": "307.88",
+    "frp_mw": 4.74,
+    "confidence": "26",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.6132-95.8891",
+   "layer": "fires",
+   "lat": 17.61322,
+   "lon": 95.88908,
+   "title": "Fire detection (FRP 4.72 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 309.41 K, confidence 52%",
+   "props": {
+    "brightness_k": "309.41",
+    "frp_mw": 4.72,
+    "confidence": "52",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.2727-96.6951",
+   "layer": "fires",
+   "lat": 17.27268,
+   "lon": 96.69506,
+   "title": "Fire detection (FRP 4.71 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 309.91 K, confidence 63%",
+   "props": {
+    "brightness_k": "309.91",
+    "frp_mw": 4.71,
+    "confidence": "63",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.9028-95.2445",
+   "layer": "fires",
+   "lat": 17.90275,
+   "lon": 95.24454,
+   "title": "Fire detection (FRP 4.67 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 307.89 K, confidence 55%",
+   "props": {
+    "brightness_k": "307.89",
+    "frp_mw": 4.67,
+    "confidence": "55",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-17.3591-96.7777",
+   "layer": "fires",
+   "lat": 17.35908,
+   "lon": 96.7777,
+   "title": "Fire detection (FRP 4.23 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 310.06 K, confidence 64%",
+   "props": {
+    "brightness_k": "310.06",
+    "frp_mw": 4.23,
+    "confidence": "64",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.6005-96.5322",
+   "layer": "fires",
+   "lat": 17.60055,
+   "lon": 96.53223,
+   "title": "Fire detection (FRP 4.21 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 308.42 K, confidence 58%",
+   "props": {
+    "brightness_k": "308.42",
+    "frp_mw": 4.21,
+    "confidence": "58",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.0466-95.1569",
+   "layer": "fires",
+   "lat": 18.04658,
+   "lon": 95.15691,
+   "title": "Fire detection (FRP 4.2 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 307.59 K, confidence 57%",
+   "props": {
+    "brightness_k": "307.59",
+    "frp_mw": 4.2,
+    "confidence": "57",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.8361-95.7648",
+   "layer": "fires",
+   "lat": 17.83612,
+   "lon": 95.76476,
+   "title": "Fire detection (FRP 4.01 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 309.8 K, confidence 55%",
+   "props": {
+    "brightness_k": "309.8",
+    "frp_mw": 4.01,
+    "confidence": "55",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-17.5871-95.7775",
+   "layer": "fires",
+   "lat": 17.58705,
+   "lon": 95.7775,
+   "title": "Fire detection (FRP 3.86 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 307.39 K, confidence 50%",
+   "props": {
+    "brightness_k": "307.39",
+    "frp_mw": 3.86,
+    "confidence": "50",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0911-16.5593-95.7747",
+   "layer": "fires",
+   "lat": 16.55935,
+   "lon": 95.77466,
+   "title": "Fire detection (FRP 3.84 MW)",
+   "time": "2026-12-02T09:11:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 306.6 K, confidence 57%",
+   "props": {
+    "brightness_k": "306.6",
+    "frp_mw": 3.84,
+    "confidence": "57",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0911"
+   }
+  },
+  {
+   "id": "fires:2026-12-02-0913-18.4565-95.5870",
+   "layer": "fires",
+   "lat": 18.45647,
+   "lon": 95.58699,
+   "title": "Fire detection (FRP 2.67 MW)",
+   "time": "2026-12-02T09:13:00Z",
+   "severity": "info",
+   "summary": "MODIS active-fire pixel, brightness 305.57 K, confidence 53%",
+   "props": {
+    "brightness_k": "305.57",
+    "frp_mw": 2.67,
+    "confidence": "53",
+    "satellite": "A",
+    "instrument": null,
+    "daynight": "D",
+    "acq_date": "2026-12-02",
+    "acq_time": "0913"
+   }
+  }
+ ],
+ "total_in_bbox": 73,
+ "items_returned": 73,
+ "note": "VIIRS 24h CSV retired (404); MODIS fallback in use. Items sorted by FRP, capped."
+}

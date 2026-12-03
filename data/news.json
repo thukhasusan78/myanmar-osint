@@ -1,0 +1,97 @@
+{
+ "layer": "news",
+ "source": {
+  "name": "GDELT Project (DOC 2.0 ArtList)",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=50&format=json&sort=DateDesc&timespan=24h"
+ },
+ "fetched_at": "2026-12-03T09:54:26Z",
+ "count": 5,
+ "items": [
+  {
+   "id": "news:https://www.straitstimes.com/asia/se-asia/un-approved-carbon-credit-project-in-myanmar-under-fire",
+   "layer": "news",
+   "lat": null,
+   "lon": null,
+   "title": "UN - approved carbon credit project in Myanmar under fire",
+   "time": "2026-12-03T03:30:00Z",
+   "severity": null,
+   "summary": "straitstimes.com — UN - approved carbon credit project in Myanmar under fire",
+   "props": {
+    "url": "https://www.straitstimes.com/asia/se-asia/un-approved-carbon-credit-project-in-myanmar-under-fire",
+    "domain": "straitstimes.com",
+    "source_country": "Singapore",
+    "language": "English",
+    "social_image": "https://cassette.sphdigital.com.sg/image/straitstimes/0283d15c2dda58d40ca981d2c0998810ad13aff3fbccac88feedc7fda1aad80c?t=og"
+   }
+  },
+  {
+   "id": "news:https://www.aljazeera.net/politics/2026/12/3/%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%B6%D8%B1-50-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
+   "layer": "news",
+   "lat": null,
+   "lon": null,
+   "title": "العبودية المعاصرة .. 50 مليون إنسان ضحايا الاتجار بالبشر والعمل القسري",
+   "time": "2026-12-03T02:30:00Z",
+   "severity": null,
+   "summary": "aljazeera.net — العبودية المعاصرة .. 50 مليون إنسان ضحايا الاتجار بالبشر والعمل القسري",
+   "props": {
+    "url": "https://www.aljazeera.net/politics/2026/12/3/%D8%B9%D8%A8%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%B6%D8%B1-50-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A5%D9%86%D8%B3%D8%A7%D9%86-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
+    "domain": "aljazeera.net",
+    "source_country": "Israel",
+    "language": "Arabic",
+    "social_image": "https://www.aljazeera.net/wp-content/uploads/2020/06/21817857-1.jpg"
+   }
+  },
+  {
+   "id": "news:http://www.thejewishstar.com/stories/israel-should-take-october-7th-genocide-to-the-icj,27224",
+   "layer": "news",
+   "lat": null,
+   "lon": null,
+   "title": "Israel should take October 7th genocide to the ICJ | The Jewish Star",
+   "time": "2026-12-03T00:30:00Z",
+   "severity": null,
+   "summary": "thejewishstar.com — Israel should take October 7th genocide to the ICJ | The Jewish Star",
+   "props": {
+    "url": "http://www.thejewishstar.com/stories/israel-should-take-october-7th-genocide-to-the-icj,27224",
+    "domain": "thejewishstar.com",
+    "source_country": "Israel",
+    "language": "English",
+    "social_image": "https://gamma.creativecirclecdn.com/jewishstar/original/20261201-155303-b27-p25%20Kerstein_Web.jpg"
+   }
+  },
+  {
+   "id": "news:https://slguardian.org/rohingyas-proclaiming-a-genocide/",
+   "layer": "news",
+   "lat": null,
+   "lon": null,
+   "title": "Rohingyas : Proclaiming a Genocide",
+   "time": "2026-12-03T00:30:00Z",
+   "severity": null,
+   "summary": "slguardian.org — Rohingyas : Proclaiming a Genocide",
+   "props": {
+    "url": "https://slguardian.org/rohingyas-proclaiming-a-genocide/",
+    "domain": "slguardian.org",
+    "source_country": "Sri Lanka",
+    "language": "English",
+    "social_image": "https://slguardian.org/wp-content/uploads/2026/11/Myanmar-Briefing.jpg"
+   }
+  },
+  {
+   "id": "news:https://theelders.org/news/if-powerful-states-succeed-destroying-icc-it-may-never-be-rebuilt",
+   "layer": "news",
+   "lat": null,
+   "lon": null,
+   "title": "If powerful states succeed in destroying the ICC , it may never be rebuilt",
+   "time": "2026-12-02T23:30:00Z",
+   "severity": null,
+   "summary": "theelders.org — If powerful states succeed in destroying the ICC , it may never be rebuilt",
+   "props": {
+    "url": "https://theelders.org/news/if-powerful-states-succeed-destroying-icc-it-may-never-be-rebuilt",
+    "domain": "theelders.org",
+    "source_country": "United States",
+    "language": "English",
+    "social_image": "https://theelders.org/sites/default/files/styles/article/public/field/image/Website%20article%20feature%20images%20-%202026-12-02T104235.726.png?itok=Nyn1RaEZ"
+   }
+  }
+ ],
+ "note": "GDELT articles carry no coordinates; this is a list layer (lat/lon null). GDELT GEO endpoint returned 404 during verification and is not used."
+}

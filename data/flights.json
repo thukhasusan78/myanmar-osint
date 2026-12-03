@@ -1,0 +1,341 @@
+{
+ "layer": "flights",
+ "source": {
+  "name": "adsb.lol (community ADS-B)",
+  "url": "https://api.adsb.lol"
+ },
+ "fetched_at": "2026-12-03T10:14:59Z",
+ "count": 15,
+ "items": [
+  {
+   "id": "flights:8850b7",
+   "layer": "flights",
+   "lat": 19.796219,
+   "lon": 95.571883,
+   "title": "Flight THA320",
+   "time": "2026-12-03T10:15:00Z",
+   "severity": null,
+   "summary": "THA320 at 41000 ft, 35.7 kt, track 287.93",
+   "props": {
+    "hex": "8850b7",
+    "flight": "THA320",
+    "registration": "HS-TEW",
+    "type": "A333",
+    "alt_baro_ft": 41000,
+    "ground_speed_kt": 35.7,
+    "track": 287.93,
+    "squawk": "0450",
+    "on_ground": null,
+    "seen_pos_s": 2.812
+   }
+  },
+  {
+   "id": "flights:896682",
+   "layer": "flights",
+   "lat": 21.968307,
+   "lon": 96.543407,
+   "title": "Flight UAE388",
+   "time": "2026-12-03T10:15:00Z",
+   "severity": null,
+   "summary": "UAE388 at 41000 ft, 23.8 kt, track 157.75",
+   "props": {
+    "hex": "896682",
+    "flight": "UAE388",
+    "registration": "A6-EXT",
+    "type": "A359",
+    "alt_baro_ft": 41000,
+    "ground_speed_kt": 23.8,
+    "track": 157.75,
+    "squawk": "6225",
+    "on_ground": null,
+    "seen_pos_s": 0.012
+   }
+  },
+  {
+   "id": "flights:780a43",
+   "layer": "flights",
+   "lat": 20.880707,
+   "lon": 100.231803,
+   "title": "Flight HKC541",
+   "time": "2026-12-03T10:15:00Z",
+   "severity": null,
+   "summary": "HKC541 at 36000 ft, 420.6 kt, track 286.15",
+   "props": {
+    "hex": "780a43",
+    "flight": "HKC541",
+    "registration": "B-LNW",
+    "type": "A332",
+    "alt_baro_ft": 36000,
+    "ground_speed_kt": 420.6,
+    "track": 286.15,
+    "squawk": "5166",
+    "on_ground": null,
+    "seen_pos_s": 0.0
+   }
+  },
+  {
+   "id": "flights:704009",
+   "layer": "flights",
+   "lat": 16.235745,
+   "lon": 97.394584,
+   "title": "Flight MMA334",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "MMA334 at 25525 ft, 416.4 kt, track 307.59",
+   "props": {
+    "hex": "704009",
+    "flight": "MMA334",
+    "registration": "XY-ALJ",
+    "type": "A320",
+    "alt_baro_ft": 25525,
+    "ground_speed_kt": 416.4,
+    "track": 307.59,
+    "squawk": "0701",
+    "on_ground": null,
+    "seen_pos_s": 0.305
+   }
+  },
+  {
+   "id": "flights:68332b",
+   "layer": "flights",
+   "lat": 15.48509,
+   "lon": 98.707695,
+   "title": "Flight 68332B",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "68332B at 34000 ft, 449.3 kt, track 311.21",
+   "props": {
+    "hex": "68332b",
+    "flight": "68332B",
+    "registration": "UP-B3739",
+    "type": "B39M",
+    "alt_baro_ft": 34000,
+    "ground_speed_kt": 449.3,
+    "track": 311.21,
+    "squawk": null,
+    "on_ground": null,
+    "seen_pos_s": 30.85
+   }
+  },
+  {
+   "id": "flights:88596a",
+   "layer": "flights",
+   "lat": 18.564194,
+   "lon": 98.962293,
+   "title": "Flight TVJ108",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "TVJ108 at 4475 ft, 187.0 kt, track 0.0",
+   "props": {
+    "hex": "88596a",
+    "flight": "TVJ108",
+    "registration": "HS-VKJ",
+    "type": "A321",
+    "alt_baro_ft": 4475,
+    "ground_speed_kt": 187.0,
+    "track": 0.0,
+    "squawk": "7211",
+    "on_ground": null,
+    "seen_pos_s": 0.937
+   }
+  },
+  {
+   "id": "flights:880844",
+   "layer": "flights",
+   "lat": 18.766422,
+   "lon": 98.962919,
+   "title": "Flight AIQ3420",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "AIQ3420 at ground ft, 142.5 kt, track 0.0",
+   "props": {
+    "hex": "880844",
+    "flight": "AIQ3420",
+    "registration": "HS-BBD",
+    "type": "A320",
+    "alt_baro_ft": "ground",
+    "ground_speed_kt": 142.5,
+    "track": 0.0,
+    "squawk": null,
+    "on_ground": null,
+    "seen_pos_s": 0.075
+   }
+  },
+  {
+   "id": "flights:8832ea",
+   "layer": "flights",
+   "lat": 18.768582,
+   "lon": 98.966517,
+   "title": "Flight 8832EA",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "8832EA at ground ft, 2.2 kt, track None",
+   "props": {
+    "hex": "8832ea",
+    "flight": "8832EA",
+    "registration": "HS-LWJ",
+    "type": "B739",
+    "alt_baro_ft": "ground",
+    "ground_speed_kt": 2.2,
+    "track": null,
+    "squawk": null,
+    "on_ground": null,
+    "seen_pos_s": 26.386
+   }
+  },
+  {
+   "id": "flights:758773",
+   "layer": "flights",
+   "lat": 14.040298,
+   "lon": 99.053776,
+   "title": "Flight CEB014",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "CEB014 at 36000 ft, 437.4 kt, track 278.15",
+   "props": {
+    "hex": "758773",
+    "flight": "CEB014",
+    "registration": "RP-C3908",
+    "type": "A339",
+    "alt_baro_ft": 36000,
+    "ground_speed_kt": 437.4,
+    "track": 278.15,
+    "squawk": "2756",
+    "on_ground": null,
+    "seen_pos_s": 0.0
+   }
+  },
+  {
+   "id": "flights:88522d",
+   "layer": "flights",
+   "lat": 15.140929,
+   "lon": 99.129688,
+   "title": "Flight THA322",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "THA322 at 38300 ft, 502.0 kt, track 129.02",
+   "props": {
+    "hex": "88522d",
+    "flight": "THA322",
+    "registration": "HS-TQM",
+    "type": "B788",
+    "alt_baro_ft": 38300,
+    "ground_speed_kt": 502.0,
+    "track": 129.02,
+    "squawk": "4725",
+    "on_ground": null,
+    "seen_pos_s": 0.017
+   }
+  },
+  {
+   "id": "flights:76b86b",
+   "layer": "flights",
+   "lat": 18.266074,
+   "lon": 99.264621,
+   "title": "Flight TGW699",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "TGW699 at 18725 ft, 413.4 kt, track 158.28",
+   "props": {
+    "hex": "76b86b",
+    "flight": "TGW699",
+    "registration": "9V-NCK",
+    "type": "A21N",
+    "alt_baro_ft": 18725,
+    "ground_speed_kt": 413.4,
+    "track": 158.28,
+    "squawk": "6173",
+    "on_ground": null,
+    "seen_pos_s": 0.075
+   }
+  },
+  {
+   "id": "flights:880c43",
+   "layer": "flights",
+   "lat": 16.484161,
+   "lon": 99.405116,
+   "title": "Flight AIQ156",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "AIQ156 at 37975 ft, 439.8 kt, track 349.92",
+   "props": {
+    "hex": "880c43",
+    "flight": "AIQ156",
+    "registration": "HS-CBC",
+    "type": "A20N",
+    "alt_baro_ft": 37975,
+    "ground_speed_kt": 439.8,
+    "track": 349.92,
+    "squawk": "7250",
+    "on_ground": null,
+    "seen_pos_s": 15.598
+   }
+  },
+  {
+   "id": "flights:886290",
+   "layer": "flights",
+   "lat": 14.310577,
+   "lon": 99.426173,
+   "title": "Flight TAX230",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "TAX230 at 23100 ft, 388.7 kt, track 299.6",
+   "props": {
+    "hex": "886290",
+    "flight": "TAX230",
+    "registration": "HS-XTP",
+    "type": "A333",
+    "alt_baro_ft": 23100,
+    "ground_speed_kt": 388.7,
+    "track": 299.6,
+    "squawk": "0723",
+    "on_ground": null,
+    "seen_pos_s": 0.0
+   }
+  },
+  {
+   "id": "flights:89672f",
+   "layer": "flights",
+   "lat": 14.572387,
+   "lon": 99.711095,
+   "title": "Flight ETD406",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "ETD406 at 26350 ft, 393.6 kt, track 116.24",
+   "props": {
+    "hex": "89672f",
+    "flight": "ETD406",
+    "registration": "A6-XWO",
+    "type": "A35K",
+    "alt_baro_ft": 26350,
+    "ground_speed_kt": 393.6,
+    "track": 116.24,
+    "squawk": "4344",
+    "on_ground": null,
+    "seen_pos_s": 0.504
+   }
+  },
+  {
+   "id": "flights:800c42",
+   "layer": "flights",
+   "lat": 14.458237,
+   "lon": 99.927426,
+   "title": "Flight AIC2332",
+   "time": "2026-12-03T10:15:05Z",
+   "severity": null,
+   "summary": "AIC2332 at 22125 ft, 352.8 kt, track 112.49",
+   "props": {
+    "hex": "800c42",
+    "flight": "AIC2332",
+    "registration": "VT-CIG",
+    "type": "A20N",
+    "alt_baro_ft": 22125,
+    "ground_speed_kt": 352.8,
+    "track": 112.49,
+    "squawk": "0523",
+    "on_ground": null,
+    "seen_pos_s": 0.266
+   }
+  }
+ ]
+}

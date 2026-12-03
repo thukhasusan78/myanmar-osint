@@ -1,0 +1,3820 @@
+{
+ "layer": "satellites",
+ "source": {
+  "name": "CelesTrak TLE (stations + weather + visual)",
+  "url": "https://celestrak.org/NORAD/elements/gp.php"
+ },
+ "fetched_at": "2026-12-03T10:15:15Z",
+ "count": 238,
+ "items": [
+  {
+   "id": "satellites:25544",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ISS (ZARYA)",
+   "time": null,
+   "severity": null,
+   "summary": "ISS (ZARYA) (NORAD 25544, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25544",
+    "group": "stations",
+    "tle_line1": "1 25544U 98067A   26336.81239735  .00006265  00000+0  11889-3 0  9996",
+    "tle_line2": "2 25544  51.6311 185.5790 0007431  88.8101 271.3739 15.49691666597898"
+   }
+  },
+  {
+   "id": "satellites:36086",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "POISK",
+   "time": null,
+   "severity": null,
+   "summary": "POISK (NORAD 36086, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "36086",
+    "group": "stations",
+    "tle_line1": "1 36086U 09060A   26336.81239735  .00006265  00000+0  11889-3 0  9994",
+    "tle_line2": "2 36086  51.6311 185.5790 0007431  88.8101 271.3739 15.49691666587069"
+   }
+  },
+  {
+   "id": "satellites:48274",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CSS (TIANHE)",
+   "time": null,
+   "severity": null,
+   "summary": "CSS (TIANHE) (NORAD 48274, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "48274",
+    "group": "stations",
+    "tle_line1": "1 48274U 21035A   26336.16761173  .00014622  00000+0  17984-3 0  9994",
+    "tle_line2": "2 48274  41.4710  21.1219 0008952 336.0403  24.0018 15.59913831319400"
+   }
+  },
+  {
+   "id": "satellites:49044",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ISS (NAUKA)",
+   "time": null,
+   "severity": null,
+   "summary": "ISS (NAUKA) (NORAD 49044, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "49044",
+    "group": "stations",
+    "tle_line1": "1 49044U 21066A   26336.81239735  .00006265  00000+0  11889-3 0  9992",
+    "tle_line2": "2 49044  51.6311 185.5790 0007431  88.8101 271.3739 15.49691666587269"
+   }
+  },
+  {
+   "id": "satellites:53239",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CSS (WENTIAN)",
+   "time": null,
+   "severity": null,
+   "summary": "CSS (WENTIAN) (NORAD 53239, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "53239",
+    "group": "stations",
+    "tle_line1": "1 53239U 22085A   26336.16761172  .00014622  00000+0  17984-3 0  9996",
+    "tle_line2": "2 53239  41.4710  21.1219 0008952 336.0403  24.0018 15.59913831288233"
+   }
+  },
+  {
+   "id": "satellites:54216",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CSS (MENGTIAN)",
+   "time": null,
+   "severity": null,
+   "summary": "CSS (MENGTIAN) (NORAD 54216, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "54216",
+    "group": "stations",
+    "tle_line1": "1 54216U 22143A   26336.16761167  .00013808  00000+0  17008-3 0  9993",
+    "tle_line2": "2 54216  41.4710  21.1219 0008952 336.0299  24.0121 15.59913027308798"
+   }
+  },
+  {
+   "id": "satellites:66515",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SZ-21 MODULE",
+   "time": null,
+   "severity": null,
+   "summary": "SZ-21 MODULE (NORAD 66515, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "66515",
+    "group": "stations",
+    "tle_line1": "1 66515U 25246C   26336.25921653  .00180897  21380-4  27820-3 0  9998",
+    "tle_line2": "2 66515  41.4656 325.2623 0012304 168.4533 191.6605 16.03371846 60434"
+   }
+  },
+  {
+   "id": "satellites:66906",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DUPLEX",
+   "time": null,
+   "severity": null,
+   "summary": "DUPLEX (NORAD 66906, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "66906",
+    "group": "stations",
+    "tle_line1": "1 66906U 98067XT  26336.79838878  .00082481  00000+0  41984-3 0  9996",
+    "tle_line2": "2 66906  51.6202 148.5532 0003055 181.3110 178.7884 15.80705062 57145"
+   }
+  },
+  {
+   "id": "satellites:67683",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "KNACKSAT-2",
+   "time": null,
+   "severity": null,
+   "summary": "KNACKSAT-2 (NORAD 67683, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "67683",
+    "group": "stations",
+    "tle_line1": "1 67683U 98067YA  26336.69435513  .00154961  00000+0  63032-3 0  9998",
+    "tle_line2": "2 67683  51.6207 154.6316 0005743 177.3529 182.7506 15.85197801 46747"
+   }
+  },
+  {
+   "id": "satellites:67685",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GXIBA-1",
+   "time": null,
+   "severity": null,
+   "summary": "GXIBA-1 (NORAD 67685, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "67685",
+    "group": "stations",
+    "tle_line1": "1 67685U 98067YC  26336.77424182  .00598591  18281-3  84648-3 0  9990",
+    "tle_line2": "2 67685  51.6086 146.7252 0005136 246.4801 113.5671 16.05059684 46858"
+   }
+  },
+  {
+   "id": "satellites:68837",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "PROGRESS-MS 34",
+   "time": null,
+   "severity": null,
+   "summary": "PROGRESS-MS 34 (NORAD 68837, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "68837",
+    "group": "stations",
+    "tle_line1": "1 68837U 26093A   26336.81239735  .00006265  00000+0  11889-3 0  9998",
+    "tle_line2": "2 68837  51.6311 185.5790 0007431  88.8101 271.3739 15.49691666588193"
+   }
+  },
+  {
+   "id": "satellites:69049",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANZHOU-10",
+   "time": null,
+   "severity": null,
+   "summary": "TIANZHOU-10 (NORAD 69049, group stations) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "69049",
+    "group": "stations",
+    "tle_line1": "1 69049U 26102A   26336.16761173  .00014622  00000+0  17984-3 0  9997",
+    "tle_line2": "2 69049  41.4710  21.1219 0008952 336.0403  24.0018 15.59913831311810"
+   }
+  },
+  {
+   "id": "satellites:28054",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DMSP 5D-3 F16 (USA 172)",
+   "time": null,
+   "severity": null,
+   "summary": "DMSP 5D-3 F16 (USA 172) (NORAD 28054, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28054",
+    "group": "weather",
+    "tle_line1": "1 28054U 03048A   26336.95152979  .00000021  00000+0  34413-4 0  9992",
+    "tle_line2": "2 28054  98.9763   1.7964 0007501  36.7994  77.9792 14.14504042193347"
+   }
+  },
+  {
+   "id": "satellites:28912",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOSAT-9 (MSG-2)",
+   "time": null,
+   "severity": null,
+   "summary": "METEOSAT-9 (MSG-2) (NORAD 28912, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28912",
+    "group": "weather",
+    "tle_line1": "1 28912U 05049B   26336.94528878  .00000126  00000+0  00000+0 0  9998",
+    "tle_line2": "2 28912   9.7432  52.4766 0001732 325.0265  80.2353  1.00273548  8699"
+   }
+  },
+  {
+   "id": "satellites:29522",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DMSP 5D-3 F17 (USA 191)",
+   "time": null,
+   "severity": null,
+   "summary": "DMSP 5D-3 F17 (USA 191) (NORAD 29522, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "29522",
+    "group": "weather",
+    "tle_line1": "1 29522U 06050A   26336.95582597  .00000099  00000+0  73451-4 0  9992",
+    "tle_line2": "2 29522  98.7412 340.1096 0009232 296.8742  63.1487 14.15030235 36293"
+   }
+  },
+  {
+   "id": "satellites:32958",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3A",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3A (NORAD 32958, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "32958",
+    "group": "weather",
+    "tle_line1": "1 32958U 08026A   26336.43067707  .00000059  00000+0  48356-4 0  9990",
+    "tle_line2": "2 32958  98.7073 274.2358 0008947  10.7458 349.3907 14.19602077959271"
+   }
+  },
+  {
+   "id": "satellites:35491",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "EWS-G3 (GOES 14)",
+   "time": null,
+   "severity": null,
+   "summary": "EWS-G3 (GOES 14) (NORAD 35491, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "35491",
+    "group": "weather",
+    "tle_line1": "1 35491U 09033A   26336.91861983  .00000044  00000+0  00000+0 0  9998",
+    "tle_line2": "2 35491   2.1223  80.7124 0003047 225.6473 157.4868  1.00270888  8280"
+   }
+  },
+  {
+   "id": "satellites:35951",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DMSP 5D-3 F18 (USA 210)",
+   "time": null,
+   "severity": null,
+   "summary": "DMSP 5D-3 F18 (USA 210) (NORAD 35951, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "35951",
+    "group": "weather",
+    "tle_line1": "1 35951U 09057A   26336.93529063  .00000169  00000+0  11046-3 0  9991",
+    "tle_line2": "2 35951  98.9249 317.5176 0011709 128.2546 231.9683 14.14972121883454"
+   }
+  },
+  {
+   "id": "satellites:36411",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "EWS-G2 (GOES 15)",
+   "time": null,
+   "severity": null,
+   "summary": "EWS-G2 (GOES 15) (NORAD 36411, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "36411",
+    "group": "weather",
+    "tle_line1": "1 36411U 10008A   26336.91861983  .00000028  00000+0  00000+0 0  9997",
+    "tle_line2": "2 36411   1.7279  81.5098 0002870 125.4926 258.7907  1.00273088 61330"
+   }
+  },
+  {
+   "id": "satellites:37214",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3B",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3B (NORAD 37214, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "37214",
+    "group": "weather",
+    "tle_line1": "1 37214U 10059A   26336.97314120 -.00000294  00000+0 -12859-3 0  9993",
+    "tle_line2": "2 37214  98.9413  23.5132 0023090  69.2067  28.3000 14.14870692831291"
+   }
+  },
+  {
+   "id": "satellites:37849",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SUOMI NPP",
+   "time": null,
+   "severity": null,
+   "summary": "SUOMI NPP (NORAD 37849, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "37849",
+    "group": "weather",
+    "tle_line1": "1 37849U 11061A   26335.67272157  .00000058  00000+0  48480-4 0  9996",
+    "tle_line2": "2 37849  98.8147 275.5263 0001509 168.0278 192.0934 14.19546658782203"
+   }
+  },
+  {
+   "id": "satellites:38552",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOSAT-10 (MSG-3)",
+   "time": null,
+   "severity": null,
+   "summary": "METEOSAT-10 (MSG-3) (NORAD 38552, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "38552",
+    "group": "weather",
+    "tle_line1": "1 38552U 12035B   26336.04661025 -.00000002  00000+0  00000+0 0  9999",
+    "tle_line2": "2 38552   5.0678  60.0837 0001611 188.3370 199.6760  1.00267148 52547"
+   }
+  },
+  {
+   "id": "satellites:38771",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METOP-B",
+   "time": null,
+   "severity": null,
+   "summary": "METOP-B (NORAD 38771, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "38771",
+    "group": "weather",
+    "tle_line1": "1 38771U 12049A   26336.91468194  .00000050  00000+0  42411-4 0  9994",
+    "tle_line2": "2 38771  98.6286  24.8545 0001959 190.5640 169.5497 14.21477029737234"
+   }
+  },
+  {
+   "id": "satellites:39216",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "INSAT-3D",
+   "time": null,
+   "severity": null,
+   "summary": "INSAT-3D (NORAD 39216, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "39216",
+    "group": "weather",
+    "tle_line1": "1 39216U 13038B   26336.87984609 -.00000332  00000+0  00000+0 0  9994",
+    "tle_line2": "2 39216   2.3580  80.2892 0001887 177.6537 260.0437  1.00273030 48774"
+   }
+  },
+  {
+   "id": "satellites:39260",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3C",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3C (NORAD 39260, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "39260",
+    "group": "weather",
+    "tle_line1": "1 39260U 13052A   26336.95171742  .00000071  00000+0  57242-4 0  9998",
+    "tle_line2": "2 39260  98.5241 303.2816 0013534 257.2316 102.7346 14.15787692682443"
+   }
+  },
+  {
+   "id": "satellites:40069",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOR-M 2",
+   "time": null,
+   "severity": null,
+   "summary": "METEOR-M 2 (NORAD 40069, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "40069",
+    "group": "weather",
+    "tle_line1": "1 40069U 14037A   26336.93844434 -.00000276  00000+0 -10685-3 0  9992",
+    "tle_line2": "2 40069  98.5369 306.9028 0004613 267.8272  92.2377 14.21502898643291"
+   }
+  },
+  {
+   "id": "satellites:40267",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "HIMAWARI-8",
+   "time": null,
+   "severity": null,
+   "summary": "HIMAWARI-8 (NORAD 40267, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "40267",
+    "group": "weather",
+    "tle_line1": "1 40267U 14060A   26336.97514269 -.00000269  00000+0  00000+0 0  9999",
+    "tle_line2": "2 40267   0.0338  75.6974 0000605 175.4264 312.4370  1.00271624 44453"
+   }
+  },
+  {
+   "id": "satellites:40367",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 2G",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 2G (NORAD 40367, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "40367",
+    "group": "weather",
+    "tle_line1": "1 40367U 14090A   26336.81823780 -.00000296  00000+0  00000+0 0  9997",
+    "tle_line2": "2 40367   6.0600  70.7297 0002341 198.4156 196.3634  1.00281299 43696"
+   }
+  },
+  {
+   "id": "satellites:40732",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOSAT-11 (MSG-4)",
+   "time": null,
+   "severity": null,
+   "summary": "METEOSAT-11 (MSG-4) (NORAD 40732, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "40732",
+    "group": "weather",
+    "tle_line1": "1 40732U 15034A   26336.04851693  .00000071  00000+0  00000+0 0  9991",
+    "tle_line2": "2 40732   3.6210  69.8787 0000396  82.5769 305.7336  1.00281903  8908"
+   }
+  },
+  {
+   "id": "satellites:41105",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ELEKTRO-L 2",
+   "time": null,
+   "severity": null,
+   "summary": "ELEKTRO-L 2 (NORAD 41105, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41105",
+    "group": "weather",
+    "tle_line1": "1 41105U 15074A   26336.04366356 -.00000114  00000+0  00000+0 0  9996",
+    "tle_line2": "2 41105   7.1123  68.4207 0003649 216.7699 146.9138  1.00271071 40191"
+   }
+  },
+  {
+   "id": "satellites:41335",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SENTINEL-3A",
+   "time": null,
+   "severity": null,
+   "summary": "SENTINEL-3A (NORAD 41335, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41335",
+    "group": "weather",
+    "tle_line1": "1 41335U 16011A   26336.94899565  .00000048  00000+0  37701-4 0  9993",
+    "tle_line2": "2 41335  98.6276  41.9009 0000948  83.9744 276.1544 14.26739784562121"
+   }
+  },
+  {
+   "id": "satellites:41752",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "INSAT-3DR",
+   "time": null,
+   "severity": null,
+   "summary": "INSAT-3DR (NORAD 41752, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41752",
+    "group": "weather",
+    "tle_line1": "1 41752U 16054A   26336.91830888 -.00000071  00000+0  00000+0 0  9997",
+    "tle_line2": "2 41752   0.1433  86.2281 0013561 184.0369 206.0980  1.00271452 37519"
+   }
+  },
+  {
+   "id": "satellites:41836",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "HIMAWARI-9",
+   "time": null,
+   "severity": null,
+   "summary": "HIMAWARI-9 (NORAD 41836, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41836",
+    "group": "weather",
+    "tle_line1": "1 41836U 16064A   26336.48395278 -.00000270  00000+0  00000+0 0  9993",
+    "tle_line2": "2 41836   0.0158 271.6477 0001920  28.9240  85.7399  1.00268763 36899"
+   }
+  },
+  {
+   "id": "satellites:41866",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GOES 16",
+   "time": null,
+   "severity": null,
+   "summary": "GOES 16 (NORAD 41866, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41866",
+    "group": "weather",
+    "tle_line1": "1 41866U 16071A   26336.93103903 -.00000085  00000+0  00000+0 0  9990",
+    "tle_line2": "2 41866   0.7575  83.4424 0002744 183.1604  35.6259  1.00272082 36793"
+   }
+  },
+  {
+   "id": "satellites:41882",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 4A",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 4A (NORAD 41882, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41882",
+    "group": "weather",
+    "tle_line1": "1 41882U 16077A   26336.71258061 -.00000349  00000+0  00000+0 0  9999",
+    "tle_line2": "2 41882   2.7477  78.1694 0009029 175.0314 199.5057  1.00275238 36629"
+   }
+  },
+  {
+   "id": "satellites:41884",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM05",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM05 (NORAD 41884, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41884",
+    "group": "weather",
+    "tle_line1": "1 41884U 16078A   26336.81094310  .00027082  00000+0  26521-3 0  9990",
+    "tle_line2": "2 41884  34.9538 217.5032 0007663 317.5180  42.4954 15.65039156555112"
+   }
+  },
+  {
+   "id": "satellites:41885",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM04",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM04 (NORAD 41885, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41885",
+    "group": "weather",
+    "tle_line1": "1 41885U 16078B   26336.80043074  .00045376  00000+0  30973-3 0  9993",
+    "tle_line2": "2 41885  34.9282 174.2546 0006161   7.9789 352.1037 15.73666409555462"
+   }
+  },
+  {
+   "id": "satellites:41886",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM02",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM02 (NORAD 41886, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41886",
+    "group": "weather",
+    "tle_line1": "1 41886U 16078C   26336.74537336  .00148801  00000+0  59919-3 0  9994",
+    "tle_line2": "2 41886  34.9351 160.3701 0006551  10.4065 349.6803 15.84944543555718"
+   }
+  },
+  {
+   "id": "satellites:41887",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM01",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM01 (NORAD 41887, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41887",
+    "group": "weather",
+    "tle_line1": "1 41887U 16078D   26336.96345231  .00029483  00000+0  27614-3 0  9991",
+    "tle_line2": "2 41887  34.9368 215.8799 0007433 316.3720  43.6419 15.66137864555103"
+   }
+  },
+  {
+   "id": "satellites:41888",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM08",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM08 (NORAD 41888, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41888",
+    "group": "weather",
+    "tle_line1": "1 41888U 16078E   26336.79666294  .00037643  00000+0  28537-3 0  9990",
+    "tle_line2": "2 41888  34.9396 190.6642 0007895 348.4836  11.5711 15.71220603555400"
+   }
+  },
+  {
+   "id": "satellites:41890",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM07",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM07 (NORAD 41890, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41890",
+    "group": "weather",
+    "tle_line1": "1 41890U 16078G   26336.94209063  .00037632  00000+0  28943-3 0  9996",
+    "tle_line2": "2 41890  34.9406 177.9681 0006430   6.5455 353.5357 15.70893862555451"
+   }
+  },
+  {
+   "id": "satellites:41891",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CYGFM03",
+   "time": null,
+   "severity": null,
+   "summary": "CYGFM03 (NORAD 41891, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41891",
+    "group": "weather",
+    "tle_line1": "1 41891U 16078H   26336.85168275  .00037088  00000+0  28576-3 0  9993",
+    "tle_line2": "2 41891  34.9366 180.4886 0006240 354.3995   5.6663 15.70854486555415"
+   }
+  },
+  {
+   "id": "satellites:43010",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3D",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3D (NORAD 43010, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43010",
+    "group": "weather",
+    "tle_line1": "1 43010U 17072A   26336.93263962 -.00000003  00000+0  20594-4 0  9992",
+    "tle_line2": "2 43010  99.0367 314.5961 0000741 324.5907  35.5219 14.19771469468939"
+   }
+  },
+  {
+   "id": "satellites:43013",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "NOAA 20 (JPSS-1)",
+   "time": null,
+   "severity": null,
+   "summary": "NOAA 20 (JPSS-1) (NORAD 43013, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43013",
+    "group": "weather",
+    "tle_line1": "1 43013U 17073A   26336.88493590  .00000042  00000+0  40800-4 0  9996",
+    "tle_line2": "2 43013  98.7373 274.8970 0001674 110.2973 249.8383 14.19552498468405"
+   }
+  },
+  {
+   "id": "satellites:43226",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GOES 17",
+   "time": null,
+   "severity": null,
+   "summary": "GOES 17 (NORAD 43226, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43226",
+    "group": "weather",
+    "tle_line1": "1 43226U 18022A   26336.59895991 -.00000177  00000+0  00000+0 0  9999",
+    "tle_line2": "2 43226   1.3688  83.0507 0001475 203.9203 270.6127  1.00271567 32115"
+   }
+  },
+  {
+   "id": "satellites:43437",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SENTINEL-3B",
+   "time": null,
+   "severity": null,
+   "summary": "SENTINEL-3B (NORAD 43437, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43437",
+    "group": "weather",
+    "tle_line1": "1 43437U 18039A   26336.64164413  .00000052  00000+0  39577-4 0  9992",
+    "tle_line2": "2 43437  98.6279  41.7479 0001318 121.5819 238.5490 14.26735419448140"
+   }
+  },
+  {
+   "id": "satellites:43491",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 2H",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 2H (NORAD 43491, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43491",
+    "group": "weather",
+    "tle_line1": "1 43491U 18050A   26336.91746375 -.00000124  00000+0  00000+0 0  9993",
+    "tle_line2": "2 43491   3.4597  76.9900 0002659 173.3373 231.0191  1.00274695 31130"
+   }
+  },
+  {
+   "id": "satellites:43689",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METOP-C",
+   "time": null,
+   "severity": null,
+   "summary": "METOP-C (NORAD 43689, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43689",
+    "group": "weather",
+    "tle_line1": "1 43689U 18087A   26336.92928114  .00000056  00000+0  45754-4 0  9999",
+    "tle_line2": "2 43689  98.7221  33.9832 0001773  98.3409 261.7969 14.21478010418809"
+   }
+  },
+  {
+   "id": "satellites:43823",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GEO-KOMPSAT-2A",
+   "time": null,
+   "severity": null,
+   "summary": "GEO-KOMPSAT-2A (NORAD 43823, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43823",
+    "group": "weather",
+    "tle_line1": "1 43823U 18100A   26336.98123595  .00000000  00000+0  00000+0 0  9990",
+    "tle_line2": "2 43823   0.0176  75.5098 0000364  26.6358  91.1604  1.00266749 29325"
+   }
+  },
+  {
+   "id": "satellites:44387",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOR-M2 2",
+   "time": null,
+   "severity": null,
+   "summary": "METEOR-M2 2 (NORAD 44387, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "44387",
+    "group": "weather",
+    "tle_line1": "1 44387U 19038A   26336.97364321 -.00000226  00000+0 -77913-4 0  9994",
+    "tle_line2": "2 44387  98.9317 326.8948 0000354 197.8894 162.2272 14.24405078385321"
+   }
+  },
+  {
+   "id": "satellites:47719",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARKTIKA-M 1",
+   "time": null,
+   "severity": null,
+   "summary": "ARKTIKA-M 1 (NORAD 47719, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "47719",
+    "group": "weather",
+    "tle_line1": "1 47719U 21016A   26335.96251924 -.00000245  00000+0  00000+0 0  9995",
+    "tle_line2": "2 47719  63.3088  32.8038 7343097 270.7401  13.9399  2.00626775 42157"
+   }
+  },
+  {
+   "id": "satellites:49008",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3E",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3E (NORAD 49008, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "49008",
+    "group": "weather",
+    "tle_line1": "1 49008U 21062A   26336.96993093 -.00000204  00000+0 -75659-4 0  9993",
+    "tle_line2": "2 49008  98.7550 338.5415 0002874  80.1362 280.0139 14.19756817280537"
+   }
+  },
+  {
+   "id": "satellites:51850",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GOES 18",
+   "time": null,
+   "severity": null,
+   "summary": "GOES 18 (NORAD 51850, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "51850",
+    "group": "weather",
+    "tle_line1": "1 51850U 22021A   26336.97047181  .00000103  00000+0  00000+0 0  9995",
+    "tle_line2": "2 51850   0.0521 108.6346 0000435 196.2103 339.3570  1.00270939  8280"
+   }
+  },
+  {
+   "id": "satellites:54234",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "NOAA 21 (JPSS-2)",
+   "time": null,
+   "severity": null,
+   "summary": "NOAA 21 (JPSS-2) (NORAD 54234, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "54234",
+    "group": "weather",
+    "tle_line1": "1 54234U 22150A   26336.91522059  .00000026  00000+0  32983-4 0  9997",
+    "tle_line2": "2 54234  98.7235 272.9723 0002799  77.1296 283.0193 14.19561752210487"
+   }
+  },
+  {
+   "id": "satellites:54743",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOSAT-12 (MTG-I1)",
+   "time": null,
+   "severity": null,
+   "summary": "METEOSAT-12 (MTG-I1) (NORAD 54743, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "54743",
+    "group": "weather",
+    "tle_line1": "1 54743U 22170C   26336.68788046 -.00000003  00000+0  00000+0 0  9994",
+    "tle_line2": "2 54743   0.7865  26.2545 0002857  72.1408 220.4038  1.00270986 14657"
+   }
+  },
+  {
+   "id": "satellites:55973",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 03",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 03 (NORAD 55973, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "55973",
+    "group": "weather",
+    "tle_line1": "1 55973U 23039A   26336.98523095  .00014637  00000+0  24503-3 0  9994",
+    "tle_line2": "2 55973  97.5202 158.2140 0001415 181.6552 178.4696 15.51981373206974"
+   }
+  },
+  {
+   "id": "satellites:55974",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 04",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 04 (NORAD 55974, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "55974",
+    "group": "weather",
+    "tle_line1": "1 55974U 23039B   26336.96480931  .00014379  00000+0  23397-3 0  9997",
+    "tle_line2": "2 55974  97.5142 157.3764 0003114 167.4426 192.6905 15.52776774206991"
+   }
+  },
+  {
+   "id": "satellites:55975",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 05",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 05 (NORAD 55975, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "55975",
+    "group": "weather",
+    "tle_line1": "1 55975U 23039C   26336.97481939  .00014025  00000+0  23547-3 0  9993",
+    "tle_line2": "2 55975  97.5243 157.7793 0001347 186.2802 173.8434 15.51909403206953"
+   }
+  },
+  {
+   "id": "satellites:55976",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 06",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 06 (NORAD 55976, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "55976",
+    "group": "weather",
+    "tle_line1": "1 55976U 23039D   26336.98121934  .00015148  00000+0  24768-3 0  9994",
+    "tle_line2": "2 55976  97.5230 158.6040 0001831 154.4374 205.6969 15.52631917206998"
+   }
+  },
+  {
+   "id": "satellites:56232",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3G",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3G (NORAD 56232, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "56232",
+    "group": "weather",
+    "tle_line1": "1 56232U 23055A   26336.92664274  .00015166  00000+0  24979-3 0  9995",
+    "tle_line2": "2 56232  49.9910 195.9030 0004250 336.9931  23.0845 15.52478787206233"
+   }
+  },
+  {
+   "id": "satellites:57166",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOR-M2 3",
+   "time": null,
+   "severity": null,
+   "summary": "METEOR-M2 3 (NORAD 57166, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57166",
+    "group": "weather",
+    "tle_line1": "1 57166U 23091A   26337.00835019 -.00000018  00000+0  10688-4 0  9993",
+    "tle_line2": "2 57166  98.5870  28.3344 0004697  50.9983 309.1614 14.24057637178546"
+   }
+  },
+  {
+   "id": "satellites:57399",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 07",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 07 (NORAD 57399, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57399",
+    "group": "weather",
+    "tle_line1": "1 57399U 23101A   26336.96074118  .00004265  00000+0  14273-3 0  9992",
+    "tle_line2": "2 57399  97.2393  23.7381 0000828 222.0054 138.1124 15.31494293187462"
+   }
+  },
+  {
+   "id": "satellites:57400",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 08",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 08 (NORAD 57400, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57400",
+    "group": "weather",
+    "tle_line1": "1 57400U 23101B   26336.92756340  .00004297  00000+0  14382-3 0  9991",
+    "tle_line2": "2 57400  97.2382  23.4509 0002360 219.0538 141.0534 15.31486127187452"
+   }
+  },
+  {
+   "id": "satellites:57401",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 09",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 09 (NORAD 57401, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57401",
+    "group": "weather",
+    "tle_line1": "1 57401U 23101C   26336.97547529  .00004333  00000+0  14496-3 0  9991",
+    "tle_line2": "2 57401  97.2342  22.8220 0001568 244.3110 115.7970 15.31494653187464"
+   }
+  },
+  {
+   "id": "satellites:57402",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 10",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 10 (NORAD 57402, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57402",
+    "group": "weather",
+    "tle_line1": "1 57402U 23101D   26336.94269520  .00004437  00000+0  14844-3 0  9993",
+    "tle_line2": "2 57402  97.2420  24.0198 0002489 241.4354 118.6638 15.31479702187451"
+   }
+  },
+  {
+   "id": "satellites:57490",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3F",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3F (NORAD 57490, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57490",
+    "group": "weather",
+    "tle_line1": "1 57490U 23111A   26336.94862834  .00000013  00000+0  26395-4 0  9999",
+    "tle_line2": "2 57490  98.6661  43.6477 0000860  76.7050 283.4222 14.19962424172817"
+   }
+  },
+  {
+   "id": "satellites:58584",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARKTIKA-M 2",
+   "time": null,
+   "severity": null,
+   "summary": "ARKTIKA-M 2 (NORAD 58584, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58584",
+    "group": "weather",
+    "tle_line1": "1 58584U 23198A   26336.24853205  .00000132  00000+0  00000+0 0  9996",
+    "tle_line2": "2 58584  63.2137 135.2751 6961054 266.9958  18.4428  2.00600574 21693"
+   }
+  },
+  {
+   "id": "satellites:58645",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 11",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 11 (NORAD 58645, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58645",
+    "group": "weather",
+    "tle_line1": "1 58645U 23205A   26336.97475959  .00003643  00000+0  13406-3 0  9997",
+    "tle_line2": "2 58645  97.3362 355.9744 0010032 120.0696 240.1540 15.28451942163295"
+   }
+  },
+  {
+   "id": "satellites:58646",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 12",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 12 (NORAD 58646, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58646",
+    "group": "weather",
+    "tle_line1": "1 58646U 23205B   26336.97811174  .00003714  00000+0  13853-3 0  9996",
+    "tle_line2": "2 58646  97.3353 355.6350 0008572 109.5004 250.7162 15.28001241163275"
+   }
+  },
+  {
+   "id": "satellites:58647",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 13",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 13 (NORAD 58647, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58647",
+    "group": "weather",
+    "tle_line1": "1 58647U 23205C   26337.01063582  .00003838  00000+0  14308-3 0  9998",
+    "tle_line2": "2 58647  97.3379 355.9986 0007527  93.7673 266.4428 15.28009280163277"
+   }
+  },
+  {
+   "id": "satellites:58648",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 14",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 14 (NORAD 58648, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58648",
+    "group": "weather",
+    "tle_line1": "1 58648U 23205D   26336.99523461  .00003781  00000+0  14091-3 0  9998",
+    "tle_line2": "2 58648  97.3320 355.0288 0009189  96.6086 263.6200 15.28018676163272"
+   }
+  },
+  {
+   "id": "satellites:58660",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 19",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 19 (NORAD 58660, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58660",
+    "group": "weather",
+    "tle_line1": "1 58660U 23208A   26336.91610082  .00006357  00000+0  19566-3 0  9997",
+    "tle_line2": "2 58660  97.4633  94.5267 0006123  79.0493 281.1438 15.33995262163176"
+   }
+  },
+  {
+   "id": "satellites:58661",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 20",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 20 (NORAD 58661, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58661",
+    "group": "weather",
+    "tle_line1": "1 58661U 23208B   26336.95306812  .00006542  00000+0  19370-3 0  9994",
+    "tle_line2": "2 58661  97.4583  95.3832 0008258  82.1798 278.0383 15.35198738163294"
+   }
+  },
+  {
+   "id": "satellites:58662",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 21",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 21 (NORAD 58662, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58662",
+    "group": "weather",
+    "tle_line1": "1 58662U 23208C   26336.92292054  .00007817  00000+0  21123-3 0  9999",
+    "tle_line2": "2 58662  97.4649  98.8370 0007841  75.4561 284.7553 15.37995555163470"
+   }
+  },
+  {
+   "id": "satellites:58663",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 22",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 22 (NORAD 58663, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58663",
+    "group": "weather",
+    "tle_line1": "1 58663U 23208D   26336.90027029  .00005848  00000+0  18437-3 0  9992",
+    "tle_line2": "2 58663  97.4632  94.2803 0004906  97.6771 262.5028 15.33272547163164"
+   }
+  },
+  {
+   "id": "satellites:58700",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 15",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 15 (NORAD 58700, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58700",
+    "group": "weather",
+    "tle_line1": "1 58700U 24004A   26336.99065251  .00004183  00000+0  15607-3 0  9994",
+    "tle_line2": "2 58700  97.4619 163.3247 0007884 102.8499 257.3622 15.27947203161548"
+   }
+  },
+  {
+   "id": "satellites:58701",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 16",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 16 (NORAD 58701, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58701",
+    "group": "weather",
+    "tle_line1": "1 58701U 24004B   26336.97534929  .00003945  00000+0  14694-3 0  9996",
+    "tle_line2": "2 58701  97.4572 162.4448 0006939 112.4221 247.7754 15.28038856161545"
+   }
+  },
+  {
+   "id": "satellites:58702",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 17",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 17 (NORAD 58702, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58702",
+    "group": "weather",
+    "tle_line1": "1 58702U 24004C   26336.95876435  .00004103  00000+0  15267-3 0  9990",
+    "tle_line2": "2 58702  97.4596 162.9758 0007145 120.3956 239.7991 15.28049928161539"
+   }
+  },
+  {
+   "id": "satellites:58703",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TIANMU-1 18",
+   "time": null,
+   "severity": null,
+   "summary": "TIANMU-1 18 (NORAD 58703, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58703",
+    "group": "weather",
+    "tle_line1": "1 58703U 24004D   26336.94397317  .00003971  00000+0  14787-3 0  9995",
+    "tle_line2": "2 58703  97.4612 163.2334 0006729  99.4928 260.7073 15.28050448161539"
+   }
+  },
+  {
+   "id": "satellites:58990",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "INSAT-3DS",
+   "time": null,
+   "severity": null,
+   "summary": "INSAT-3DS (NORAD 58990, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "58990",
+    "group": "weather",
+    "tle_line1": "1 58990U 24033A   26336.95059829 -.00000150  00000+0  00000+0 0  9995",
+    "tle_line2": "2 58990   0.0236 243.5080 0001310  12.1744 240.4303  1.00271368 48769"
+   }
+  },
+  {
+   "id": "satellites:59051",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METEOR-M2 4",
+   "time": null,
+   "severity": null,
+   "summary": "METEOR-M2 4 (NORAD 59051, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "59051",
+    "group": "weather",
+    "tle_line1": "1 59051U 24039A   26336.93294013  .00000015  00000+0  26312-4 0  9992",
+    "tle_line2": "2 59051  98.7271 294.3047 0007885  47.4094 312.7748 14.22445074143251"
+   }
+  },
+  {
+   "id": "satellites:59481",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "WSF-M",
+   "time": null,
+   "severity": null,
+   "summary": "WSF-M (NORAD 59481, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "59481",
+    "group": "weather",
+    "tle_line1": "1 59481U 24070A   26336.75179431  .00000025  00000+0  32039-4 0  9994",
+    "tle_line2": "2 59481  98.7179 342.4280 0004550 184.8476 175.2657 14.20747250137034"
+   }
+  },
+  {
+   "id": "satellites:60133",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GOES 19",
+   "time": null,
+   "severity": null,
+   "summary": "GOES 19 (NORAD 60133, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "60133",
+    "group": "weather",
+    "tle_line1": "1 60133U 24119A   26336.84002970 -.00000242  00000+0  00000+0 0  9997",
+    "tle_line2": "2 60133   0.0262 145.9481 0001085 161.3382 351.6352  1.00271054  8659"
+   }
+  },
+  {
+   "id": "satellites:64723",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "MTG-S1",
+   "time": null,
+   "severity": null,
+   "summary": "MTG-S1 (NORAD 64723, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "64723",
+    "group": "weather",
+    "tle_line1": "1 64723U 25143A   26336.68796713  .00000000  00000+0  00000+0 0  9992",
+    "tle_line2": "2 64723   0.6465 340.4705 0003810 277.3322  61.3502  1.00273575  5109"
+   }
+  },
+  {
+   "id": "satellites:65159",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "METOP-SGA1",
+   "time": null,
+   "severity": null,
+   "summary": "METOP-SGA1 (NORAD 65159, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "65159",
+    "group": "weather",
+    "tle_line1": "1 65159U 25172A   26336.68217383  .00000013  00000+0  25877-4 0  9997",
+    "tle_line2": "2 65159  98.7334  33.9079 0001339  92.6725 267.4605 14.21478052 67726"
+   }
+  },
+  {
+   "id": "satellites:65815",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "FENGYUN 3H",
+   "time": null,
+   "severity": null,
+   "summary": "FENGYUN 3H (NORAD 65815, group weather) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "65815",
+    "group": "weather",
+    "tle_line1": "1 65815U 25219A   26336.66585834  .00000036  00000+0  37653-4 0  9995",
+    "tle_line2": "2 65815  98.6956 274.2747 0000547  42.4675 317.6544 14.19885425 61292"
+   }
+  },
+  {
+   "id": "satellites:00694",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ATLAS CENTAUR 2",
+   "time": null,
+   "severity": null,
+   "summary": "ATLAS CENTAUR 2 (NORAD 00694, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "00694",
+    "group": "visual",
+    "tle_line1": "1 00694U 63047A   26336.74061075  .00000778  00000+0  79676-4 0  9999",
+    "tle_line2": "2 00694  30.3554 136.4802 0544236 284.4776  69.6063 14.12973688169552"
+   }
+  },
+  {
+   "id": "satellites:00733",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "THOR AGENA D R/B",
+   "time": null,
+   "severity": null,
+   "summary": "THOR AGENA D R/B (NORAD 00733, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "00733",
+    "group": "visual",
+    "tle_line1": "1 00733U 64002A   26336.65110620  .00000085  00000+0  47602-4 0  9991",
+    "tle_line2": "2 00733  99.1039   4.3853 0032569 196.5423 163.4700 14.34120039276704"
+   }
+  },
+  {
+   "id": "satellites:00877",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 00877, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "00877",
+    "group": "visual",
+    "tle_line1": "1 00877U 64053B   26335.23017429  .00000026  00000+0  29451-4 0  9999",
+    "tle_line2": "2 00877  65.0771 269.7047 0069963 206.7343 153.0145 14.61500337305741"
+   }
+  },
+  {
+   "id": "satellites:02802",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 02802, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "02802",
+    "group": "visual",
+    "tle_line1": "1 02802U 67045B   26336.65193017  .00000149  00000+0  48620-4 0  9993",
+    "tle_line2": "2 02802  74.0102 207.5868 0063652 151.3596 209.1083 14.45747661127745"
+   }
+  },
+  {
+   "id": "satellites:03230",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 03230, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "03230",
+    "group": "visual",
+    "tle_line1": "1 03230U 68040B   26336.58546864  .00002068  00000+0  14964-3 0  9994",
+    "tle_line2": "2 03230  74.0281 125.6911 0024814 235.2479 124.6374 15.04549633130289"
+   }
+  },
+  {
+   "id": "satellites:03597",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "OAO 2",
+   "time": null,
+   "severity": null,
+   "summary": "OAO 2 (NORAD 03597, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "03597",
+    "group": "visual",
+    "tle_line1": "1 03597U 68110A   26336.37594215  .00000101  00000+0  32159-4 0  9991",
+    "tle_line2": "2 03597  34.9923 210.5325 0005724 192.0253 168.0302 14.47405927 57908"
+   }
+  },
+  {
+   "id": "satellites:03669",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ISIS 1",
+   "time": null,
+   "severity": null,
+   "summary": "ISIS 1 (NORAD 03669, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "03669",
+    "group": "visual",
+    "tle_line1": "1 03669U 69009A   26336.70387465  .00000100  00000+0  74161-4 0  9991",
+    "tle_line2": "2 03669  88.4310 125.8324 1706209 267.9809  72.5915 11.30461261378812"
+   }
+  },
+  {
+   "id": "satellites:04327",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SERT 2",
+   "time": null,
+   "severity": null,
+   "summary": "SERT 2 (NORAD 04327, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "04327",
+    "group": "visual",
+    "tle_line1": "1 04327U 70009A   26336.66043336 -.00000004  00000+0  50635-4 0  9990",
+    "tle_line2": "2 04327  99.2993 265.4066 0004513 192.6098 231.9139 13.58752165816282"
+   }
+  },
+  {
+   "id": "satellites:05118",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 05118, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "05118",
+    "group": "visual",
+    "tle_line1": "1 05118U 71028B   26336.69315785  .00269146  29425-4  48500-3 0  9991",
+    "tle_line2": "2 05118  81.2176  73.8878 0006213 339.4005  20.7018 16.01528398 30867"
+   }
+  },
+  {
+   "id": "satellites:05560",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ASTEX 1",
+   "time": null,
+   "severity": null,
+   "summary": "ASTEX 1 (NORAD 05560, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "05560",
+    "group": "visual",
+    "tle_line1": "1 05560U 71089A   26336.69655297  .00000260  00000+0  66188-4 0  9990",
+    "tle_line2": "2 05560  92.7203 238.3061 0013234 257.7357 102.2368 14.50966605901164"
+   }
+  },
+  {
+   "id": "satellites:05730",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 05730, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "05730",
+    "group": "visual",
+    "tle_line1": "1 05730U 71119B   26336.58531767  .00005406  00000+0  27323-3 0  9990",
+    "tle_line2": "2 05730  73.8876  33.4272 0536843 304.6364  50.5273 14.41279136694045"
+   }
+  },
+  {
+   "id": "satellites:06153",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "OAO 3 (COPERNICUS)",
+   "time": null,
+   "severity": null,
+   "summary": "OAO 3 (COPERNICUS) (NORAD 06153, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "06153",
+    "group": "visual",
+    "tle_line1": "1 06153U 72065A   26336.40774924  .00000164  00000+0  37786-4 0  9997",
+    "tle_line2": "2 06153  35.0047 211.8293 0006846 197.5468 329.1331 14.60140279885340"
+   }
+  },
+  {
+   "id": "satellites:06155",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ATLAS CENTAUR R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ATLAS CENTAUR R/B (NORAD 06155, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "06155",
+    "group": "visual",
+    "tle_line1": "1 06155U 72065B   26336.27491147  .00000654  00000+0  91386-4 0  9997",
+    "tle_line2": "2 06155  34.9996 176.9297 0032474 103.8019 256.6298 14.78179407880879"
+   }
+  },
+  {
+   "id": "satellites:08459",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 08459, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "08459",
+    "group": "visual",
+    "tle_line1": "1 08459U 75112B   26336.50480252  .00000107  00000+0  43792-4 0  9994",
+    "tle_line2": "2 08459  74.0608 246.2018 0016822 269.6902  90.2325 14.38302847670373"
+   }
+  },
+  {
+   "id": "satellites:10114",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 10114, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "10114",
+    "group": "visual",
+    "tle_line1": "1 10114U 77057B   26336.96250114  .00010506  00000+0  18067-3 0  9997",
+    "tle_line2": "2 10114  97.5862 162.1846 0007317  43.5084 316.6744 15.51287739709843"
+   }
+  },
+  {
+   "id": "satellites:10967",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SEASAT 1",
+   "time": null,
+   "severity": null,
+   "summary": "SEASAT 1 (NORAD 10967, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "10967",
+    "group": "visual",
+    "tle_line1": "1 10967U 78064A   26336.72808449  .00000133  00000+0  75383-4 0  9996",
+    "tle_line2": "2 10967 108.0187 328.0615 0002442 263.0968  96.9900 14.46342532545260"
+   }
+  },
+  {
+   "id": "satellites:11267",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 11267, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "11267",
+    "group": "visual",
+    "tle_line1": "1 11267U 79011B   26336.70331455  .00000270  00000+0  23983-4 0  9990",
+    "tle_line2": "2 11267  82.5243 202.2272 0014546 239.2615 120.7173 14.92139703568748"
+   }
+  },
+  {
+   "id": "satellites:11574",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 11574, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "11574",
+    "group": "visual",
+    "tle_line1": "1 11574U 79089B   26336.66913250  .00000196  00000+0  66939-4 0  9995",
+    "tle_line2": "2 11574  74.0688 314.9494 0014528  55.6898 304.5631 14.42465351474741"
+   }
+  },
+  {
+   "id": "satellites:11672",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 11672, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "11672",
+    "group": "visual",
+    "tle_line1": "1 11672U 80005B   26336.69184759  .00000290  00000+0  26633-4 0  9993",
+    "tle_line2": "2 11672  82.5155  52.9791 0015411 355.1656   4.9411 14.91154557516420"
+   }
+  },
+  {
+   "id": "satellites:12139",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 12139, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "12139",
+    "group": "visual",
+    "tle_line1": "1 12139U 81003B   26336.67050494  .00013718  00000+0  30747-3 0  9996",
+    "tle_line2": "2 12139  82.9362  40.5152 0229545 320.0488  38.4045 15.20049260355261"
+   }
+  },
+  {
+   "id": "satellites:12465",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 12465, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "12465",
+    "group": "visual",
+    "tle_line1": "1 12465U 81046B   26336.94320287  .00008838  00000+0  17071-3 0  9997",
+    "tle_line2": "2 12465  81.2289 326.2425 0017266 155.0476 205.1608 15.47462359479844"
+   }
+  },
+  {
+   "id": "satellites:12904",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 12904, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "12904",
+    "group": "visual",
+    "tle_line1": "1 12904U 81103B   26336.91985350  .00003326  00000+0  13826-3 0  9995",
+    "tle_line2": "2 12904  81.1579 258.2066 0014050  98.5821 261.7004 15.23429372 14059"
+   }
+  },
+  {
+   "id": "satellites:13068",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 13068, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "13068",
+    "group": "visual",
+    "tle_line1": "1 13068U 82013B   26336.91098343  .00002534  00000+0  10362-3 0  9997",
+    "tle_line2": "2 13068  81.1736 205.8695 0021645 356.7338   3.3750 15.23773617445175"
+   }
+  },
+  {
+   "id": "satellites:13154",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 13154, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "13154",
+    "group": "visual",
+    "tle_line1": "1 13154U 82039B   26336.91211732  .00001064  00000+0  61135-4 0  9992",
+    "tle_line2": "2 13154  81.1477 266.1030 0032117 148.9111 211.4024 15.11198257422137"
+   }
+  },
+  {
+   "id": "satellites:13403",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 13403, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "13403",
+    "group": "visual",
+    "tle_line1": "1 13403U 82079B   26336.91446533  .00003453  00000+0  12794-3 0  9992",
+    "tle_line2": "2 13403  81.1458 235.7016 0023014 339.6442  20.3872 15.27103278418602"
+   }
+  },
+  {
+   "id": "satellites:13553",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 13553, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "13553",
+    "group": "visual",
+    "tle_line1": "1 13553U 82092B   26336.52582352  .00000256  00000+0  25735-4 0  9998",
+    "tle_line2": "2 13553  82.5683 250.7686 0021470 129.4978  43.2244 14.86847728368729"
+   }
+  },
+  {
+   "id": "satellites:13819",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 13819, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "13819",
+    "group": "visual",
+    "tle_line1": "1 13819U 83010B   26336.92871242  .00012255  00000+0  19133-3 0  9993",
+    "tle_line2": "2 13819  81.1012  31.4829 0013948 179.7739 180.3519 15.53552792399497"
+   }
+  },
+  {
+   "id": "satellites:14208",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 14208, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "14208",
+    "group": "visual",
+    "tle_line1": "1 14208U 83075B   26336.99169530  .00008178  00000+0  18386-3 0  9992",
+    "tle_line2": "2 14208  97.6067 352.7410 0018876 351.8285   8.2652 15.43427332371475"
+   }
+  },
+  {
+   "id": "satellites:14699",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1536",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1536 (NORAD 14699, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "14699",
+    "group": "visual",
+    "tle_line1": "1 14699U 84013A   26336.69755548  .00003979  00000+0  14971-3 0  9996",
+    "tle_line2": "2 14699  82.5439 200.8037 0015237  60.9431 299.3332 15.26719480313475"
+   }
+  },
+  {
+   "id": "satellites:14820",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 14820, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "14820",
+    "group": "visual",
+    "tle_line1": "1 14820U 84027B   26336.54378663  .00000250  00000+0  25650-4 0  9996",
+    "tle_line2": "2 14820  82.5414 353.7998 0018345 161.5674 198.6212 14.86155246287419"
+   }
+  },
+  {
+   "id": "satellites:15483",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 15483, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "15483",
+    "group": "visual",
+    "tle_line1": "1 15483U 85006B   26336.72683741  .00000191  00000+0  71959-4 0  9993",
+    "tle_line2": "2 15483  74.0438 127.9012 0018919 333.3774  37.5821 14.37896229192558"
+   }
+  },
+  {
+   "id": "satellites:15772",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-12 R/B(2)",
+   "time": null,
+   "severity": null,
+   "summary": "SL-12 R/B(2) (NORAD 15772, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "15772",
+    "group": "visual",
+    "tle_line1": "1 15772U 85042D   26336.51671902  .00000074  00000+0  54666-4 0  9993",
+    "tle_line2": "2 15772  71.1081 241.8660 0032946  67.2485 104.8005 14.22035338152462"
+   }
+  },
+  {
+   "id": "satellites:15945",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 15945, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "15945",
+    "group": "visual",
+    "tle_line1": "1 15945U 85069B   26336.71552697  .00000292  00000+0  30065-4 0  9994",
+    "tle_line2": "2 15945  82.5253 132.8749 0019413  28.4175 331.8095 14.86612548212650"
+   }
+  },
+  {
+   "id": "satellites:16182",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 16182, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16182",
+    "group": "visual",
+    "tle_line1": "1 16182U 85097B   26336.33291354 -.00000078  00000+0 -15081-4 0  9992",
+    "tle_line2": "2 16182  71.0028 297.0721 0008936 222.0166 247.7609 14.16627079125131"
+   }
+  },
+  {
+   "id": "satellites:16496",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 16496, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16496",
+    "group": "visual",
+    "tle_line1": "1 16496U 86006B   26336.54780344  .00000300  00000+0  28693-4 0  9995",
+    "tle_line2": "2 16496  82.5271   7.6431 0077668 104.1763 256.8099 14.87079933189019"
+   }
+  },
+  {
+   "id": "satellites:16719",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1743",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1743 (NORAD 16719, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16719",
+    "group": "visual",
+    "tle_line1": "1 16719U 86034A   26336.49791494  .00148983  68913-5  43932-3 0  9991",
+    "tle_line2": "2 16719  82.5165 147.0511 0003521   5.3548 354.7763 15.92530016222315"
+   }
+  },
+  {
+   "id": "satellites:16792",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 16792, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16792",
+    "group": "visual",
+    "tle_line1": "1 16792U 86046B   26336.66017477  .00000227  00000+0  23123-4 0  9992",
+    "tle_line2": "2 16792  82.4817 186.9883 0024422  63.8763 296.4962 14.85767671166190"
+   }
+  },
+  {
+   "id": "satellites:16882",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 16882, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16882",
+    "group": "visual",
+    "tle_line1": "1 16882U 86055B   26336.71447868  .00000226  00000+0  23119-4 0  9993",
+    "tle_line2": "2 16882  82.5211 234.6772 0019232 160.7181 263.3270 14.85823448159160"
+   }
+  },
+  {
+   "id": "satellites:16908",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "AJISAI (EGS)",
+   "time": null,
+   "severity": null,
+   "summary": "AJISAI (EGS) (NORAD 16908, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "16908",
+    "group": "visual",
+    "tle_line1": "1 16908U 86061A   26336.93969603 -.00000089  00000+0  61278-4 0  9995",
+    "tle_line2": "2 16908  50.0112 348.4841 0011273 249.9489 176.1748 12.44517770501408"
+   }
+  },
+  {
+   "id": "satellites:17567",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 17567, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "17567",
+    "group": "visual",
+    "tle_line1": "1 17567U 87024B   26336.66346348  .00000217  00000+0  21802-4 0  9993",
+    "tle_line2": "2 17567  82.5285 200.8962 0019734  92.8791 267.4685 14.86311315127938"
+   }
+  },
+  {
+   "id": "satellites:17589",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1833",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1833 (NORAD 17589, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "17589",
+    "group": "visual",
+    "tle_line1": "1 17589U 87027A   26336.65832205  .00000285  00000+0  17791-3 0  9997",
+    "tle_line2": "2 17589  70.9178 122.7431 0022648 164.5477 195.6341 14.13061011 48177"
+   }
+  },
+  {
+   "id": "satellites:17590",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 17590, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "17590",
+    "group": "visual",
+    "tle_line1": "1 17590U 87027B   26336.62878341 -.00000212  00000+0 -81316-4 0  9994",
+    "tle_line2": "2 17590  71.0035  71.8697 0002848  55.9715 304.1679 14.17190845 53303"
+   }
+  },
+  {
+   "id": "satellites:17912",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 17912, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "17912",
+    "group": "visual",
+    "tle_line1": "1 17912U 87038B   26336.66199164  .00000239  00000+0  24830-4 0  9992",
+    "tle_line2": "2 17912  82.5025  44.3577 0019181   3.4385 356.6959 14.85542256119014"
+   }
+  },
+  {
+   "id": "satellites:17973",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1844",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1844 (NORAD 17973, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "17973",
+    "group": "visual",
+    "tle_line1": "1 17973U 87041A   26336.68699936 -.00000012  00000+0  18986-4 0  9992",
+    "tle_line2": "2 17973  70.8968 188.8779 0031892 336.1021  23.8618 14.14601168 41481"
+   }
+  },
+  {
+   "id": "satellites:18153",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 18153, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "18153",
+    "group": "visual",
+    "tle_line1": "1 18153U 87055B   26336.59163558  .00000309  00000+0  32668-4 0  9995",
+    "tle_line2": "2 18153  82.4989  96.4748 0019947 203.7680 156.2617 14.85803443109710"
+   }
+  },
+  {
+   "id": "satellites:18187",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1867",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1867 (NORAD 18187, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "18187",
+    "group": "visual",
+    "tle_line1": "1 18187U 87060A   26336.56702569 -.00000060  00000+0  15182-4 0  9993",
+    "tle_line2": "2 18187  65.0109 276.4926 0019948 277.7877  82.0943 14.31531300 58280"
+   }
+  },
+  {
+   "id": "satellites:18749",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 18749, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "18749",
+    "group": "visual",
+    "tle_line1": "1 18749U 88001B   26336.80716769  .00000300  00000+0  31653-4 0  9994",
+    "tle_line2": "2 18749  82.5119 303.1038 0019562  73.0656 287.2703 14.85701663 81835"
+   }
+  },
+  {
+   "id": "satellites:18958",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1933",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1933 (NORAD 18958, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "18958",
+    "group": "visual",
+    "tle_line1": "1 18958U 88020A   26336.98542736  .00002248  00000+0  10399-3 0  9993",
+    "tle_line2": "2 18958  82.5119 345.1288 0003916  11.3581 348.7741 15.19648910 90959"
+   }
+  },
+  {
+   "id": "satellites:19046",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-3 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-3 R/B (NORAD 19046, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19046",
+    "group": "visual",
+    "tle_line1": "1 19046U 88032B   26336.94274372  .00003328  00000+0  14757-3 0  9991",
+    "tle_line2": "2 19046  97.5442 320.1414 0025563  21.4849 338.7454 15.22032109 92883"
+   }
+  },
+  {
+   "id": "satellites:19120",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 19120, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19120",
+    "group": "visual",
+    "tle_line1": "1 19120U 88039B   26336.38330597  .00000009  00000+0  27037-4 0  9990",
+    "tle_line2": "2 19120  71.0141 222.4975 0024039 287.4286  72.4211 14.19646025996374"
+   }
+  },
+  {
+   "id": "satellites:19210",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1953",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1953 (NORAD 19210, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19210",
+    "group": "visual",
+    "tle_line1": "1 19210U 88050A   26336.96994015  .00006220  00000+0  19938-3 0  9999",
+    "tle_line2": "2 19210  82.5066 247.5531 0007937 252.5275 107.5099 15.32123590 78819"
+   }
+  },
+  {
+   "id": "satellites:19257",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 19257, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19257",
+    "group": "visual",
+    "tle_line1": "1 19257U 88053B   26336.46460973  .00000188  00000+0  69123-4 0  9998",
+    "tle_line2": "2 19257  74.0474 338.8483 0018675  93.1095  18.2958 14.39027255 15000"
+   }
+  },
+  {
+   "id": "satellites:19573",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 1975",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 1975 (NORAD 19573, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19573",
+    "group": "visual",
+    "tle_line1": "1 19573U 88093A   26336.66214470  .00005157  00000+0  16923-3 0  9994",
+    "tle_line2": "2 19573  82.5188 207.9920 0009522 310.8215  49.2200 15.31318097 60377"
+   }
+  },
+  {
+   "id": "satellites:19574",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 19574, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19574",
+    "group": "visual",
+    "tle_line1": "1 19574U 88093B   26336.76293840  .00000291  00000+0  30573-4 0  9996",
+    "tle_line2": "2 19574  82.5297 150.3890 0019446 228.1337 142.3435 14.85834221 40821"
+   }
+  },
+  {
+   "id": "satellites:19650",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 19650, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "19650",
+    "group": "visual",
+    "tle_line1": "1 19650U 88102B   26336.67908521  .00000278  00000+0  16437-3 0  9998",
+    "tle_line2": "2 19650  70.9996 307.6049 0015740 315.7117  44.2746 14.16181086964837"
+   }
+  },
+  {
+   "id": "satellites:20261",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "INTERCOSMOS 24",
+   "time": null,
+   "severity": null,
+   "summary": "INTERCOSMOS 24 (NORAD 20261, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20261",
+    "group": "visual",
+    "tle_line1": "1 20261U 89080A   26336.63008759  .00000715  00000+0  20402-3 0  9997",
+    "tle_line2": "2 20261  82.6042 290.0025 1187346  30.9374 335.6459 12.59797765700537"
+   }
+  },
+  {
+   "id": "satellites:20262",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 20262, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20262",
+    "group": "visual",
+    "tle_line1": "1 20262U 89080C   26336.56633094  .00000190  00000+0  57514-4 0  9998",
+    "tle_line2": "2 20262  82.5953   1.1362 1228465 292.4188  55.1397 12.50629046693633"
+   }
+  },
+  {
+   "id": "satellites:20323",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DELTA 1 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "DELTA 1 R/B (NORAD 20323, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20323",
+    "group": "visual",
+    "tle_line1": "1 20323U 89089B   26336.71396504  .00000161  00000+0  48556-4 0  9998",
+    "tle_line2": "2 20323  97.0674 141.3854 0068614 356.6509   3.4221 14.50820018934591"
+   }
+  },
+  {
+   "id": "satellites:20443",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARIANE 40 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ARIANE 40 R/B (NORAD 20443, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20443",
+    "group": "visual",
+    "tle_line1": "1 20443U 90005H   26336.68893237  .00000109  00000+0  47860-4 0  9991",
+    "tle_line2": "2 20443  98.2746  28.8720 0011234 115.8615 244.3734 14.39993334931374"
+   }
+  },
+  {
+   "id": "satellites:20465",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2058",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2058 (NORAD 20465, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20465",
+    "group": "visual",
+    "tle_line1": "1 20465U 90010A   26336.71367734  .00001904  00000+0  10656-3 0  9999",
+    "tle_line2": "2 20465  82.4659 143.0667 0010351 125.1216 235.0987 15.12838203982745"
+   }
+  },
+  {
+   "id": "satellites:20466",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 20466, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20466",
+    "group": "visual",
+    "tle_line1": "1 20466U 90010B   26336.63582256  .00000214  00000+0  22847-4 0  9998",
+    "tle_line2": "2 20466  82.5028  15.7171 0020869 133.6280 226.6671 14.83735638968219"
+   }
+  },
+  {
+   "id": "satellites:20511",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 20511, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20511",
+    "group": "visual",
+    "tle_line1": "1 20511U 90018B   26336.97912590  .00000255  00000+0  29023-4 0  9990",
+    "tle_line2": "2 20511  82.5203 332.3019 0014628 291.4614  68.5040 14.82304509962321"
+   }
+  },
+  {
+   "id": "satellites:20580",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "HST",
+   "time": null,
+   "severity": null,
+   "summary": "HST (NORAD 20580, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20580",
+    "group": "visual",
+    "tle_line1": "1 20580U 90037B   26336.77496187  .00005023  00000+0  14825-3 0  9995",
+    "tle_line2": "2 20580  28.4751   6.8316 0001991 212.8562 147.1911 15.32481291814445"
+   }
+  },
+  {
+   "id": "satellites:20625",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 20625, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20625",
+    "group": "visual",
+    "tle_line1": "1 20625U 90046B   26336.68713300 -.00000255  00000+0 -10657-3 0  9997",
+    "tle_line2": "2 20625  70.9988  95.0541 0016638 259.3113 100.6136 14.15039601886302"
+   }
+  },
+  {
+   "id": "satellites:20663",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2084",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2084 (NORAD 20663, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20663",
+    "group": "visual",
+    "tle_line1": "1 20663U 90055A   26336.73510489  .00001154  00000+0  90512-4 0  9994",
+    "tle_line2": "2 20663  62.7870 140.5381 0029898   3.9356 356.1974 15.06720692976693"
+   }
+  },
+  {
+   "id": "satellites:20666",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-6 R/B(2)",
+   "time": null,
+   "severity": null,
+   "summary": "SL-6 R/B(2) (NORAD 20666, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20666",
+    "group": "visual",
+    "tle_line1": "1 20666U 90055D   26336.56463957  .00000932  00000+0  77890-4 0  9992",
+    "tle_line2": "2 20666  62.7819  62.1461 0066320  25.4876 334.9469 15.04534730978480"
+   }
+  },
+  {
+   "id": "satellites:20775",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 20775, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "20775",
+    "group": "visual",
+    "tle_line1": "1 20775U 90078B   26336.48927196  .00011298  00000+0  30477-3 0  9995",
+    "tle_line2": "2 20775  82.9013   8.9535 0332832 186.5963 173.0833 14.96811378849267"
+   }
+  },
+  {
+   "id": "satellites:21088",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 21088, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21088",
+    "group": "visual",
+    "tle_line1": "1 21088U 91006B   26336.51698486  .00000171  00000+0  15626-3 0  9993",
+    "tle_line2": "2 21088  82.9414 330.7875 0022606   8.5367 114.3781 13.77534646800949"
+   }
+  },
+  {
+   "id": "satellites:21397",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "OKEAN-3",
+   "time": null,
+   "severity": null,
+   "summary": "OKEAN-3 (NORAD 21397, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21397",
+    "group": "visual",
+    "tle_line1": "1 21397U 91039A   26336.67725254  .00001695  00000+0  11413-3 0  9995",
+    "tle_line2": "2 21397  82.5156  76.9165 0015256 131.1759 229.0787 15.05981755905354"
+   }
+  },
+  {
+   "id": "satellites:21422",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2151",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2151 (NORAD 21422, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21422",
+    "group": "visual",
+    "tle_line1": "1 21422U 91042A   26336.89398949  .00000673  00000+0  50786-4 0  9991",
+    "tle_line2": "2 21422  82.4960 184.8344 0010922 227.9136 132.1161 15.00830571903410"
+   }
+  },
+  {
+   "id": "satellites:21423",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-14 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-14 R/B (NORAD 21423, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21423",
+    "group": "visual",
+    "tle_line1": "1 21423U 91042B   26336.68426514  .00000239  00000+0  27117-4 0  9999",
+    "tle_line2": "2 21423  82.4920 328.8489 0018563  81.2209 279.1107 14.81983524892760"
+   }
+  },
+  {
+   "id": "satellites:21574",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ERS-1",
+   "time": null,
+   "severity": null,
+   "summary": "ERS-1 (NORAD 21574, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21574",
+    "group": "visual",
+    "tle_line1": "1 21574U 91050A   26336.64596598  .00000208  00000+0  80714-4 0  9999",
+    "tle_line2": "2 21574  98.7684   1.3786 0032746 126.0662 234.3566 14.39607660854281"
+   }
+  },
+  {
+   "id": "satellites:21610",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARIANE 40 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ARIANE 40 R/B (NORAD 21610, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21610",
+    "group": "visual",
+    "tle_line1": "1 21610U 91050F   26336.68544580  .00000232  00000+0  81453-4 0  9996",
+    "tle_line2": "2 21610  98.1668  18.3551 0002825   4.6049 355.5167 14.43044655857641"
+   }
+  },
+  {
+   "id": "satellites:21819",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "INTERCOSMOS 25",
+   "time": null,
+   "severity": null,
+   "summary": "INTERCOSMOS 25 (NORAD 21819, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21819",
+    "group": "visual",
+    "tle_line1": "1 21819U 91086A   26336.87650677  .00000789  00000+0  15580-3 0  9996",
+    "tle_line2": "2 21819  82.6022 147.7691 1483575 258.4651  84.6729 12.12522481529181"
+   }
+  },
+  {
+   "id": "satellites:21876",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 21876, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21876",
+    "group": "visual",
+    "tle_line1": "1 21876U 92008B   26336.69137206  .00000037  00000+0  22295-4 0  9990",
+    "tle_line2": "2 21876  82.9279  68.4871 0035982 105.7719   3.7311 13.75992104746276"
+   }
+  },
+  {
+   "id": "satellites:21938",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-8 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-8 R/B (NORAD 21938, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21938",
+    "group": "visual",
+    "tle_line1": "1 21938U 92020B   26336.68581458 -.00000037  00000+0 -53353-4 0  9995",
+    "tle_line2": "2 21938  82.9285 314.6888 0027652 269.8452 265.7306 13.75559340737979"
+   }
+  },
+  {
+   "id": "satellites:21949",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "USA 81",
+   "time": null,
+   "severity": null,
+   "summary": "USA 81 (NORAD 21949, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "21949",
+    "group": "visual",
+    "tle_line1": "1 21949U 92023A   26336.76596140  .00000128  00000+0  39949-4 0  9997",
+    "tle_line2": "2 21949  85.0067 336.7081 0001216  96.4462 263.6869 14.32434851133161"
+   }
+  },
+  {
+   "id": "satellites:22219",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2219",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2219 (NORAD 22219, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22219",
+    "group": "visual",
+    "tle_line1": "1 22219U 92076A   26336.68626776  .00000073  00000+0  62885-4 0  9990",
+    "tle_line2": "2 22219  71.0573 177.8174 0017386 156.7980 203.3931 14.14114239756264"
+   }
+  },
+  {
+   "id": "satellites:22220",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 22220, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22220",
+    "group": "visual",
+    "tle_line1": "1 22220U 92076B   26336.96258515 -.00000170  00000+0 -60637-4 0  9998",
+    "tle_line2": "2 22220  71.0005 343.2457 0011188  36.7146 334.2367 14.16891233759835"
+   }
+  },
+  {
+   "id": "satellites:22236",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2221",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2221 (NORAD 22236, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22236",
+    "group": "visual",
+    "tle_line1": "1 22236U 92080A   26336.61054257  .00000948  00000+0  80078-4 0  9991",
+    "tle_line2": "2 22236  82.5042  22.3323 0014402  17.8759 342.2967 14.96942633820865"
+   }
+  },
+  {
+   "id": "satellites:22285",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 22285, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22285",
+    "group": "visual",
+    "tle_line1": "1 22285U 92093B   26336.78793922  .00000011  00000+0  30023-4 0  9992",
+    "tle_line2": "2 22285  71.0189 161.4373 0006500 261.8025  98.2361 14.15480455751095"
+   }
+  },
+  {
+   "id": "satellites:22286",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2228",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2228 (NORAD 22286, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22286",
+    "group": "visual",
+    "tle_line1": "1 22286U 92094A   26336.97222287  .00001133  00000+0  93286-4 0  9992",
+    "tle_line2": "2 22286  82.5171 340.2882 0019159 115.5424 244.7783 14.98040360816218"
+   }
+  },
+  {
+   "id": "satellites:22566",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 22566, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22566",
+    "group": "visual",
+    "tle_line1": "1 22566U 93016B   26336.50324301  .00000285  00000+0  17061-3 0  9990",
+    "tle_line2": "2 22566  71.0082  12.6850 0012560 274.4429  85.5258 14.15329851740068"
+   }
+  },
+  {
+   "id": "satellites:22626",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2242",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2242 (NORAD 22626, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22626",
+    "group": "visual",
+    "tle_line1": "1 22626U 93024A   26336.60935673  .00000894  00000+0  74495-4 0  9998",
+    "tle_line2": "2 22626  82.5188  10.3333 0017426 120.6611 239.6332 14.97330823820471"
+   }
+  },
+  {
+   "id": "satellites:22803",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 22803, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22803",
+    "group": "visual",
+    "tle_line1": "1 22803U 93059B   26336.68186095 -.00000130  00000+0 -40734-4 0  9991",
+    "tle_line2": "2 22803  70.9882 165.9642 0016513 169.6242 190.5226 14.17267325717503"
+   }
+  },
+  {
+   "id": "satellites:22830",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARIANE 40 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ARIANE 40 R/B (NORAD 22830, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "22830",
+    "group": "visual",
+    "tle_line1": "1 22830U 93061H   26336.62788901  .00000071  00000+0  41528-4 0  9996",
+    "tle_line2": "2 22830  98.4630  39.8123 0010310 205.0627 155.0058 14.32962063732473"
+   }
+  },
+  {
+   "id": "satellites:23087",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2278",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2278 (NORAD 23087, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23087",
+    "group": "visual",
+    "tle_line1": "1 23087U 94023A   26336.99029319 -.00000230  00000+0 -95564-4 0  9999",
+    "tle_line2": "2 23087  71.0532 333.7403 0010126 324.5527  35.4922 14.14415178682749"
+   }
+  },
+  {
+   "id": "satellites:23088",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 23088, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23088",
+    "group": "visual",
+    "tle_line1": "1 23088U 94023B   26335.07908735 -.00000261  00000+0 -10992-3 0  9991",
+    "tle_line2": "2 23088  70.9999 231.4328 0005749 260.8059  99.2413 14.15041123683775"
+   }
+  },
+  {
+   "id": "satellites:23343",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 23343, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23343",
+    "group": "visual",
+    "tle_line1": "1 23343U 94074B   26336.68964984  .00000248  00000+0  39636-4 0  9997",
+    "tle_line2": "2 23343  97.6873 356.2912 0007966  72.2700  46.9466 14.79617598726873"
+   }
+  },
+  {
+   "id": "satellites:23405",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 23405, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23405",
+    "group": "visual",
+    "tle_line1": "1 23405U 94077B   26336.72363666  .00000080  00000+0  65449-4 0  9999",
+    "tle_line2": "2 23405  70.9796 148.5804 0001173 178.6431 181.4695 14.15588553654167"
+   }
+  },
+  {
+   "id": "satellites:23561",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARIANE 40+ R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ARIANE 40+ R/B (NORAD 23561, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23561",
+    "group": "visual",
+    "tle_line1": "1 23561U 95021B   26336.65238512  .00000210  00000+0  80449-4 0  9997",
+    "tle_line2": "2 23561  98.4241  44.1358 0007665  64.3220  65.4630 14.39913036657802"
+   }
+  },
+  {
+   "id": "satellites:23705",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 23705, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "23705",
+    "group": "visual",
+    "tle_line1": "1 23705U 95058B   26336.74346214  .00000064  00000+0  56944-4 0  9996",
+    "tle_line2": "2 23705  71.0220 337.4657 0010305  65.8142 294.4057 14.15525358605787"
+   }
+  },
+  {
+   "id": "satellites:24298",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 24298, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "24298",
+    "group": "visual",
+    "tle_line1": "1 24298U 96051B   26336.72018047  .00000139  00000+0  10173-3 0  9992",
+    "tle_line2": "2 24298  70.7734 328.0463 0013085 109.0141 251.2398 14.12507271559496"
+   }
+  },
+  {
+   "id": "satellites:24883",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ORBVIEW 2 (SEASTAR)",
+   "time": null,
+   "severity": null,
+   "summary": "ORBVIEW 2 (SEASTAR) (NORAD 24883, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "24883",
+    "group": "visual",
+    "tle_line1": "1 24883U 97037A   26336.75757649  .00000137  00000+0  63652-4 0  9997",
+    "tle_line2": "2 24883  98.8792 148.6246 0002258  17.4054 342.7207 14.35623160546932"
+   }
+  },
+  {
+   "id": "satellites:25400",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 25400, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25400",
+    "group": "visual",
+    "tle_line1": "1 25400U 98043G   26336.61105571  .00000036  00000+0  34258-4 0  9995",
+    "tle_line2": "2 25400  98.8621 292.4116 0009182 323.4208  36.6344 14.26093017477179"
+   }
+  },
+  {
+   "id": "satellites:25407",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 25407, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25407",
+    "group": "visual",
+    "tle_line1": "1 25407U 98045B   26336.76395463  .00000249  00000+0  14955-3 0  9998",
+    "tle_line2": "2 25407  71.0112 337.8048 0008668 322.0815  37.9697 14.16218688465050"
+   }
+  },
+  {
+   "id": "satellites:25732",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-4B R/B (NORAD 25732, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25732",
+    "group": "visual",
+    "tle_line1": "1 25732U 99025C   26336.68454975  .00000012  00000+0  26353-4 0  9997",
+    "tle_line2": "2 25732  98.6284  14.1073 0036071 294.2695 176.6074 14.18305769426151"
+   }
+  },
+  {
+   "id": "satellites:25860",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "OKEAN-O",
+   "time": null,
+   "severity": null,
+   "summary": "OKEAN-O (NORAD 25860, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25860",
+    "group": "visual",
+    "tle_line1": "1 25860U 99039A   26336.63096627  .00000343  00000+0  51460-4 0  9999",
+    "tle_line2": "2 25860  97.9102  33.2991 0001476 113.4458 246.6909 14.80627583474030"
+   }
+  },
+  {
+   "id": "satellites:25861",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 25861, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25861",
+    "group": "visual",
+    "tle_line1": "1 25861U 99039B   26336.63251224  .00000268  00000+0  40543-4 0  9992",
+    "tle_line2": "2 25861  97.9626  34.8157 0016089 106.1532 254.1453 14.81981084476547"
+   }
+  },
+  {
+   "id": "satellites:25876",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "DELTA 2 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "DELTA 2 R/B (NORAD 25876, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25876",
+    "group": "visual",
+    "tle_line1": "1 25876U 99041E   26336.68095623  .00000677  00000+0  14858-3 0  9998",
+    "tle_line2": "2 25876  51.7621 310.4046 0500482  59.6088 305.3337 14.12336163400890"
+   }
+  },
+  {
+   "id": "satellites:25977",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "HELIOS 1B",
+   "time": null,
+   "severity": null,
+   "summary": "HELIOS 1B (NORAD 25977, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25977",
+    "group": "visual",
+    "tle_line1": "1 25977U 99064A   26336.67370304  .00000835  00000+0  96493-4 0  9998",
+    "tle_line2": "2 25977  98.1539 246.6032 0000365  75.7824 284.3433 14.88372280725113"
+   }
+  },
+  {
+   "id": "satellites:25994",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TERRA",
+   "time": null,
+   "severity": null,
+   "summary": "TERRA (NORAD 25994, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "25994",
+    "group": "visual",
+    "tle_line1": "1 25994U 99068A   26336.90101941  .00000229  00000+0  55387-4 0  9990",
+    "tle_line2": "2 25994  97.9240  19.5639 0003465  71.4531  53.3820 14.61208412434241"
+   }
+  },
+  {
+   "id": "satellites:26070",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 26070, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "26070",
+    "group": "visual",
+    "tle_line1": "1 26070U 00006B   26336.49547945 -.00000249  00000+0 -10234-3 0  9997",
+    "tle_line2": "2 26070  71.0027 254.7197 0014842 140.3647 219.8564 14.15854307386463"
+   }
+  },
+  {
+   "id": "satellites:26474",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "TITAN 4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "TITAN 4B R/B (NORAD 26474, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "26474",
+    "group": "visual",
+    "tle_line1": "1 26474U 00047B   26336.90400103  .00001547  00000+0  99435-4 0  9991",
+    "tle_line2": "2 26474  67.9877   5.3862 0035415 100.6960 259.8181 15.10978856433412"
+   }
+  },
+  {
+   "id": "satellites:27386",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ENVISAT",
+   "time": null,
+   "severity": null,
+   "summary": "ENVISAT (NORAD 27386, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27386",
+    "group": "visual",
+    "tle_line1": "1 27386U 02009A   26336.71913564  .00000056  00000+0  32008-4 0  9990",
+    "tle_line2": "2 27386  98.4073 284.4567 0001110  82.2516 344.9631 14.39098566297720"
+   }
+  },
+  {
+   "id": "satellites:27422",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "IDEFIX & ARIANE 42P R/B",
+   "time": null,
+   "severity": null,
+   "summary": "IDEFIX & ARIANE 42P R/B (NORAD 27422, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27422",
+    "group": "visual",
+    "tle_line1": "1 27422U 02021B   26336.69595903  .00000139  00000+0  69408-4 0  9991",
+    "tle_line2": "2 27422  98.6110 272.4593 0012694 116.0949 244.1542 14.31148365282356"
+   }
+  },
+  {
+   "id": "satellites:27424",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "AQUA",
+   "time": null,
+   "severity": null,
+   "summary": "AQUA (NORAD 27424, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27424",
+    "group": "visual",
+    "tle_line1": "1 27424U 02022A   26336.94592262  .00000508  00000+0  11053-3 0  9999",
+    "tle_line2": "2 27424  98.4513 309.8184 0001561  99.1919 354.0822 14.62302272307930"
+   }
+  },
+  {
+   "id": "satellites:27432",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-4B R/B (NORAD 27432, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27432",
+    "group": "visual",
+    "tle_line1": "1 27432U 02024C   26336.66351736  .00000000  00000+0  22984-4 0  9991",
+    "tle_line2": "2 27432  98.8482  28.1960 0049733 342.6270 129.6517 14.14585144267121"
+   }
+  },
+  {
+   "id": "satellites:27597",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "MIDORI II (ADEOS-II)",
+   "time": null,
+   "severity": null,
+   "summary": "MIDORI II (ADEOS-II) (NORAD 27597, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27597",
+    "group": "visual",
+    "tle_line1": "1 27597U 02056A   26336.62746115  .00000172  00000+0  85135-4 0  9990",
+    "tle_line2": "2 27597  98.8133 297.5225 0000601  10.6779 349.4415 14.29425229248579"
+   }
+  },
+  {
+   "id": "satellites:27601",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "H-2A R/B",
+   "time": null,
+   "severity": null,
+   "summary": "H-2A R/B (NORAD 27601, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "27601",
+    "group": "visual",
+    "tle_line1": "1 27601U 02056E   26336.62694222  .00000174  00000+0  75042-4 0  9995",
+    "tle_line2": "2 27601  98.3564 287.3575 0071239  83.6273  88.6309 14.33896298252502"
+   }
+  },
+  {
+   "id": "satellites:28059",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-4B R/B (NORAD 28059, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28059",
+    "group": "visual",
+    "tle_line1": "1 28059U 03049C   26336.97229130  .00000214  00000+0  60484-4 0  9995",
+    "tle_line2": "2 28059  98.6946 342.6068 0048879 132.1333 228.4033 14.55197254225610"
+   }
+  },
+  {
+   "id": "satellites:28353",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 28353, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28353",
+    "group": "visual",
+    "tle_line1": "1 28353U 04021B   26336.59615996 -.00000124  00000+0 -39889-4 0  9997",
+    "tle_line2": "2 28353  71.0024  30.2560 0006223 327.5585  32.5154 14.14628877160725"
+   }
+  },
+  {
+   "id": "satellites:28415",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-4B R/B (NORAD 28415, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28415",
+    "group": "visual",
+    "tle_line1": "1 28415U 04035C   26336.94442318  .00005464  00000+0  17260-3 0  9994",
+    "tle_line2": "2 28415  97.3204   8.2019 0031131  92.8936 267.5870 15.32761317220952"
+   }
+  },
+  {
+   "id": "satellites:28480",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-2C R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-2C R/B (NORAD 28480, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28480",
+    "group": "visual",
+    "tle_line1": "1 28480U 04046B   26336.67851895  .00000100  00000+0  51675-4 0  9993",
+    "tle_line2": "2 28480  98.1827 234.7874 0140456  82.2118 279.4984 14.27070859146722"
+   }
+  },
+  {
+   "id": "satellites:28499",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ARIANE 5 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "ARIANE 5 R/B (NORAD 28499, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28499",
+    "group": "visual",
+    "tle_line1": "1 28499U 04049H   26336.78967584  .00000563  00000+0  68262-4 0  9994",
+    "tle_line2": "2 28499  98.2776 155.7168 0083037 201.4099 158.3635 14.85651545185595"
+   }
+  },
+  {
+   "id": "satellites:28738",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-2D R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-2D R/B (NORAD 28738, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28738",
+    "group": "visual",
+    "tle_line1": "1 28738U 05024B   26336.63240259  .00486257  12483-3  48602-3 0  9996",
+    "tle_line2": "2 28738  97.3116   7.7195 0002631 109.1666 250.9904 16.11181436181985"
+   }
+  },
+  {
+   "id": "satellites:28931",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ALOS (DAICHI)",
+   "time": null,
+   "severity": null,
+   "summary": "ALOS (DAICHI) (NORAD 28931, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28931",
+    "group": "visual",
+    "tle_line1": "1 28931U 06002A   26336.60307474  .00000745  00000+0  13155-3 0  9995",
+    "tle_line2": "2 28931  98.1567 291.8801 0001630 110.3910 249.7471 14.70371595112847"
+   }
+  },
+  {
+   "id": "satellites:28932",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "H-2A R/B",
+   "time": null,
+   "severity": null,
+   "summary": "H-2A R/B (NORAD 28932, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "28932",
+    "group": "visual",
+    "tle_line1": "1 28932U 06002B   26336.74411696  .00004513  00000+0  20561-3 0  9999",
+    "tle_line2": "2 28932  98.2683 148.3145 0049205  47.8345 312.7051 15.20187123135119"
+   }
+  },
+  {
+   "id": "satellites:29228",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "RESURS-DK 1",
+   "time": null,
+   "severity": null,
+   "summary": "RESURS-DK 1 (NORAD 29228, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "29228",
+    "group": "visual",
+    "tle_line1": "1 29228U 06021A   26333.13119631  .00001259  00000+0  75644-4 0  9990",
+    "tle_line2": "2 29228  69.9326 272.3919 0002000 358.8358   1.2804 15.13784292127530"
+   }
+  },
+  {
+   "id": "satellites:29507",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-4B R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-4B R/B (NORAD 29507, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "29507",
+    "group": "visual",
+    "tle_line1": "1 29507U 06046C   26336.89773198  .00002673  00000+0  12964-3 0  9993",
+    "tle_line2": "2 29507  97.5247  20.9022 0033183  57.5073 302.9362 15.18916020100738"
+   }
+  },
+  {
+   "id": "satellites:31114",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-2C R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-2C R/B (NORAD 31114, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "31114",
+    "group": "visual",
+    "tle_line1": "1 31114U 07010B   26336.57156145  .00000045  00000+0  39938-4 0  9996",
+    "tle_line2": "2 31114  98.4183  76.7695 0058087 234.8486 124.7241 14.20309834 17731"
+   }
+  },
+  {
+   "id": "satellites:31598",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMO-SKYMED 1",
+   "time": null,
+   "severity": null,
+   "summary": "COSMO-SKYMED 1 (NORAD 31598, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "31598",
+    "group": "visual",
+    "tle_line1": "1 31598U 07023A   26336.92900988  .00001018  00000+0  91938-4 0  9996",
+    "tle_line2": "2 31598  97.8754 170.2542 0001005  77.8899 282.2435 14.97731372 55047"
+   }
+  },
+  {
+   "id": "satellites:31792",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2428",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2428 (NORAD 31792, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "31792",
+    "group": "visual",
+    "tle_line1": "1 31792U 07029A   26336.49281110 -.00000196  00000+0 -79414-4 0  9992",
+    "tle_line2": "2 31792  70.9382   1.1515 0011456 226.2172 133.8002 14.12952987  1898"
+   }
+  },
+  {
+   "id": "satellites:31793",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-16 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-16 R/B (NORAD 31793, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "31793",
+    "group": "visual",
+    "tle_line1": "1 31793U 07029B   26336.74919074 -.00000035  00000+0  65134-5 0  9994",
+    "tle_line2": "2 31793  70.9764 328.8842 0002941 276.8087 255.5562 14.14875308  3281"
+   }
+  },
+  {
+   "id": "satellites:33504",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "KORONAS-FOTON",
+   "time": null,
+   "severity": null,
+   "summary": "KORONAS-FOTON (NORAD 33504, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "33504",
+    "group": "visual",
+    "tle_line1": "1 33504U 09003A   26336.52764340  .00009273  00000+0  16874-3 0  9997",
+    "tle_line2": "2 33504  82.4284 356.1536 0007366 261.7927  98.2488 15.49301803987131"
+   }
+  },
+  {
+   "id": "satellites:37731",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-2C R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-2C R/B (NORAD 37731, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "37731",
+    "group": "visual",
+    "tle_line1": "1 37731U 11030B   26336.62893281  .00000574  00000+0  78052-4 0  9996",
+    "tle_line2": "2 37731  97.8902 289.2147 0051431 196.6688 336.4385 14.81772974829763"
+   }
+  },
+  {
+   "id": "satellites:38341",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "H-2A R/B",
+   "time": null,
+   "severity": null,
+   "summary": "H-2A R/B (NORAD 38341, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "38341",
+    "group": "visual",
+    "tle_line1": "1 38341U 12025E   26336.97186073  .00001111  00000+0  10249-3 0  9992",
+    "tle_line2": "2 38341  98.5003 326.2991 0043841 153.0756 207.2751 14.96346351788329"
+   }
+  },
+  {
+   "id": "satellites:39358",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SHIJIAN-16 (SJ-16)",
+   "time": null,
+   "severity": null,
+   "summary": "SHIJIAN-16 (SJ-16) (NORAD 39358, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "39358",
+    "group": "visual",
+    "tle_line1": "1 39358U 13057A   26336.92866696  .00000815  00000+0  81241-4 0  9999",
+    "tle_line2": "2 39358  74.9735  37.0153 0015925 185.2685 174.8339 14.92929238711521"
+   }
+  },
+  {
+   "id": "satellites:39679",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SL-4 R/B",
+   "time": null,
+   "severity": null,
+   "summary": "SL-4 R/B (NORAD 39679, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "39679",
+    "group": "visual",
+    "tle_line1": "1 39679U 14021B   26336.63004320  .00008892  00000+0  16678-3 0  9997",
+    "tle_line2": "2 39679  51.6038 103.3101 0083118   4.8639 355.3137 15.45776298697631"
+   }
+  },
+  {
+   "id": "satellites:39766",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ALOS-2",
+   "time": null,
+   "severity": null,
+   "summary": "ALOS-2 (NORAD 39766, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "39766",
+    "group": "visual",
+    "tle_line1": "1 39766U 14029A   26336.95077427  .00000347  00000+0  53336-4 0  9995",
+    "tle_line2": "2 39766  97.9229  71.7022 0001431  91.6822 268.4554 14.79478155676539"
+   }
+  },
+  {
+   "id": "satellites:41038",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "YAOGAN-29",
+   "time": null,
+   "severity": null,
+   "summary": "YAOGAN-29 (NORAD 41038, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41038",
+    "group": "visual",
+    "tle_line1": "1 41038U 15069A   26336.97670074  .00000275  00000+0  40246-4 0  9990",
+    "tle_line2": "2 41038  97.9894   5.7531 0001751 143.4753 216.6580 14.83191608595644"
+   }
+  },
+  {
+   "id": "satellites:41337",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ASTRO-H (HITOMI)",
+   "time": null,
+   "severity": null,
+   "summary": "ASTRO-H (HITOMI) (NORAD 41337, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "41337",
+    "group": "visual",
+    "tle_line1": "1 41337U 16012A   26336.56831349  .00001912  00000+0  10547-3 0  9999",
+    "tle_line2": "2 41337  30.9993  66.1631 0009463 148.7354 211.3848 15.11173406592776"
+   }
+  },
+  {
+   "id": "satellites:42758",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "HXMT (HUIYAN)",
+   "time": null,
+   "severity": null,
+   "summary": "HXMT (HUIYAN) (NORAD 42758, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "42758",
+    "group": "visual",
+    "tle_line1": "1 42758U 17034A   26336.98485003  .00003482  00000+0  16923-3 0  9998",
+    "tle_line2": "2 42758  43.0155 322.2254 0030540 139.6287 220.6836 15.19750399523336"
+   }
+  },
+  {
+   "id": "satellites:43641",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SAOCOM 1A",
+   "time": null,
+   "severity": null,
+   "summary": "SAOCOM 1A (NORAD 43641, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43641",
+    "group": "visual",
+    "tle_line1": "1 43641U 18076A   26336.97992039 -.00000009  00000+0  54077-5 0  9995",
+    "tle_line2": "2 43641  97.8852 161.3068 0001407  87.5468 272.5906 14.82157498441104"
+   }
+  },
+  {
+   "id": "satellites:43682",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "H-2A R/B",
+   "time": null,
+   "severity": null,
+   "summary": "H-2A R/B (NORAD 43682, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "43682",
+    "group": "visual",
+    "tle_line1": "1 43682U 18084L   26336.66738054  .00023269  00000+0  38173-3 0  9999",
+    "tle_line2": "2 43682  98.8425 253.1259 0019851 157.4651 202.7473 15.52246846447194"
+   }
+  },
+  {
+   "id": "satellites:46265",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SAOCOM 1B",
+   "time": null,
+   "severity": null,
+   "summary": "SAOCOM 1B (NORAD 46265, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "46265",
+    "group": "visual",
+    "tle_line1": "1 46265U 20059A   26336.94363971  .00000766  00000+0  10282-3 0  9995",
+    "tle_line2": "2 46265  97.8849 160.3699 0001461  87.7549 272.3832 14.82149080338486"
+   }
+  },
+  {
+   "id": "satellites:48865",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "COSMOS 2550",
+   "time": null,
+   "severity": null,
+   "summary": "COSMOS 2550 (NORAD 48865, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "48865",
+    "group": "visual",
+    "tle_line1": "1 48865U 21056A   26336.97689390  .00004174  00000+0  13260-3 0  9996",
+    "tle_line2": "2 48865  67.1422 309.2473 0008374 268.8916  91.1279 15.33835085304608"
+   }
+  },
+  {
+   "id": "satellites:52794",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-2C R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-2C R/B (NORAD 52794, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "52794",
+    "group": "visual",
+    "tle_line1": "1 52794U 22058K   26336.76415588  .00078403  00000+0  42105-3 0  9994",
+    "tle_line2": "2 52794  50.1825 357.0157 0019238 282.0783  77.8042 15.79246254252115"
+   }
+  },
+  {
+   "id": "satellites:54149",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "GSLV R/B",
+   "time": null,
+   "severity": null,
+   "summary": "GSLV R/B (NORAD 54149, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "54149",
+    "group": "visual",
+    "tle_line1": "1 54149U 22138AN  26336.57109991  .00001843  00000+0  15372-3 0  9996",
+    "tle_line2": "2 54149  87.3777  76.3152 0018787 254.8217 105.0937 14.97870390224010"
+   }
+  },
+  {
+   "id": "satellites:57800",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "XRISM",
+   "time": null,
+   "severity": null,
+   "summary": "XRISM (NORAD 57800, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "57800",
+    "group": "visual",
+    "tle_line1": "1 57800U 23137A   26336.73932626  .00003625  00000+0  19104-3 0  9997",
+    "tle_line2": "2 57800  31.0037 346.7510 0007650 226.6267 133.3736 15.13677622178418"
+   }
+  },
+  {
+   "id": "satellites:59588",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "ACS3",
+   "time": null,
+   "severity": null,
+   "summary": "ACS3 (NORAD 59588, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "59588",
+    "group": "visual",
+    "tle_line1": "1 59588U 24077B   26336.68205384  .00022176  00000+0  13881-1 0  9990",
+    "tle_line2": "2 59588  97.3120 219.5982 0121552 344.1474  15.5905 14.00953698131575"
+   }
+  },
+  {
+   "id": "satellites:61045",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-003",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-003 (NORAD 61045, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "61045",
+    "group": "visual",
+    "tle_line1": "1 61045U 24163A   26334.51547024 -.00000643  00000+0 -14625-4 0  9994",
+    "tle_line2": "2 61045  52.9716 264.8729 0002764 244.1589 115.9120 15.20082170123076"
+   }
+  },
+  {
+   "id": "satellites:61046",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-005",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-005 (NORAD 61046, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "61046",
+    "group": "visual",
+    "tle_line1": "1 61046U 24163B   26334.17134448 -.00012868  00000+0 -57582-3 0  9999",
+    "tle_line2": "2 61046  52.9755 266.5029 0006284 244.4560 115.5785 15.19997520123014"
+   }
+  },
+  {
+   "id": "satellites:61047",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-001",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-001 (NORAD 61047, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "61047",
+    "group": "visual",
+    "tle_line1": "1 61047U 24163C   26335.15633130  .00000126  00000+0  20579-4 0  9990",
+    "tle_line2": "2 61047  52.9751 261.6147 0003556 255.1922 104.8678 15.20037850123169"
+   }
+  },
+  {
+   "id": "satellites:61048",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-002",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-002 (NORAD 61048, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "61048",
+    "group": "visual",
+    "tle_line1": "1 61048U 24163D   26334.54937630  .00012815  00000+0  60016-3 0  9992",
+    "tle_line2": "2 61048  52.9630 264.5089 0002474 228.2611 131.8171 15.20065745123079"
+   }
+  },
+  {
+   "id": "satellites:61049",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-004",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-004 (NORAD 61049, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "61049",
+    "group": "visual",
+    "tle_line1": "1 61049U 24163E   26334.53199926  .00000423  00000+0  34221-4 0  9992",
+    "tle_line2": "2 61049  52.9543 264.3436 0004710 287.4326  72.6152 15.20031946123079"
+   }
+  },
+  {
+   "id": "satellites:63772",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "BIOMASS",
+   "time": null,
+   "severity": null,
+   "summary": "BIOMASS (NORAD 63772, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "63772",
+    "group": "visual",
+    "tle_line1": "1 63772U 25090A   26336.79290082  .00000667  00000+0  12615-3 0  9994",
+    "tle_line2": "2 63772  98.0703 161.6933 0001485  86.6059 273.5316 14.67538647 85411"
+   }
+  },
+  {
+   "id": "satellites:66004",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "CZ-8A R/B",
+   "time": null,
+   "severity": null,
+   "summary": "CZ-8A R/B (NORAD 66004, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "66004",
+    "group": "visual",
+    "tle_line1": "1 66004U 25231K   26336.44755708 -.00000037  00000+0  46129-4 0  9995",
+    "tle_line2": "2 66004  50.0048  43.4125 0116471  96.9693 264.4487 14.30206475 59029"
+   }
+  },
+  {
+   "id": "satellites:67232",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-006",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-006 (NORAD 67232, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "67232",
+    "group": "visual",
+    "tle_line1": "1 67232U 25309A   26336.55901758  .00000731  00000+0  49465-4 0  9991",
+    "tle_line2": "2 67232  52.9960 280.0305 0009534 297.1846  62.8175 15.19202816 52189"
+   }
+  },
+  {
+   "id": "satellites:69589",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-008",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-008 (NORAD 69589, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "69589",
+    "group": "visual",
+    "tle_line1": "1 69589U 26139A   26336.72312582  .00000066  00000+0  20577-4 0  9994",
+    "tle_line2": "2 69589  52.9940 217.2093 0005409 107.9074 252.2507 15.13158787 25497"
+   }
+  },
+  {
+   "id": "satellites:69590",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-009",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-009 (NORAD 69590, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "69590",
+    "group": "visual",
+    "tle_line1": "1 69590U 26139B   26336.40376680  .00001115  00000+0  79142-4 0  9998",
+    "tle_line2": "2 69590  52.9935 218.7587 0005630 106.2184 253.9427 15.13079519 25446"
+   }
+  },
+  {
+   "id": "satellites:69591",
+   "layer": "satellites",
+   "lat": null,
+   "lon": null,
+   "title": "SPACEMOBILE-010",
+   "time": null,
+   "severity": null,
+   "summary": "SPACEMOBILE-010 (NORAD 69591, group visual) — position computed client-side from TLE",
+   "props": {
+    "norad_id": "69591",
+    "group": "visual",
+    "tle_line1": "1 69591U 26139C   26336.61702977  .00000904  00000+0  67505-4 0  9999",
+    "tle_line2": "2 69591  52.9939 217.9592 0005738  99.7132 260.4507 15.13003353 25485"
+   }
+  }
+ ],
+ "note": "lat/lon are null by design: positions are computed from the TLE at view time (dashboard satellite.js) or by the consumer (e.g. python-sgp4)."
+}
