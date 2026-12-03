@@ -6,7 +6,7 @@
 <title>MYANMAR OSINT — Live Monitor</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+Myanmar:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#05070B; --panel:rgba(10,15,20,.88); --hair:rgba(255,255,255,.08);
@@ -17,6 +17,9 @@
     --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
     --sans:"Inter",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   }
+  /* Burmese text (news headlines, place names) renders in Noto Sans
+     Myanmar; UI chrome stays English in Inter/JetBrains Mono. */
+  .my{font-family:"Noto Sans Myanmar","Inter",-apple-system,"Segoe UI",sans-serif}
   *{box-sizing:border-box; margin:0; padding:0}
   html,body{height:100%; background:var(--bg); color:var(--txt);
     font-family:var(--sans); overflow:hidden}
@@ -125,42 +128,52 @@
   .badge.fallback{color:var(--warning); border-color:rgba(255,159,67,.4)}
   .layer .note{font-size:10px; color:var(--gold2); margin-top:4px; padding-left:61px;
     line-height:1.5}
-  /* ---- top-right info column: NEWS + MARKETS cards ---- */
-  #infocol{position:fixed; top:66px; right:12px; width:332px; z-index:1000;
-    display:flex; flex-direction:column; gap:10px; pointer-events:none}
-  .infocard{pointer-events:auto}
-  .ic-head{display:flex; align-items:center; gap:8px; padding:10px 13px;
-    cursor:pointer; user-select:none}
-  .ic-t{font-family:var(--mono); font-size:11px; font-weight:700; letter-spacing:.22em}
-  .ic-up{margin-left:auto; font-family:var(--mono); font-size:9px; color:var(--dim);
-    letter-spacing:.05em; white-space:nowrap}
-  .ic-chev{width:8px; height:8px; flex:0 0 8px; border-right:1.5px solid var(--sec);
+  /* ---- top-right info row: NEWS + MARKETS square cards ---- */
+  /* Owner order 2026-12-03: a horizontal ROW of equal-sized SQUARE
+     cards side by side (not a vertical column), slightly smaller than
+     the old column cards. Both squares are exactly 220x220 px on
+     desktop; content that overflows scrolls INSIDE its square. */
+  #infocol{position:fixed; top:66px; right:12px; z-index:1000;
+    display:flex; flex-direction:row; gap:10px; pointer-events:none}
+  .infocard{pointer-events:auto; width:220px; height:220px; flex:0 0 220px;
+    display:flex; flex-direction:column; overflow:hidden}
+  .ic-head{display:flex; align-items:center; gap:6px; padding:9px 11px 7px;
+    cursor:pointer; user-select:none; flex:0 0 auto}
+  .ic-t{font-family:var(--mono); font-size:10px; font-weight:700; letter-spacing:.18em;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .ic-up{margin-left:auto; font-family:var(--mono); font-size:8px; color:var(--dim);
+    letter-spacing:.03em; white-space:nowrap}
+  .ic-chev{width:7px; height:7px; flex:0 0 7px; border-right:1.5px solid var(--sec);
     border-bottom:1.5px solid var(--sec); transform:rotate(-135deg);
     transition:transform .18s}
   .infocard.collapsed .ic-chev{transform:rotate(45deg)}
-  .ic-sum{display:none; padding:0 13px 11px; font-size:12px; color:var(--sec);
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .ic-sum{display:none; padding:0 11px 10px; font-size:11.5px; color:var(--sec);
+    line-height:1.5; overflow-y:auto}
   .infocard.collapsed .ic-sum{display:block}
   .infocard.collapsed .ic-body{display:none}
-  .ic-body{padding:1px 13px 12px}
-  .newsitem{padding:7px 0; border-top:1px solid rgba(255,255,255,.05);
-    font-size:13.5px; line-height:1.5}
+  .ic-body{padding:1px 11px 10px; flex:1 1 auto; min-height:0; overflow-y:auto;
+    overflow-x:hidden; scrollbar-width:thin}
+  .newsitem{padding:6px 0; border-top:1px solid rgba(255,255,255,.05);
+    font-size:13px; line-height:1.5}
   .newsitem:first-of-type{border-top:none; padding-top:2px}
   .newsitem a{color:var(--txt); text-decoration:none}
   .newsitem a:hover{color:var(--pink)}
-  .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:10px; margin-top:3px}
-  .mkrow{display:flex; align-items:baseline; gap:9px; padding:6px 0;
-    border-top:1px solid rgba(255,255,255,.05)}
+  .newsitem .my{display:block; font-size:13.5px; line-height:1.65}
+  .newsitem .orig{display:block; font-size:11px; color:var(--sec);
+    line-height:1.45; margin-top:2px}
+  .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:9.5px; margin-top:3px}
+  .mkrow{display:flex; align-items:baseline; gap:6px; padding:5px 0;
+    border-top:1px solid rgba(255,255,255,.05); flex-wrap:wrap}
   .mkrow:first-child{border-top:none; padding-top:2px}
-  .mk-l{font-family:var(--mono); font-size:10px; letter-spacing:.14em;
-    color:var(--sec); flex:0 0 88px}
-  .mk-v{font-family:var(--mono); font-size:16.5px; font-weight:700; color:var(--txt);
+  .mk-l{font-family:var(--mono); font-size:9px; letter-spacing:.1em;
+    color:var(--sec); flex:0 0 64px}
+  .mk-v{font-family:var(--mono); font-size:15px; font-weight:700; color:var(--txt);
     font-variant-numeric:tabular-nums}
   .mk-v.gold{color:var(--gold)} .mk-v.cyan{color:var(--cyan)}
-  .mk-at{margin-left:auto; font-family:var(--mono); font-size:9px; color:var(--dim);
+  .mk-at{margin-left:auto; font-family:var(--mono); font-size:8.5px; color:var(--dim);
     white-space:nowrap}
-  .mk-note{font-size:10px; color:var(--dim); line-height:1.55; padding-top:8px;
-    border-top:1px solid rgba(255,255,255,.05); margin-top:4px}
+  .mk-note{font-size:9.5px; color:var(--dim); line-height:1.5; padding-top:7px;
+    border-top:1px solid rgba(255,255,255,.05); margin-top:3px}
   #card-foot{font-size:9.5px; color:var(--dim); line-height:1.6;
     padding:9px 6px 0; border-top:1px solid rgba(255,255,255,.045); margin-top:6px}
   /* ---- marker dressing: SVG pictogram icons on a dark backing disc ---- */
@@ -185,6 +198,8 @@
     padding:14px 16px; display:none}
   #detail h2{font-family:var(--mono); font-size:13px; font-weight:700; line-height:1.45;
     color:var(--gold); margin-bottom:7px; padding-right:20px}
+  #detail h2.my{font-family:"Noto Sans Myanmar","Inter",sans-serif;
+    letter-spacing:0; font-size:14.5px; line-height:1.7}
   #detail .row{font-family:var(--mono); font-size:10px; letter-spacing:.05em;
     color:var(--sec); margin-bottom:4px}
   #detail .row b{color:var(--txt); font-weight:500}
@@ -243,7 +258,15 @@
     .stat .v{font-size:13px}
     #layers-card{top:56px; left:8px; right:8px; width:auto; z-index:1100;
       max-height:calc(100dvh - 56px - 44px)}
-    #infocol{top:106px; left:8px; right:8px; width:auto}
+    /* Mobile: the NEWS/MARKETS squares stay a horizontal ROW — a
+       swipeable strip under the top bar with scroll-snap — instead of
+       the old collapsed-column behaviour. */
+    #infocol{top:106px; left:8px; right:8px; width:auto; flex-direction:row;
+      overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory;
+      -webkit-overflow-scrolling:touch; padding-bottom:4px; scrollbar-width:none}
+    #infocol::-webkit-scrollbar{display:none}
+    #infocol .infocard{scroll-snap-align:start; width:200px; height:200px;
+      flex:0 0 200px}
     #zoomctl{top:56px; right:8px; transform:none}
     #detail{left:0; right:0; bottom:26px; width:auto; max-height:55dvh;
       border-radius:12px 12px 0 0; border-left:none; border-right:none; border-bottom:none}
@@ -328,6 +351,7 @@
 
 <div id="statusbar">
   <span class="pos" id="cursorpos">LAT — · LON —</span>
+  <span id="cursorloc" class="my">LOCATION —</span>
   <span id="zoomlvl">ZOOM 6</span>
   <span class="srcs">SOURCES: USGS · NASA FIRMS · ADSB.LOL · OPEN-METEO · GLOFAS · CELESTRAK · GDELT · ER-API · GOLD-API · YAHOO FINANCE · LTA · LLM · MLIT</span>
 </div>
@@ -353,7 +377,14 @@
      2026-12-03 — api.airplanes.live answers 403 with no CORS header
      and api.adsb.fi answers 404, so neither can feed the browser.
    Satellite positions are computed client-side from the TLE snapshot
-   with satellite.js. */
+   with satellite.js.
+   - News headlines lead with Burmese: the collector writes
+     props.title_my (Google Translate, cached) and the panel/detail
+     card show it above the original title; live-fetched items are
+     merged with the snapshot's translations by URL.
+   - Every coordinate display (detail cards, status-strip cursor)
+     gains a "Location:" line reverse-geocoded via Nominatim —
+     see the geocoding block below for the choice and its rules. */
 const BBOX = {latMin: 9.5, latMax: 28.6, lonMin: 92.0, lonMax: 101.2};
 const SEV_COLOR = {info:"#4da3ff", watch:"#ffd24d", warning:"#ff9f43", critical:"#EF4444"};
 const LIVE_POLL_MS = 60000;
@@ -405,6 +436,55 @@ function updateTerminator(){
     fillColor:"#000000", fillOpacity:.22, interactive:false}).addTo(map);
 }
 
+/* ------------------------------------------------- reverse geocoding */
+/* Location names under coordinates come from Nominatim
+   (OpenStreetMap), chosen after a live test on 2026-12-03: for a
+   downtown-Yangon coordinate it returns ward-level address parts
+   (quarter = ward, suburb = township, city_district, city) with
+   Access-Control-Allow-Origin: *, while BigDataCloud's free client
+   endpoint answers via a 307 redirect and stops at township level.
+   Names come back in OSM's local naming (Burmese inside Myanmar).
+   Composition: up to 3 parts, most specific first — neighbourhood /
+   quarter (ward), suburb (township) / village / town, then
+   city_district, city, state. Nominatim's usage policy allows at
+   most 1 req/s: lookups here are click- or pointer-pause-driven,
+   cached per page session (keyed by coords rounded to 3 decimals)
+   and serialised through a >=1.05 s throttle. A lookup that yields
+   nothing specific shows "not available" — a name is never invented. */
+const geoCache = {};        // "lat,lon" (3dp) -> Promise<string|null>
+let geoChain = Promise.resolve();
+let geoLastAt = 0;
+function geoKey(lat, lon){ return lat.toFixed(3) + "," + lon.toFixed(3); }
+function geoName(data){
+  const a = (data && data.address) || {};
+  const parts = [];
+  for (const k of ["neighbourhood", "quarter", "suburb", "village",
+                   "town", "city_district", "city", "state"]){
+    const v = a[k];
+    if (v && !parts.includes(v)) parts.push(v);
+    if (parts.length >= 3) break;
+  }
+  return parts.length ? parts.join(", ") : null;
+}
+function reverseGeocode(lat, lon){
+  const key = geoKey(lat, lon);
+  if (geoCache[key]) return geoCache[key];
+  const p = geoChain.then(async () => {
+    const wait = 1050 - (Date.now() - geoLastAt);
+    if (wait > 0) await new Promise(r => setTimeout(r, wait));
+    geoLastAt = Date.now();
+    try {
+      const r = await fetch("https://nominatim.openstreetmap.org/reverse" +
+        `?format=jsonv2&lat=${lat}&lon=${lon}&zoom=18&addressdetails=1`);
+      if (!r.ok) return null;
+      return geoName(await r.json());
+    } catch(e){ return null; }
+  });
+  geoChain = p.then(() => {}, () => {});
+  geoCache[key] = p;
+  return p;
+}
+
 /* ------------------------------------------------------------ chrome UI */
 document.getElementById("z-in").addEventListener("click", () => map.zoomIn());
 document.getElementById("z-out").addEventListener("click", () => map.zoomOut());
@@ -417,9 +497,24 @@ function setBase(sat){
 }
 vsMap.addEventListener("click", () => setBase(false));
 vsSat.addEventListener("click", () => setBase(true));
+let cursorLL = null, cursorPause = null;
 map.on("mousemove", e => {
   document.getElementById("cursorpos").textContent =
     "LAT " + e.latlng.lat.toFixed(4) + " · LON " + e.latlng.lng.toFixed(4);
+  // The Location name follows on a pointer pause (debounced ~700 ms),
+  // not on every mousemove — see the geocoding note above.
+  cursorLL = e.latlng;
+  if (cursorPause) clearTimeout(cursorPause);
+  cursorPause = setTimeout(() => {
+    if (!cursorLL) return;
+    const ll = cursorLL, key = geoKey(ll.lat, ll.lng);
+    reverseGeocode(ll.lat, ll.lng).then(name => {
+      // write only if the pointer is still in the same cache cell
+      if (cursorLL && geoKey(cursorLL.lat, cursorLL.lng) === key)
+        document.getElementById("cursorloc").textContent =
+          "LOCATION " + (name || "not available");
+    });
+  }, 700);
 });
 map.on("zoomend", () =>
   document.getElementById("zoomlvl").textContent = "ZOOM " + map.getZoom());
@@ -429,13 +524,13 @@ document.getElementById("layers-head").addEventListener("click", e => {
   if (e.target.closest(".pillbtn")) return;
   layersCard.classList.toggle("collapsed");
 });
-/* Info cards (NEWS / MARKETS) collapse from their headers; on narrow
-   screens they start collapsed to a one-line summary. */
+/* Info cards (NEWS / MARKETS) collapse from their headers on desktop.
+   On narrow screens they stay expanded as a swipeable row of squares
+   under the top bar (owner order 2026-12-03) — no auto-collapse. */
 for (const cid of ["news", "markets"]){
   const card = document.getElementById(cid + "-card");
   document.getElementById(cid + "-head").addEventListener("click",
     () => card.classList.toggle("collapsed"));
-  if (window.innerWidth < 720) card.classList.add("collapsed");
 }
 
 /* ------------------------------------------------------------- layers */
@@ -592,23 +687,46 @@ function esc(s){
     c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 let detailTimer = null;
+let detailSeq = 0;
 function clearDetailTimer(){
   if (detailTimer){ clearInterval(detailTimer); detailTimer = null; }
 }
+/* Fill the detail card's Location line for the card that is still
+   current (seq guards against a slower lookup landing in a newer
+   card). */
+function fillDetailLocation(seq, lat, lon){
+  reverseGeocode(lat, lon).then(name => {
+    if (seq !== detailSeq) return;
+    const el = document.getElementById("detail-loc");
+    if (el) el.textContent = name || "not available";
+  });
+}
 function showDetail(it, sourceName){
   clearDetailTimer();
+  const seq = ++detailSeq;
   const d = document.getElementById("detail");
   const sev = it.severity
     ? `<span class="sev" style="background:${SEV_COLOR[it.severity] || "#999"}">${it.severity.toUpperCase()}</span>` : "";
   let rows = "";
   for (const [k, v] of Object.entries(it.props || {})){
     if (v === null || v === undefined || typeof v === "object") continue;
+    if (k === "title_my") continue;  // shown as the headline instead
     rows += `<tr><td class="k">${esc(k)}</td><td>${esc(v)}</td></tr>`;
   }
-  const coords = (it.lat !== null && it.lat !== undefined && it.lon !== null && it.lon !== undefined)
-    ? `<div class="row">COORDS&nbsp; <b>${Number(it.lat).toFixed(4)}, ${Number(it.lon).toFixed(4)}</b></div>` : "";
+  const hasCoords = it.lat !== null && it.lat !== undefined &&
+                    it.lon !== null && it.lon !== undefined;
+  const coords = hasCoords
+    ? `<div class="row">COORDS&nbsp; <b>${Number(it.lat).toFixed(4)}, ${Number(it.lon).toFixed(4)}</b></div>
+     <div class="row">LOCATION&nbsp; <b id="detail-loc" class="my">…</b></div>` : "";
+  // News items lead with their Burmese headline (props.title_my, made
+  // by the collector); the original title rides beneath it.
+  const myT = it.props && it.props.title_my;
+  const head = (myT && myT !== it.title)
+    ? `<h2 class="my">${esc(myT)}</h2>
+     <div class="row">TITLE&nbsp; <b>${esc(it.title || "")}</b></div>`
+    : `<h2>${esc(it.title || "")}</h2>`;
   document.getElementById("detail-body").innerHTML =
-    `<h2>${esc(it.title || "")}</h2>
+    `${head}
      <div class="row">LAYER&nbsp;&nbsp; <b>${esc((it.layer || "").toUpperCase())}</b> ${sev}</div>
      ${coords}
      <div class="row">TIME&nbsp;&nbsp;&nbsp; <b>${esc(fmtTime(it.time))}</b></div>
@@ -616,6 +734,7 @@ function showDetail(it, sourceName){
      <div class="sum">${esc(it.summary || "")}</div>
      <table>${rows}</table>`;
   d.style.display = "block";
+  if (hasCoords) fillDetailLocation(seq, it.lat, it.lon);
 }
 document.getElementById("detail-x").addEventListener("click", () => {
   clearDetailTimer();
@@ -796,6 +915,7 @@ function camMarker(it){
 }
 function showCameraDetail(it){
   clearDetailTimer();
+  const seq = ++detailSeq;
   const d = document.getElementById("detail");
   const p = it.props || {};
   // Malaysia's LLM URLs are HMAC-signed: appending any query parameter
@@ -813,10 +933,12 @@ function showCameraDetail(it){
      <div class="row">LAYER&nbsp;&nbsp; <b>REGIONAL CCTV</b></div>
      <div class="row">PLACE&nbsp;&nbsp;&nbsp; <b>${esc(p.city || "")}, ${esc(p.country || "")}</b></div>
      <div class="row">COORDS&nbsp; <b>${Number(it.lat).toFixed(4)}, ${Number(it.lon).toFixed(4)}</b></div>
+     <div class="row">LOCATION&nbsp; <b id="detail-loc" class="my">…</b></div>
      <div class="row">IMAGE&nbsp;&nbsp; <b>${esc(fmtTime(it.time))}</b></div>
      <div class="row">SOURCE&nbsp; <b>${esc(p.source || "")}</b></div>
      <div class="sum">${esc(it.summary || "")}</div>`;
   d.style.display = "block";
+  fillDetailLocation(seq, it.lat, it.lon);
   const img = document.getElementById("cam-img");
   const err = document.getElementById("cam-err");
   img.onload = () => { img.style.display = "block"; err.style.display = "none"; };
@@ -896,12 +1018,24 @@ function relTime(iso){
 function renderNews(items, stampIso){
   const box = document.getElementById("newslist");
   document.getElementById("news-updated").textContent = fmtRow(stampIso);
-  document.getElementById("news-sum").textContent = items.length
-    ? items[0].title : "No Myanmar articles in the last 24 h.";
+  // Headlines lead with the Burmese translation (props.title_my from
+  // the collector) when one exists; the original title rides beneath
+  // it in smaller dim text. No title_my -> the original alone.
+  const first = items.length ? items[0] : null;
+  const firstMy = first && first.props && first.props.title_my;
+  const sum = document.getElementById("news-sum");
+  sum.textContent = first ? firstMy || first.title
+    : "No Myanmar articles in the last 24 h.";
+  sum.classList.toggle("my", !!firstMy);
   if (!items.length){ box.innerHTML = `<div class="newsitem">No Myanmar articles in the last 24 h.</div>`; return; }
-  box.innerHTML = items.slice(0, 6).map(it =>
-    `<div class="newsitem"><a href="${esc(it.props.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-     <div class="meta">${esc(it.props.domain || "")} · ${esc(relTime(it.time))}</div></div>`).join("");
+  box.innerHTML = items.slice(0, 6).map(it => {
+    const my = it.props && it.props.title_my;
+    const head = (my && my !== it.title)
+      ? `<a href="${esc(it.props.url)}" target="_blank" rel="noopener"><span class="my">${esc(my)}</span><span class="orig">${esc(it.title)}</span></a>`
+      : `<a href="${esc(it.props.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>`;
+    return `<div class="newsitem">${head}
+     <div class="meta">${esc(it.props.domain || "")} · ${esc(relTime(it.time))}</div></div>`;
+  }).join("");
 }
 async function refreshNews(){
   const url = "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=25&format=json&sort=DateDesc&timespan=24h";
@@ -914,6 +1048,19 @@ async function refreshNews(){
       return {title: a.title, time: iso,
         props:{url: a.url, domain: a.domain}};
     });
+    // The browser-live GDELT fetch carries no translations; merge the
+    // collector's props.title_my onto live items by article URL. A
+    // brand-new headline not yet in the snapshot shows its original
+    // title until the collector's next run translates it.
+    try {
+      const snap = await loadSnapshot("news");
+      const byUrl = {};
+      for (const s of snap.items || [])
+        if (s.props && s.props.title_my && s.props.url)
+          byUrl[s.props.url] = s.props.title_my;
+      for (const it of items)
+        if (byUrl[it.props.url]) it.props.title_my = byUrl[it.props.url];
+    } catch(e){ /* no snapshot — originals only */ }
     renderNews(items, new Date().toISOString());
     setRow("news", items.length, new Date().toISOString(), "live");
   } catch(e){

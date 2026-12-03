@@ -4,7 +4,7 @@
   "name": "GDELT Project (DOC 2.0 ArtList)",
   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=50&format=json&sort=DateDesc&timespan=24h"
  },
- "fetched_at": "2026-12-03T10:46:42Z",
+ "fetched_at": "2026-12-03T11:07:05Z",
  "count": 5,
  "items": [
   {
@@ -21,7 +21,8 @@
     "domain": "straitstimes.com",
     "source_country": "Singapore",
     "language": "English",
-    "social_image": "https://cassette.sphdigital.com.sg/image/straitstimes/0283d15c2dda58d40ca981d2c0998810ad13aff3fbccac88feedc7fda1aad80c?t=og"
+    "social_image": "https://cassette.sphdigital.com.sg/image/straitstimes/0283d15c2dda58d40ca981d2c0998810ad13aff3fbccac88feedc7fda1aad80c?t=og",
+    "title_my": "မြန်မာနိုင်ငံတွင် ကုလသမဂ္ဂမှ အတည်ပြုထားသော ကာဗွန်ချေးငွေစီမံကိန်းသည် မီးလောင်နေပါသည်။"
    }
   },
   {
@@ -38,7 +39,8 @@
     "domain": "aljazeera.net",
     "source_country": "Israel",
     "language": "Arabic",
-    "social_image": "https://www.aljazeera.net/wp-content/uploads/2020/06/21817857-1.jpg"
+    "social_image": "https://www.aljazeera.net/wp-content/uploads/2020/06/21817857-1.jpg",
+    "title_my": "ခေတ်ပြိုင်ကျွန်ပြုမှု- လူသန်း 50 သည် လူကုန်ကူးမှုနှင့် အဓမ္မလုပ်အားပေးများ၏ သားကောင်များဖြစ်သည်။"
    }
   },
   {
@@ -55,7 +57,8 @@
     "domain": "thejewishstar.com",
     "source_country": "Israel",
     "language": "English",
-    "social_image": "https://gamma.creativecirclecdn.com/jewishstar/original/20261201-155303-b27-p25%20Kerstein_Web.jpg"
+    "social_image": "https://gamma.creativecirclecdn.com/jewishstar/original/20261201-155303-b27-p25%20Kerstein_Web.jpg",
+    "title_my": "အစ္စရေးသည် အောက်တိုဘာ ၇ ရက် လူမျိုးတုံးသတ်ဖြတ်မှုကို ICJ တွင် လက်ခံသင့်သည်။ ဂျူးကြယ်"
    }
   },
   {
@@ -72,7 +75,8 @@
     "domain": "slguardian.org",
     "source_country": "Sri Lanka",
     "language": "English",
-    "social_image": "https://slguardian.org/wp-content/uploads/2026/11/Myanmar-Briefing.jpg"
+    "social_image": "https://slguardian.org/wp-content/uploads/2026/11/Myanmar-Briefing.jpg",
+    "title_my": "ရိုဟင်ဂျာ- လူမျိုးတုံးသတ်ဖြတ်မှုဟု ကြွေးကြော်ခြင်း။"
    }
   },
   {
@@ -89,9 +93,10 @@
     "domain": "theelders.org",
     "source_country": "United States",
     "language": "English",
-    "social_image": "https://theelders.org/sites/default/files/styles/article/public/field/image/Website%20article%20feature%20images%20-%202026-12-02T104235.726.png?itok=Nyn1RaEZ"
+    "social_image": "https://theelders.org/sites/default/files/styles/article/public/field/image/Website%20article%20feature%20images%20-%202026-12-02T104235.726.png?itok=Nyn1RaEZ",
+    "title_my": "အင်အားကြီးနိုင်ငံတွေက ICC ကို ဖျက်ဆီးရာမှာ အောင်မြင်ရင် ဘယ်တော့မှ ပြန်လည်တည်ဆောက်လို့ မရပါဘူး။"
    }
   }
  ],
- "note": "GDELT articles carry no coordinates; this is a list layer (lat/lon null). GDELT GEO endpoint returned 404 during verification and is not used."
+ "note": "GDELT articles carry no coordinates; this is a list layer (lat/lon null). GDELT GEO endpoint returned 404 during verification and is not used. props.title_my is a Burmese translation of the headline (Google Translate, cached in data/translation_cache.json); it is the headline itself when already Burmese, and null when translation failed."
 }

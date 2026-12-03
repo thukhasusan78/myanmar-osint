@@ -4,7 +4,7 @@
   "name": "open.er-api.com + gold-api.com + Yahoo Finance",
   "url": "https://open.er-api.com/v6/latest/USD"
  },
- "fetched_at": "2026-12-03T10:47:03Z",
+ "fetched_at": "2026-12-03T11:02:14Z",
  "count": 4,
  "items": [
   {
@@ -29,13 +29,13 @@
    "layer": "markets",
    "lat": null,
    "lon": null,
-   "title": "Gold (XAU) $3724.070068/oz",
-   "time": "2026-12-03T10:46:43Z",
+   "title": "Gold (XAU) $3736.800049/oz",
+   "time": "2026-12-03T11:02:13Z",
    "severity": null,
-   "summary": "Spot gold 3724.070068 USD per troy ounce (gold-api.com).",
+   "summary": "Spot gold 3736.800049 USD per troy ounce (gold-api.com).",
    "props": {
     "pair": "XAU/USD",
-    "price": 3724.070068,
+    "price": 3736.800049,
     "unit": "USD per troy ounce",
     "provider": "gold-api.com"
    }
@@ -45,13 +45,13 @@
    "layer": "markets",
    "lat": null,
    "lon": null,
-   "title": "Brent crude $91.09/bbl",
-   "time": "2026-12-03T10:37:02Z",
+   "title": "Brent crude $91.22/bbl",
+   "time": "2026-12-03T10:51:48Z",
    "severity": null,
-   "summary": "Brent crude futures 91.09 USD/bbl (prev close 92.66).",
+   "summary": "Brent crude futures 91.22 USD/bbl (prev close 92.66).",
    "props": {
     "pair": "Brent crude/USD",
-    "price": 91.09,
+    "price": 91.22,
     "previous_close": 92.66,
     "unit": "USD per barrel",
     "provider": "Yahoo Finance chart API",
@@ -63,13 +63,13 @@
    "layer": "markets",
    "lat": null,
    "lon": null,
-   "title": "WTI crude $85.6/bbl",
-   "time": "2026-12-03T10:37:03Z",
+   "title": "WTI crude $85.65/bbl",
+   "time": "2026-12-03T10:52:17Z",
    "severity": null,
-   "summary": "WTI crude futures 85.6 USD/bbl (prev close 86.99).",
+   "summary": "WTI crude futures 85.65 USD/bbl (prev close 86.99).",
    "props": {
     "pair": "WTI crude/USD",
-    "price": 85.6,
+    "price": 85.65,
     "previous_close": 86.99,
     "unit": "USD per barrel",
     "provider": "Yahoo Finance chart API",
