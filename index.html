@@ -61,31 +61,38 @@
     .fpanel.shoot::after{animation:none; opacity:0}}
   /* ---- top bar ---- */
   #topbar{position:fixed; top:0; left:0; right:0; height:56px; z-index:1000;
-    display:flex; align-items:flex-start; gap:22px; padding:9px 16px 0;
+    display:flex; flex-wrap:nowrap; align-items:flex-start; gap:22px; padding:9px 16px 0;
     background:linear-gradient(to bottom, rgba(5,7,11,.92), rgba(5,7,11,0));
     pointer-events:none}
+  /* The wordmark block is the ONLY shrinkable top-bar item: if space
+     ever runs out it absorbs the squeeze (its sub-line hides first at
+     <=900px), so the status box at the right edge can never be pushed
+     off-screen. Stats and the status box are flex:0 0 auto and their
+     text never wraps — see the breakpoint rules at the bottom. */
+  #topbar .wm{flex:0 1 auto; min-width:0; overflow:hidden}
   #topbar .wordmark{font-weight:800; font-size:17px; letter-spacing:.22em; color:var(--txt);
     line-height:1.1; white-space:nowrap}
   #topbar .wordmark b{color:var(--gold); font-weight:800}
   #topbar .sub{font-family:var(--mono); font-size:8.5px; letter-spacing:.3em;
     color:var(--dim); margin-top:3px; white-space:nowrap}
-  #topbar .spacer{flex:1}
-  .stat{text-align:right}
+  #topbar .spacer{flex:1 1 0; min-width:0}
+  .stat{text-align:right; flex:0 0 auto}
   .stat .v{font-family:var(--mono); font-size:15px; font-weight:700; color:var(--cyan);
     font-variant-numeric:tabular-nums; line-height:1.15}
   .stat .v.grn{color:var(--grn)}
   .stat .l{font-family:var(--mono); font-size:8.5px; letter-spacing:.22em; color:var(--dim)}
   .stat .z{font-family:var(--mono); font-size:10px; color:var(--sec);
     font-variant-numeric:tabular-nums}
+  .stat .v, .stat .l, .stat .z{white-space:nowrap}
   .statusbox{display:flex; align-items:center; gap:7px; padding-top:3px;
     font-family:var(--mono); font-size:10px; letter-spacing:.18em; color:var(--txt);
-    white-space:nowrap}
+    white-space:nowrap; flex:0 0 auto}
   .livedot{width:8px; height:8px; border-radius:50%; background:var(--grn);
     box-shadow:0 0 8px var(--grn); animation:pulse-dot 1.8s ease-in-out infinite}
   @keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.35}}
   /* ---- layers card ---- */
-  #layers-card{position:fixed; top:66px; left:12px; width:264px; z-index:1000;
-    max-height:calc(100dvh - 66px - 44px); display:flex; flex-direction:column; overflow:hidden}
+  #layers-card{position:fixed; top:66px; left:12px; width:min(78vw, 252px); z-index:1000;
+    max-height:calc(100dvh - 220px); display:flex; flex-direction:column; overflow:hidden}
   #layers-head{display:flex; align-items:center; gap:8px; padding:10px 12px;
     cursor:pointer; user-select:none; flex:0 0 auto}
   #layers-head .t{font-family:var(--mono); font-size:11px; font-weight:700;
@@ -128,19 +135,27 @@
   .badge.fallback{color:var(--warning); border-color:rgba(255,159,67,.4)}
   .layer .note{font-size:10px; color:var(--gold2); margin-top:4px; padding-left:61px;
     line-height:1.5}
-  /* ---- top-right info row: NEWS + MARKETS square cards ---- */
-  /* Owner order 2026-12-03: a horizontal ROW of equal-sized SQUARE
-     cards side by side (not a vertical column), slightly smaller than
-     the old column cards. Both squares are exactly 220x220 px on
-     desktop; content that overflows scrolls INSIDE its square. */
+  /* ---- top-right info row: NEWS + MARKETS + OVERVIEW squares ---- */
+  /* Owner orders 2026-12-03: THREE equal SQUARE cards in a horizontal
+     row, smaller, and fully fluid — correct at ANY screen ratio. One
+     shared size rule for all three cards: width is a fluid share of
+     the viewport (capped at 200px on wide screens) with
+     aspect-ratio:1/1, so the row can never overflow the viewport:
+     desktop the row reserves the layers-card zone (100vw - 320px);
+     the <=720px rule below re-derives the share from the full width.
+     A layer-toggled-off card leaves the row; the survivors keep
+     their size (fixed flex basis, no grow). Content that overflows
+     scrolls INSIDE its square. */
   #infocol{position:fixed; top:66px; right:12px; z-index:1000;
-    display:flex; flex-direction:row; gap:10px; pointer-events:none}
-  .infocard{pointer-events:auto; width:220px; height:220px; flex:0 0 220px;
+    display:flex; flex-direction:row; gap:10px; pointer-events:none;
+    max-width:calc(100vw - 24px)}
+  .infocard{pointer-events:auto; flex:0 0 auto;
+    width:min(200px, calc((100vw - 320px) / 3)); aspect-ratio:1/1;
     display:flex; flex-direction:column; overflow:hidden}
   .ic-head{display:flex; align-items:center; gap:6px; padding:9px 11px 7px;
     cursor:pointer; user-select:none; flex:0 0 auto}
   .ic-t{font-family:var(--mono); font-size:10px; font-weight:700; letter-spacing:.18em;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0}
   .ic-up{margin-left:auto; font-family:var(--mono); font-size:8px; color:var(--dim);
     letter-spacing:.03em; white-space:nowrap}
   .ic-chev{width:7px; height:7px; flex:0 0 7px; border-right:1.5px solid var(--sec);
@@ -148,32 +163,46 @@
     transition:transform .18s}
   .infocard.collapsed .ic-chev{transform:rotate(45deg)}
   .ic-sum{display:none; padding:0 11px 10px; font-size:11.5px; color:var(--sec);
-    line-height:1.5; overflow-y:auto}
+    line-height:1.5; overflow-y:auto; flex:1 1 auto; min-height:0}
   .infocard.collapsed .ic-sum{display:block}
   .infocard.collapsed .ic-body{display:none}
   .ic-body{padding:1px 11px 10px; flex:1 1 auto; min-height:0; overflow-y:auto;
     overflow-x:hidden; scrollbar-width:thin}
   .newsitem{padding:6px 0; border-top:1px solid rgba(255,255,255,.05);
-    font-size:13px; line-height:1.5}
+    font-size:12.5px; line-height:1.5}
   .newsitem:first-of-type{border-top:none; padding-top:2px}
   .newsitem a{color:var(--txt); text-decoration:none}
   .newsitem a:hover{color:var(--pink)}
-  .newsitem .my{display:block; font-size:13.5px; line-height:1.65}
-  .newsitem .orig{display:block; font-size:11px; color:var(--sec);
+  .newsitem .my{display:block; font-size:13px; line-height:1.6}
+  .newsitem .orig{display:block; font-size:10.5px; color:var(--sec);
     line-height:1.45; margin-top:2px}
   .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:9.5px; margin-top:3px}
   .mkrow{display:flex; align-items:baseline; gap:6px; padding:5px 0;
     border-top:1px solid rgba(255,255,255,.05); flex-wrap:wrap}
   .mkrow:first-child{border-top:none; padding-top:2px}
   .mk-l{font-family:var(--mono); font-size:9px; letter-spacing:.1em;
-    color:var(--sec); flex:0 0 64px}
-  .mk-v{font-family:var(--mono); font-size:15px; font-weight:700; color:var(--txt);
+    color:var(--sec); flex:0 0 56px}
+  .mk-v{font-family:var(--mono); font-size:14.5px; font-weight:700; color:var(--txt);
     font-variant-numeric:tabular-nums}
   .mk-v.gold{color:var(--gold)} .mk-v.cyan{color:var(--cyan)}
   .mk-at{margin-left:auto; font-family:var(--mono); font-size:8.5px; color:var(--dim);
     white-space:nowrap}
   .mk-note{font-size:9.5px; color:var(--dim); line-height:1.5; padding-top:7px;
     border-top:1px solid rgba(255,255,255,.05); margin-top:3px}
+  /* OVERVIEW rows: layer pictogram + label over value (same shape as
+     the top-bar stats, so the card reads at a glance) */
+  .ovrow{display:flex; align-items:center; gap:7px; padding:4px 0;
+    border-top:1px solid rgba(255,255,255,.05)}
+  .ovrow:first-child{border-top:none; padding-top:2px}
+  .ov-ic{display:inline-flex; flex:0 0 16px; align-items:center; justify-content:center}
+  .ov-ic svg{display:block}
+  .ov-tx{display:flex; flex-direction:column; flex:1 1 auto; min-width:0}
+  .ov-l{font-family:var(--mono); font-size:8px; letter-spacing:.14em; color:var(--sec);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .ov-v{font-family:var(--sans); font-size:13.5px; font-weight:700; color:var(--txt);
+    font-variant-numeric:tabular-nums; white-space:nowrap; line-height:1.3}
+  .ov-v small{font-family:var(--mono); font-size:9.5px; font-weight:500;
+    color:var(--sec); margin-left:5px}
   #card-foot{font-size:9.5px; color:var(--dim); line-height:1.6;
     padding:9px 6px 0; border-top:1px solid rgba(255,255,255,.045); margin-top:6px}
   /* ---- marker dressing: SVG pictogram icons on a dark backing disc ---- */
@@ -248,26 +277,51 @@
     background:rgba(5,7,11,.88); border-top:1px solid rgba(255,255,255,.05);
     font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--sec);
     white-space:nowrap; overflow:hidden}
-  #statusbar .pos{color:var(--cyan); font-variant-numeric:tabular-nums}
+  #statusbar .pos{color:var(--cyan); font-variant-numeric:tabular-nums; flex:0 0 auto}
+  /* the Location name is the strip's only flexible item: at 320px it
+     ellipsizes instead of pushing the zoom readout off the edge */
+  #statusbar #cursorloc{flex:1 1 auto; min-width:0; overflow:hidden;
+    text-overflow:ellipsis}
+  #statusbar #zoomlvl{flex:0 0 auto}
   #statusbar .srcs{margin-left:auto; color:var(--dim)}
+  /* ---- top-bar breakpoints: the centre stats hide FIRST, then the
+     wordmark/clock shrink, then the "STATUS:" prefix drops — the
+     status box (pulsing dot + LIVE) stays FULLY visible at every
+     width down to 320px, and nothing in the bar wraps to two lines
+     or overflows horizontally.
+       >=1025px : everything (wordmark + sub, ENTITIES, LAYERS, MMT,
+                  ZULU, STATUS: LIVE)
+       901-1024 : ZULU hides
+       721-900  : the sub-line and ENTITIES hide; the NEWS card title
+                  shortens to "NEWS" (its " — MYANMAR" suffix hides)
+       <=720    : LAYERS hides too — wordmark, MMT clock, STATUS: LIVE
+       <=480    : wordmark shrinks, the clock label shortens to "MMT",
+                  and the status renders as dot + "LIVE" only ---- */
+  @media (max-width:1024px){
+    #topbar .zulu-stat{display:none}
+  }
+  @media (max-width:900px){
+    #topbar .sub, #topbar .ent-stat{display:none}
+    .t-extra{display:none}
+  }
   /* ---- mobile: map stays the hero, panels float and collapse ---- */
   @media (max-width:720px){
     #topbar{height:48px; padding:7px 10px 0; gap:12px}
     #topbar .wordmark{font-size:13.5px}
-    #topbar .sub, #topbar .zulu-stat, #topbar .ent-stat{display:none}
+    #topbar .layers-stat{display:none}
     .stat .v{font-size:13px}
     #layers-card{top:56px; left:8px; right:8px; width:auto; z-index:1100;
-      max-height:calc(100dvh - 56px - 44px)}
-    /* Mobile: the NEWS/MARKETS squares stay a horizontal ROW — a
-       swipeable strip under the top bar with scroll-snap — instead of
-       the old collapsed-column behaviour. */
+      max-height:calc(100dvh - 188px)}
+    /* Mobile: the three squares stay a ROW (owner order) — no
+       stacking, no scroll-strip. Fluid sizing does the fitting:
+       each card is exactly (100vw - side margins - gaps) / 3. */
     #infocol{top:106px; left:8px; right:8px; width:auto; flex-direction:row;
-      overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory;
-      -webkit-overflow-scrolling:touch; padding-bottom:4px; scrollbar-width:none}
-    #infocol::-webkit-scrollbar{display:none}
-    #infocol .infocard{scroll-snap-align:start; width:200px; height:200px;
-      flex:0 0 200px}
-    #zoomctl{top:56px; right:8px; transform:none}
+      gap:8px; max-width:none}
+    #infocol .infocard{width:min(200px, calc((100vw - 32px) / 3))}
+    /* weather chips shrink so neighbouring cities stop colliding */
+    .wxicon{font-size:10px; padding:1px 4px}
+    .wxicon small{font-size:7.5px}
+    #zoomctl{top:auto; bottom:96px; right:8px; transform:none}
     #detail{left:0; right:0; bottom:26px; width:auto; max-height:55dvh;
       border-radius:12px 12px 0 0; border-left:none; border-right:none; border-bottom:none}
     #viewswitch{left:8px; bottom:34px}
@@ -275,22 +329,34 @@
     #statusbar{bottom:0; padding:0 8px}
     .leaflet-bottom .leaflet-control{margin-bottom:34px}
   }
+  @media (max-width:480px){
+    #topbar{gap:10px}
+    #topbar .wordmark{font-size:12.5px; letter-spacing:.14em}
+    #topbar .l-pre{display:none}
+    #topbar .st-pre{display:none}
+    /* in-card updated stamps yield at phone widths (the layers-card
+       rows keep the full per-layer stamps); card titles shrink too,
+       so no card header truncates */
+    .ic-up{display:none}
+    .ic-t{font-size:9px; letter-spacing:.1em}
+    #ov-quakes-mag{display:none}
+  }
 </style>
 </head>
 <body>
 <div id="map"></div>
 
 <div id="topbar">
-  <div>
+  <div class="wm">
     <div class="wordmark">MYANMAR <b>OSINT</b></div>
     <div class="sub">OPEN SOURCE INTELLIGENCE — LIVE MONITOR</div>
   </div>
   <div class="spacer"></div>
   <div class="stat ent-stat"><div class="v grn" id="ent-count">0</div><div class="l">ENTITIES</div></div>
-  <div class="stat"><div class="v">11</div><div class="l">LAYERS</div></div>
-  <div class="stat"><div class="v" id="clock-mmt">--:--:--</div><div class="l">MYANMAR · MMT</div></div>
+  <div class="stat layers-stat"><div class="v">11</div><div class="l">LAYERS</div></div>
+  <div class="stat"><div class="v" id="clock-mmt">--:--:--</div><div class="l"><span class="l-pre">MYANMAR · </span>MMT</div></div>
   <div class="stat zulu-stat"><div class="z" id="clock-zulu">--:--:--Z</div><div class="l">ZULU</div></div>
-  <div class="statusbox"><span class="livedot"></span>STATUS: LIVE</div>
+  <div class="statusbox"><span class="livedot"></span><span class="st-pre">STATUS:</span><span>LIVE</span></div>
 </div>
 
 <div id="layers-card" class="fpanel shoot" style="--shoot-delay:-2s;--shoot-dur:11s">
@@ -313,7 +379,7 @@
 <div id="infocol">
   <div id="news-card" class="fpanel shoot infocard" style="--shoot-delay:-6s;--shoot-dur:13s">
     <div class="ic-head" id="news-head">
-      <span class="ic-t" style="color:var(--pink)">NEWS — MYANMAR</span>
+      <span class="ic-t" style="color:var(--pink)">NEWS<span class="t-extra"> — MYANMAR</span></span>
       <span class="ic-up" id="news-updated">—</span>
       <span class="ic-chev"></span>
     </div>
@@ -333,6 +399,20 @@
       <div class="mkrow"><span class="mk-l">BRENT</span><span class="mk-v" id="mk-brent">—</span><span class="mk-at" id="mk-brent-at"></span></div>
       <div class="mkrow"><span class="mk-l">WTI</span><span class="mk-v" id="mk-wti">—</span><span class="mk-at" id="mk-wti-at"></span></div>
       <div class="mk-note">USD/MMK is the reference rate — the street rate in Myanmar differs. Oil prices come from the collector snapshot; gold and FX poll live every 60 s.</div>
+    </div>
+  </div>
+  <div id="overview-card" class="fpanel shoot infocard" style="--shoot-delay:-4s;--shoot-dur:12s">
+    <div class="ic-head" id="overview-head">
+      <span class="ic-t" style="color:var(--cyan)">OVERVIEW</span>
+      <span class="ic-up" id="overview-updated">—</span>
+      <span class="ic-chev"></span>
+    </div>
+    <div class="ic-sum" id="overview-sum">Loading…</div>
+    <div class="ic-body">
+      <div class="ovrow"><span class="ov-ic" style="color:#ff9f43"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg></span><span class="ov-tx"><span class="ov-l">FIRES NOW</span><span class="ov-v" id="ov-fires">—</span></span></div>
+      <div class="ovrow"><span class="ov-ic" style="color:#22D3EE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 1 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span><span class="ov-tx"><span class="ov-l">AIRCRAFT NOW</span><span class="ov-v" id="ov-flights">—</span></span></div>
+      <div class="ovrow"><span class="ov-ic" style="color:#00E676"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="10.1" y="10.1" width="5.4" height="5.4" rx="1" transform="rotate(45 12.8 12.8)"/><rect x="2.6" y="4.4" width="7" height="4.4" rx="1" transform="rotate(45 6.1 6.6)"/><rect x="16.4" y="15.2" width="7" height="4.4" rx="1" transform="rotate(45 19.9 17.4)"/><path d="M10.9 14.7L8.7 16.9" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="17.6" r="1.3"/></svg></span><span class="ov-tx"><span class="ov-l">SATELLITES OVER MYANMAR</span><span class="ov-v" id="ov-sats">—</span></span></div>
+      <div class="ovrow"><span class="ov-ic" style="color:#EF4444"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12h3.6l2-5.5 3.4 11 2.6-7.5 1.6 2H22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ov-tx"><span class="ov-l">EARTHQUAKES TODAY</span><span class="ov-v"><span id="ov-quakes">—</span><small id="ov-quakes-mag"></small></span></span></div>
     </div>
   </div>
 </div>
@@ -524,10 +604,11 @@ document.getElementById("layers-head").addEventListener("click", e => {
   if (e.target.closest(".pillbtn")) return;
   layersCard.classList.toggle("collapsed");
 });
-/* Info cards (NEWS / MARKETS) collapse from their headers on desktop.
-   On narrow screens they stay expanded as a swipeable row of squares
-   under the top bar (owner order 2026-12-03) — no auto-collapse. */
-for (const cid of ["news", "markets"]){
+/* Info cards (NEWS / MARKETS / OVERVIEW) collapse from their headers
+   on desktop. On narrow screens they stay expanded as a fluid row of
+   squares under the top bar (owner order 2026-12-03) — no
+   auto-collapse. */
+for (const cid of ["news", "markets", "overview"]){
   const card = document.getElementById(cid + "-card");
   document.getElementById(cid + "-head").addEventListener("click",
     () => card.classList.toggle("collapsed"));
@@ -672,6 +753,7 @@ function updateEntities(){
   for (const def of LAYER_DEFS) total += state[def.id].count || 0;
   document.getElementById("ent-count").textContent = total;
   document.getElementById("lh-total").textContent = total + " ENT";
+  renderOverview();
 }
 function setRow(id, count, updatedIso, mode){
   const s = state[id]; s.count = count; s.updated = updatedIso; s.mode = mode;
@@ -777,8 +859,11 @@ function renderMarkets(){
   for (const k of ["gold", "mmk", "brent", "wti"])
     document.getElementById("mk-" + k + "-at").textContent = fmtClock(MKT[k].at);
   const stamps = Object.values(MKT).map(m => m.at).filter(Boolean).sort();
+  // In-card stamps use the short clock form ("17:37 MMT") so the card
+  // header never truncates its title; the layers-card rows keep the
+  // full "updated …" stamp.
   document.getElementById("markets-updated").textContent =
-    stamps.length ? fmtRow(stamps[stamps.length - 1]) : "—";
+    stamps.length ? fmtClock(stamps[stamps.length - 1]) : "—";
   document.getElementById("markets-sum").textContent =
     `GOLD ${MKT.gold.v == null ? "—" : fmtMoney(MKT.gold.v, 2) + "/oz"}` +
     ` · USD/MMK ${MKT.mmk.v == null ? "—" :
@@ -788,6 +873,50 @@ function setMarket(key, v, atIso){
   if (v == null || isNaN(Number(v))) return;
   MKT[key] = {v: Number(v), at: atIso || new Date().toISOString()};
   renderMarkets();
+}
+
+/* ------------------------------------------------------ overview card */
+/* Presentation-only: every value comes from layer data the page has
+   already loaded (the layer-row state, the satellite tick, the quake
+   item list) — the card makes no fetch of its own. It re-renders
+   wherever those values move: updateEntities (i.e. every setRow),
+   tickSatellites and refreshQuakes. */
+let satOverCount = 0;                     // written by tickSatellites
+let quakeToday = {count:0, maxMag:null};  // written by noteQuakes
+function renderOverview(){
+  const set = (id, txt) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = txt;
+  };
+  set("ov-fires", String(state.fires.count || 0));
+  set("ov-flights", String(state.flights.count || 0));
+  set("ov-sats", String(satOverCount));
+  set("ov-quakes", quakeToday.count ? String(quakeToday.count) : "None today");
+  set("ov-quakes-mag", quakeToday.count && quakeToday.maxMag != null
+    ? "latest M" + quakeToday.maxMag : "");
+  const stamps = ["fires", "flights", "satellites", "earthquakes"]
+    .map(id => state[id].updated).filter(Boolean).sort();
+  set("overview-updated", stamps.length
+    ? fmtClock(stamps[stamps.length - 1]) : "—");
+  set("overview-sum",
+    `${state.fires.count || 0} fires · ${state.flights.count || 0} aircraft · ` +
+    `${satOverCount} satellites over · ${quakeToday.count} quakes today`);
+}
+function noteQuakes(items){
+  // "Today" in Myanmar time (MMT = UTC+6:30, no DST): shift now by
+  // the offset, take that calendar date, convert its midnight back.
+  const OFF = (6 * 60 + 30) * 60000;
+  const mmt = new Date(Date.now() + OFF);
+  const start = Date.UTC(mmt.getUTCFullYear(), mmt.getUTCMonth(),
+    mmt.getUTCDate()) - OFF;
+  let count = 0, maxMag = null;
+  for (const it of items){
+    if (!it.time || new Date(it.time).getTime() < start) continue;
+    count++;
+    const m = it.props && it.props.mag;
+    if (m != null && (maxMag === null || m > maxMag)) maxMag = m;
+  }
+  quakeToday = {count, maxMag};
 }
 
 /* ---------------------------------------------------------- snapshots */
@@ -857,6 +986,7 @@ async function refreshQuakes(){
     }
     const newest = items.length
       ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
+    noteQuakes(items);
     plotItems("earthquakes", items, "USGS (live)", quakeMarkerFn(newest));
     setRow("earthquakes", items.length, new Date().toISOString(), "live");
   } catch(e){
@@ -865,6 +995,7 @@ async function refreshQuakes(){
       const items = doc.items || [];
       const newest = items.length
         ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
+      noteQuakes(items);
       plotItems("earthquakes", items, "USGS (snapshot)", quakeMarkerFn(newest));
       setRow("earthquakes", doc.count ?? items.length, doc.fetched_at, "fallback");
     } catch(e2){ setRow("earthquakes", 0, null, "fallback"); }
@@ -889,7 +1020,12 @@ function planeMarker(it){
 
 /* ------------------------------------------------------------ weather */
 function weatherMarker(it){
-  const icon = L.divIcon({className:"", iconSize:[86,36], iconAnchor:[43,18],
+  // Narrow screens get a smaller chip box to match the <=720px .wxicon
+  // shrink, so neighbouring city chips collide less; the 60 s snapshot
+  // refresh re-renders with the right size after a resize.
+  const narrow = window.innerWidth < 720;
+  const icon = L.divIcon({className:"",
+    iconSize: narrow ? [74,30] : [86,36], iconAnchor: narrow ? [37,15] : [43,18],
     html:`<div class="wxicon"><small>${(it.props.city || "").toUpperCase()}</small>` +
       `<span class="wxrow"><span style="color:#ffd24d">${svgStr("weather", 13)}</span>${it.props.temperature_c}°C</span></div>`});
   return L.marker([it.lat, it.lon], {icon});
@@ -1003,7 +1139,9 @@ function tickSatellites(){
   }
   // count stays the tracked total; overhead rides the note line so the
   // row never shows a bare, misleading 0 while objects are tracked.
+  satOverCount = over;
   note.textContent = `${satRecords.length} tracked · ${over} over Myanmar now`;
+  renderOverview();
 }
 
 /* --------------------------------------------------------------- news */
@@ -1017,7 +1155,8 @@ function relTime(iso){
 }
 function renderNews(items, stampIso){
   const box = document.getElementById("newslist");
-  document.getElementById("news-updated").textContent = fmtRow(stampIso);
+  document.getElementById("news-updated").textContent =
+    fmtClock(stampIso) || "—";   // short in-card stamp — see renderMarkets
   // Headlines lead with the Burmese translation (props.title_my from
   // the collector) when one exists; the original title rides beneath
   // it in smaller dim text. No title_my -> the original alone.
