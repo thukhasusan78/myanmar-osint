@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:17:05Z",
+ "generated_at": "2026-12-03T10:52:19Z",
  "bbox": {
   "lat_min": 9.5,
   "lat_max": 28.6,
@@ -9,7 +9,7 @@
  "layers": {
   "earthquakes": {
    "file": "data/earthquakes.json",
-   "fetched_at": "2026-12-03T10:14:52Z",
+   "fetched_at": "2026-12-03T10:46:19Z",
    "source": "USGS Earthquake Hazards Program",
    "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
    "count": 0,
@@ -17,7 +17,7 @@
   },
   "fires": {
    "file": "data/fires.json",
-   "fetched_at": "2026-12-03T10:14:53Z",
+   "fetched_at": "2026-12-03T10:46:20Z",
    "source": "NASA FIRMS (MODIS C6.1, 24h)",
    "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis/csv/MODIS_C6_1_Global_24h.csv",
    "count": 73,
@@ -25,15 +25,15 @@
   },
   "flights": {
    "file": "data/flights.json",
-   "fetched_at": "2026-12-03T10:14:59Z",
+   "fetched_at": "2026-12-03T10:52:17Z",
    "source": "adsb.lol (community ADS-B)",
    "source_url": "https://api.adsb.lol",
-   "count": 15,
+   "count": 5,
    "status": "ok"
   },
   "weather": {
    "file": "data/weather.json",
-   "fetched_at": "2026-12-03T10:15:05Z",
+   "fetched_at": "2026-12-03T10:46:24Z",
    "source": "Open-Meteo Forecast API",
    "source_url": "https://api.open-meteo.com",
    "count": 10,
@@ -41,7 +41,7 @@
   },
   "rivers": {
    "file": "data/rivers.json",
-   "fetched_at": "2026-12-03T10:15:11Z",
+   "fetched_at": "2026-12-03T10:46:30Z",
    "source": "Open-Meteo Flood API (GloFAS)",
    "source_url": "https://flood-api.open-meteo.com",
    "count": 4,
@@ -49,7 +49,7 @@
   },
   "satellites": {
    "file": "data/satellites.json",
-   "fetched_at": "2026-12-03T10:15:15Z",
+   "fetched_at": "2026-12-03T10:46:34Z",
    "source": "CelesTrak TLE (stations + weather + visual)",
    "source_url": "https://celestrak.org/NORAD/elements/gp.php",
    "count": 238,
@@ -57,17 +57,15 @@
   },
   "news": {
    "file": "data/news.json",
-   "fetched_at": "2026-12-03T10:15:22Z",
-   "source": null,
-   "source_url": null,
+   "fetched_at": "2026-12-03T10:46:42Z",
+   "source": "GDELT Project (DOC 2.0 ArtList)",
+   "source_url": "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=50&format=json&sort=DateDesc&timespan=24h",
    "count": 5,
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=50&format=json&sort=DateDesc&timespan=24h",
-   "kept_previous": true
+   "status": "ok"
   },
   "markets": {
    "file": "data/markets.json",
-   "fetched_at": "2026-12-03T10:17:02Z",
+   "fetched_at": "2026-12-03T10:47:03Z",
    "source": "open.er-api.com + gold-api.com + Yahoo Finance",
    "source_url": "https://open.er-api.com/v6/latest/USD",
    "count": 4,
@@ -75,7 +73,7 @@
   },
   "ships": {
    "file": "data/ships.json",
-   "fetched_at": "2026-12-03T10:17:05Z",
+   "fetched_at": "2026-12-03T10:47:06Z",
    "source": "AISStream (aisstream.io)",
    "source_url": "https://aisstream.io",
    "count": 0,
@@ -83,11 +81,19 @@
   },
   "cctv": {
    "file": "data/cctv.json",
-   "fetched_at": "2026-12-03T10:17:05Z",
+   "fetched_at": "2026-12-03T10:47:06Z",
    "source": "OpenCCTV / public camera directories",
    "source_url": "https://osirisai.live",
    "count": 0,
    "status": "no_public_cameras"
+  },
+  "cctv_regional": {
+   "file": "data/cctv_regional.json",
+   "fetched_at": "2026-12-03T10:47:06Z",
+   "source": "Regional traffic CCTV — LTA (SG) · LLM (MY) · MLIT (JP)",
+   "source_url": "https://api.data.gov.sg/v1/transport/traffic-images",
+   "count": 14,
+   "status": "ok"
   }
  }
 }

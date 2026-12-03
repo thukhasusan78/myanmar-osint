@@ -26,15 +26,36 @@
   .leaflet-control-attribution{background:rgba(5,7,11,.72)!important; color:var(--dim)!important;
     font-family:var(--mono); font-size:9px; padding:1px 5px}
   .leaflet-control-attribution a{color:var(--dim)!important}
-  .leaflet-bottom .leaflet-control{margin-bottom:56px}
+  .leaflet-bottom .leaflet-control{margin-bottom:38px}
   .leaflet-right .leaflet-control{margin-right:12px}
   .leaflet-control-scale-line{background:rgba(10,15,20,.72); color:var(--sec);
     border:1px solid rgba(255,255,255,.28); border-top:none;
     font-family:var(--mono); font-size:9px; backdrop-filter:blur(6px)}
-  /* ---- shared floating-panel chrome ---- */
-  .fpanel{background:var(--panel); border:1px solid var(--hair); border-radius:10px;
-    box-shadow:0 10px 34px rgba(0,0,0,.55); backdrop-filter:blur(10px);
-    -webkit-backdrop-filter:blur(10px)}
+  /* ---- shared floating-panel chrome (premium glass) ---- */
+  .fpanel{position:relative; border:1px solid transparent; border-radius:12px;
+    background:linear-gradient(165deg, rgba(16,22,32,.92), rgba(8,11,18,.88)) padding-box,
+      linear-gradient(180deg, rgba(212,175,55,.38), rgba(255,255,255,.07) 34%,
+      rgba(255,255,255,.03)) border-box;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.06), 0 14px 40px rgba(0,0,0,.62);
+    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px)}
+  /* shooting star: a white streak that runs along the card's bottom
+     edge every --shoot-dur seconds (travel ~1.2 s, then invisible) */
+  .fpanel.shoot{overflow:hidden}
+  #detail.fpanel.shoot{overflow-y:auto; overflow-x:hidden}
+  .fpanel.shoot::after{content:""; position:absolute; left:-95px; bottom:0;
+    width:85px; height:2px; border-radius:2px; pointer-events:none; opacity:0;
+    z-index:5;
+    background:linear-gradient(90deg, rgba(255,255,255,0),
+      rgba(255,255,255,.55) 55%, #fff);
+    filter:drop-shadow(0 0 5px rgba(255,255,255,.75));
+    animation:shoot var(--shoot-dur,11s) linear infinite;
+    animation-delay:var(--shoot-delay,0s)}
+  @keyframes shoot{0%{transform:translateX(0); opacity:0}
+    1.5%{opacity:1}
+    10%{transform:translateX(480px); opacity:1}
+    12%,100%{transform:translateX(480px); opacity:0}}
+  @media (prefers-reduced-motion: reduce){
+    .fpanel.shoot::after{animation:none; opacity:0}}
   /* ---- top bar ---- */
   #topbar{position:fixed; top:0; left:0; right:0; height:56px; z-index:1000;
     display:flex; align-items:flex-start; gap:22px; padding:9px 16px 0;
@@ -60,8 +81,8 @@
     box-shadow:0 0 8px var(--grn); animation:pulse-dot 1.8s ease-in-out infinite}
   @keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.35}}
   /* ---- layers card ---- */
-  #layers-card{position:fixed; top:66px; left:12px; width:252px; z-index:1000;
-    max-height:calc(100dvh - 66px - 64px); display:flex; flex-direction:column; overflow:hidden}
+  #layers-card{position:fixed; top:66px; left:12px; width:264px; z-index:1000;
+    max-height:calc(100dvh - 66px - 44px); display:flex; flex-direction:column; overflow:hidden}
   #layers-head{display:flex; align-items:center; gap:8px; padding:10px 12px;
     cursor:pointer; user-select:none; flex:0 0 auto}
   #layers-head .t{font-family:var(--mono); font-size:11px; font-weight:700;
@@ -89,45 +110,79 @@
   .pill .knob{position:absolute; top:2px; left:2px; width:9px; height:9px; border-radius:50%;
     background:#aeb9c6; transition:left .15s, background .15s}
   .layer:not(.off) .pill .knob{left:14px; background:#fff}
+  .lgicon{display:inline-flex; flex:0 0 18px; align-items:center; justify-content:center}
+  .lgicon svg{display:block}
+  .layer.off .lgicon{opacity:.38}
   .layer .nm{font-family:var(--mono); font-size:11px; letter-spacing:.1em; color:var(--txt);
     flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
   .layer .ct{font-family:var(--mono); font-size:12px; color:var(--cyan);
     font-variant-numeric:tabular-nums}
-  .layer .r2{display:flex; align-items:center; gap:7px; margin-top:4px; padding-left:35px}
+  .layer .r2{display:flex; align-items:center; gap:7px; margin-top:4px; padding-left:61px}
   .layer .up{font-family:var(--mono); font-size:9px; color:var(--dim); letter-spacing:.04em}
   .badge{font-family:var(--mono); font-size:8px; letter-spacing:.16em; padding:1.5px 6px;
     border-radius:3px; border:1px solid var(--hair); color:var(--sec)}
   .badge.live{color:var(--grn); border-color:rgba(0,230,118,.4)}
   .badge.fallback{color:var(--warning); border-color:rgba(255,159,67,.4)}
-  .layer .note{font-size:10px; color:var(--gold2); margin-top:4px; padding-left:35px;
+  .layer .note{font-size:10px; color:var(--gold2); margin-top:4px; padding-left:61px;
     line-height:1.5}
-  #news-sec{border-top:1px solid rgba(255,255,255,.07); margin-top:4px; padding:9px 6px 2px}
-  #news-sec .nh{font-family:var(--mono); font-size:9.5px; letter-spacing:.22em;
-    color:var(--pink); margin-bottom:7px}
-  .newsitem{padding:6px 2px; border-top:1px solid rgba(255,255,255,.04);
-    font-size:11.5px; line-height:1.45}
-  .newsitem:first-of-type{border-top:none}
+  /* ---- top-right info column: NEWS + MARKETS cards ---- */
+  #infocol{position:fixed; top:66px; right:12px; width:332px; z-index:1000;
+    display:flex; flex-direction:column; gap:10px; pointer-events:none}
+  .infocard{pointer-events:auto}
+  .ic-head{display:flex; align-items:center; gap:8px; padding:10px 13px;
+    cursor:pointer; user-select:none}
+  .ic-t{font-family:var(--mono); font-size:11px; font-weight:700; letter-spacing:.22em}
+  .ic-up{margin-left:auto; font-family:var(--mono); font-size:9px; color:var(--dim);
+    letter-spacing:.05em; white-space:nowrap}
+  .ic-chev{width:8px; height:8px; flex:0 0 8px; border-right:1.5px solid var(--sec);
+    border-bottom:1.5px solid var(--sec); transform:rotate(-135deg);
+    transition:transform .18s}
+  .infocard.collapsed .ic-chev{transform:rotate(45deg)}
+  .ic-sum{display:none; padding:0 13px 11px; font-size:12px; color:var(--sec);
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .infocard.collapsed .ic-sum{display:block}
+  .infocard.collapsed .ic-body{display:none}
+  .ic-body{padding:1px 13px 12px}
+  .newsitem{padding:7px 0; border-top:1px solid rgba(255,255,255,.05);
+    font-size:13.5px; line-height:1.5}
+  .newsitem:first-of-type{border-top:none; padding-top:2px}
   .newsitem a{color:var(--txt); text-decoration:none}
   .newsitem a:hover{color:var(--pink)}
-  .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:9px; margin-top:2px}
+  .newsitem .meta{font-family:var(--mono); color:var(--dim); font-size:10px; margin-top:3px}
+  .mkrow{display:flex; align-items:baseline; gap:9px; padding:6px 0;
+    border-top:1px solid rgba(255,255,255,.05)}
+  .mkrow:first-child{border-top:none; padding-top:2px}
+  .mk-l{font-family:var(--mono); font-size:10px; letter-spacing:.14em;
+    color:var(--sec); flex:0 0 88px}
+  .mk-v{font-family:var(--mono); font-size:16.5px; font-weight:700; color:var(--txt);
+    font-variant-numeric:tabular-nums}
+  .mk-v.gold{color:var(--gold)} .mk-v.cyan{color:var(--cyan)}
+  .mk-at{margin-left:auto; font-family:var(--mono); font-size:9px; color:var(--dim);
+    white-space:nowrap}
+  .mk-note{font-size:10px; color:var(--dim); line-height:1.55; padding-top:8px;
+    border-top:1px solid rgba(255,255,255,.05); margin-top:4px}
   #card-foot{font-size:9.5px; color:var(--dim); line-height:1.6;
     padding:9px 6px 0; border-top:1px solid rgba(255,255,255,.045); margin-top:6px}
-  /* ---- marker dressing ---- */
+  /* ---- marker dressing: SVG pictogram icons on a dark backing disc ---- */
   .wxicon{background:rgba(10,15,20,.88); border:1px solid var(--hair); color:var(--txt);
     border-radius:6px; font-family:var(--mono); font-size:11px; padding:2px 5px;
     text-align:center; font-variant-numeric:tabular-nums; white-space:nowrap;
     backdrop-filter:blur(4px)}
   .wxicon small{display:block; color:var(--dim); font-size:8.5px; letter-spacing:.14em}
-  .planeicon{color:var(--cyan); font-size:15px; line-height:1;
-    text-shadow:0 0 6px rgba(34,211,238,.8), 0 0 3px #000}
-  .saticon{color:var(--grn); font-size:10px; line-height:1;
-    text-shadow:0 0 6px rgba(0,230,118,.8), 0 0 3px #000}
+  .wxicon .wxrow{display:inline-flex; align-items:center; gap:4px}
+  .wxicon .wxrow svg{display:block}
+  .mkicon{display:flex; align-items:center; justify-content:center;
+    background:rgba(6,9,14,.78); border:1px solid; border-radius:50%;
+    backdrop-filter:blur(2px)}
+  .mkicon .mkrot{display:flex; align-items:center; justify-content:center}
+  .mkicon svg{display:block}
   .qpulse{width:38px; height:38px; border-radius:50%; border:2px solid var(--red);
     animation:qp 2s ease-out infinite}
   @keyframes qp{0%{transform:scale(.28); opacity:.95}100%{transform:scale(1); opacity:0}}
   /* ---- detail card ---- */
-  #detail{position:fixed; right:12px; bottom:62px; width:340px; z-index:1100;
-    max-height:calc(100dvh - 140px); overflow-y:auto; padding:14px 16px; display:none}
+  #detail{position:fixed; right:12px; bottom:38px; width:340px; z-index:1100;
+    max-height:calc(100dvh - 140px); overflow-y:auto; overflow-x:hidden;
+    padding:14px 16px; display:none}
   #detail h2{font-family:var(--mono); font-size:13px; font-weight:700; line-height:1.45;
     color:var(--gold); margin-bottom:7px; padding-right:20px}
   #detail .row{font-family:var(--mono); font-size:10px; letter-spacing:.05em;
@@ -143,66 +198,59 @@
   #detail .x:hover{color:var(--txt)}
   .sev{display:inline-block; padding:1px 7px; border-radius:3px; font-family:var(--mono);
     font-size:9px; letter-spacing:.14em; color:#04121a; font-weight:700}
+  /* ---- regional CCTV ---- */
+  .chips{display:none; gap:5px; margin-top:6px; padding-left:61px}
+  .chips.show{display:flex}
+  .chip{font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--sec);
+    background:rgba(255,255,255,.04); border:1px solid var(--hair); border-radius:20px;
+    padding:2px 9px; cursor:pointer}
+  .chip:hover{color:var(--grn); border-color:rgba(0,230,118,.45)}
+  .livepill{display:inline-flex; align-items:center; gap:6px; font-family:var(--mono);
+    font-size:9px; letter-spacing:.18em; color:var(--grn);
+    border:1px solid rgba(0,230,118,.4); border-radius:20px; padding:2px 9px}
+  #detail .camimg{width:100%; border-radius:6px; border:1px solid var(--hair);
+    margin:8px 0 4px; display:block; background:#000}
+  #detail .feederr{display:none; font-size:11px; color:var(--warning); line-height:1.55;
+    border:1px solid rgba(255,159,67,.35); border-radius:6px;
+    padding:8px 10px; margin:8px 0 4px}
   /* ---- zoom control ---- */
-  #zoomctl{position:fixed; top:66px; right:12px; z-index:1000; display:flex;
-    flex-direction:column; overflow:hidden}
+  #zoomctl{position:fixed; top:50%; right:12px; transform:translateY(-50%);
+    z-index:1000; display:flex; flex-direction:column; overflow:hidden}
   #zoomctl button{width:32px; height:32px; background:transparent; border:none;
     color:var(--txt); font-family:var(--mono); font-size:16px; cursor:pointer; line-height:1}
   #zoomctl button + button{border-top:1px solid var(--hair)}
   #zoomctl button:hover{color:var(--gold)}
   /* ---- view switcher ---- */
-  #viewswitch{position:fixed; left:12px; bottom:62px; z-index:1000; display:flex;
+  #viewswitch{position:fixed; left:12px; bottom:38px; z-index:1000; display:flex;
     padding:3px; gap:2px}
   #viewswitch button{font-family:var(--mono); font-size:10px; letter-spacing:.18em;
     padding:5px 13px; border:none; border-radius:7px; background:transparent;
     color:var(--sec); cursor:pointer}
   #viewswitch button.on{background:rgba(212,175,55,.16); color:var(--gold)}
   /* ---- bottom status strip ---- */
-  #statusbar{position:fixed; left:0; right:0; bottom:24px; height:26px; z-index:900;
+  #statusbar{position:fixed; left:0; right:0; bottom:0; height:26px; z-index:900;
     display:flex; align-items:center; gap:14px; padding:0 12px;
     background:rgba(5,7,11,.88); border-top:1px solid rgba(255,255,255,.05);
     font-family:var(--mono); font-size:9.5px; letter-spacing:.08em; color:var(--sec);
     white-space:nowrap; overflow:hidden}
   #statusbar .pos{color:var(--cyan); font-variant-numeric:tabular-nums}
   #statusbar .srcs{margin-left:auto; color:var(--dim)}
-  /* ---- bottom ticker ---- */
-  #tickerbar{position:fixed; left:0; right:0; bottom:0; height:24px; z-index:950;
-    background:#000; border-top:1px solid rgba(255,255,255,.07); overflow:hidden}
-  #ticker-viewport{position:absolute; inset:0 74px 0 0; overflow:hidden;
-    display:flex; align-items:center}
-  #ticker-track{display:inline-flex; align-items:center; gap:34px; white-space:nowrap;
-    font-family:var(--mono); font-size:10.5px; will-change:transform;
-    animation:tickmove 55s linear infinite}
-  #tickerbar:hover #ticker-track{animation-play-state:paused}
-  @keyframes tickmove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-  .tk .tl{color:var(--dim); letter-spacing:.14em; font-size:9px; margin-right:7px}
-  .tk b{font-weight:700; color:var(--txt)}
-  .tk b.gold{color:var(--gold)} .tk b.cyan{color:var(--cyan)}
-  .tk b.red{color:var(--red)} .tk b.grn{color:var(--grn)}
-  .tk .thead{color:var(--sec)}
-  .tk .tl.pink{color:var(--pink)} .tk .tl.red{color:var(--red)}
-  .tsep{color:var(--dim); font-size:9px}
-  #online-pin{position:absolute; top:0; right:0; bottom:0; width:74px; z-index:2;
-    background:#000; border-left:1px solid rgba(255,255,255,.07);
-    display:flex; align-items:center; justify-content:center; gap:6px;
-    font-family:var(--mono); font-size:9px; letter-spacing:.18em; color:var(--grn)}
-  #online-pin .odot{width:6px; height:6px; border-radius:50%; background:var(--grn);
-    box-shadow:0 0 6px var(--grn); animation:pulse-dot 1.8s ease-in-out infinite}
   /* ---- mobile: map stays the hero, panels float and collapse ---- */
   @media (max-width:720px){
     #topbar{height:48px; padding:7px 10px 0; gap:12px}
     #topbar .wordmark{font-size:13.5px}
     #topbar .sub, #topbar .zulu-stat, #topbar .ent-stat{display:none}
     .stat .v{font-size:13px}
-    #layers-card{top:56px; left:8px; right:8px; width:auto;
-      max-height:calc(100dvh - 56px - 58px)}
-    #zoomctl{top:56px; right:8px}
-    #detail{left:0; right:0; bottom:50px; width:auto; max-height:55dvh;
+    #layers-card{top:56px; left:8px; right:8px; width:auto; z-index:1100;
+      max-height:calc(100dvh - 56px - 44px)}
+    #infocol{top:106px; left:8px; right:8px; width:auto}
+    #zoomctl{top:56px; right:8px; transform:none}
+    #detail{left:0; right:0; bottom:26px; width:auto; max-height:55dvh;
       border-radius:12px 12px 0 0; border-left:none; border-right:none; border-bottom:none}
-    #viewswitch{left:8px; bottom:58px}
+    #viewswitch{left:8px; bottom:34px}
     #statusbar .srcs{display:none}
-    #statusbar{bottom:24px; padding:0 8px}
-    .leaflet-bottom .leaflet-control{margin-bottom:52px}
+    #statusbar{bottom:0; padding:0 8px}
+    .leaflet-bottom .leaflet-control{margin-bottom:34px}
   }
 </style>
 </head>
@@ -216,13 +264,13 @@
   </div>
   <div class="spacer"></div>
   <div class="stat ent-stat"><div class="v grn" id="ent-count">0</div><div class="l">ENTITIES</div></div>
-  <div class="stat"><div class="v">10</div><div class="l">LAYERS</div></div>
+  <div class="stat"><div class="v">11</div><div class="l">LAYERS</div></div>
   <div class="stat"><div class="v" id="clock-mmt">--:--:--</div><div class="l">MYANMAR · MMT</div></div>
   <div class="stat zulu-stat"><div class="z" id="clock-zulu">--:--:--Z</div><div class="l">ZULU</div></div>
   <div class="statusbox"><span class="livedot"></span>STATUS: LIVE</div>
 </div>
 
-<div id="layers-card" class="fpanel">
+<div id="layers-card" class="fpanel shoot" style="--shoot-delay:-2s;--shoot-dur:11s">
   <div id="layers-head">
     <span class="t">LAYERS</span>
     <span class="tot" id="lh-total">0 ENT</span>
@@ -234,13 +282,35 @@
   </div>
   <div id="layers-body">
     <div id="layers"></div>
-    <div id="news-sec">
-      <div class="nh">LATEST HEADLINES — GDELT 24H</div>
-      <div id="newslist"><div class="newsitem">Loading…</div></div>
+    <div id="card-foot">River discharge is GloFAS modelled data at the nearest grid cell, not a gauge reading.
+      Live layers poll every 60 s; snapshot files are re-read every 60 s when this page is served over HTTP.</div>
+  </div>
+</div>
+
+<div id="infocol">
+  <div id="news-card" class="fpanel shoot infocard" style="--shoot-delay:-6s;--shoot-dur:13s">
+    <div class="ic-head" id="news-head">
+      <span class="ic-t" style="color:var(--pink)">NEWS — MYANMAR</span>
+      <span class="ic-up" id="news-updated">—</span>
+      <span class="ic-chev"></span>
     </div>
-    <div id="card-foot">USD/MMK is the reference rate — the street rate in Myanmar differs.
-      River discharge is GloFAS modelled data at the nearest grid cell, not a gauge reading.
-      Snapshot layers refresh when the collector runs; live layers poll every 120 s.</div>
+    <div class="ic-sum" id="news-sum">Loading headlines…</div>
+    <div class="ic-body"><div id="newslist"><div class="newsitem">Loading…</div></div></div>
+  </div>
+  <div id="markets-card" class="fpanel shoot infocard" style="--shoot-delay:-1s;--shoot-dur:9.5s">
+    <div class="ic-head" id="markets-head">
+      <span class="ic-t" style="color:var(--gold)">MARKETS</span>
+      <span class="ic-up" id="markets-updated">—</span>
+      <span class="ic-chev"></span>
+    </div>
+    <div class="ic-sum" id="markets-sum">GOLD —</div>
+    <div class="ic-body">
+      <div class="mkrow"><span class="mk-l">GOLD · XAU</span><span class="mk-v gold" id="mk-gold">—</span><span class="mk-at" id="mk-gold-at"></span></div>
+      <div class="mkrow"><span class="mk-l">USD / MMK</span><span class="mk-v cyan" id="mk-mmk">—</span><span class="mk-at" id="mk-mmk-at"></span></div>
+      <div class="mkrow"><span class="mk-l">BRENT</span><span class="mk-v" id="mk-brent">—</span><span class="mk-at" id="mk-brent-at"></span></div>
+      <div class="mkrow"><span class="mk-l">WTI</span><span class="mk-v" id="mk-wti">—</span><span class="mk-at" id="mk-wti-at"></span></div>
+      <div class="mk-note">USD/MMK is the reference rate — the street rate in Myanmar differs. Oil prices come from the collector snapshot; gold and FX poll live every 60 s.</div>
+    </div>
   </div>
 </div>
 
@@ -254,17 +324,12 @@
   <button id="vs-sat" type="button">SAT</button>
 </div>
 
-<div id="detail" class="fpanel"><span class="x" id="detail-x">×</span><div id="detail-body"></div></div>
+<div id="detail" class="fpanel shoot" style="--shoot-delay:-8s;--shoot-dur:14s"><span class="x" id="detail-x">×</span><div id="detail-body"></div></div>
 
 <div id="statusbar">
   <span class="pos" id="cursorpos">LAT — · LON —</span>
   <span id="zoomlvl">ZOOM 6</span>
-  <span class="srcs">SOURCES: USGS · NASA FIRMS · ADSB.LOL · OPEN-METEO · GLOFAS · CELESTRAK · GDELT · ER-API · GOLD-API · YAHOO FINANCE</span>
-</div>
-
-<div id="tickerbar">
-  <div id="ticker-viewport"><div id="ticker-track"></div></div>
-  <div id="online-pin"><span class="odot"></span>ONLINE</div>
+  <span class="srcs">SOURCES: USGS · NASA FIRMS · ADSB.LOL · OPEN-METEO · GLOFAS · CELESTRAK · GDELT · ER-API · GOLD-API · YAHOO FINANCE · LTA · LLM · MLIT</span>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -273,18 +338,26 @@
 "use strict";
 /* Myanmar OSINT dashboard.
    Data strategy (matches collector/collect.py + JARVIS_API.md):
-   - CORS-verified feeds are fetched LIVE from the browser:
-     USGS earthquakes, GDELT news, USD/MMK (er-api), gold (gold-api.com).
-     If a live fetch fails, the layer falls back to its data/*.json snapshot.
+   - CORS-verified feeds are fetched LIVE from the browser, polled
+     every 60 s: USGS earthquakes, GDELT news, USD/MMK (er-api),
+     gold (gold-api.com). If a live fetch fails, the layer falls back
+     to its data/*.json snapshot.
    - The rest are read from collector snapshots in data/*.json:
-     fires (NASA FIRMS), flights (adsb.lol), weather + rivers (Open-Meteo),
-     satellites (CelesTrak TLE), oil (Yahoo via collector), ships, cctv.
-   Snapshot files are re-read every 120 s, so a collector running on a
-   timer keeps this view current. Satellite positions are computed
-   client-side from the TLE snapshot with satellite.js. */
+     fires (NASA FIRMS), flights (adsb.lol), weather + rivers
+     (Open-Meteo), satellites (CelesTrak TLE), oil (Yahoo via
+     collector), ships, cctv, regional CCTV. When the page is served
+     over HTTP(S) the snapshot files are re-read every 60 s and
+     re-rendered in place; on file:// (standalone) the embedded
+     snapshot is used once, as before.
+   - Flights stay snapshot-only: browser-direct ADS-B was tested
+     2026-12-03 — api.airplanes.live answers 403 with no CORS header
+     and api.adsb.fi answers 404, so neither can feed the browser.
+   Satellite positions are computed client-side from the TLE snapshot
+   with satellite.js. */
 const BBOX = {latMin: 9.5, latMax: 28.6, lonMin: 92.0, lonMax: 101.2};
 const SEV_COLOR = {info:"#4da3ff", watch:"#ffd24d", warning:"#ff9f43", critical:"#EF4444"};
-const REFRESH_MS = 120000;
+const LIVE_POLL_MS = 60000;
+const SNAPSHOT_POLL_MS = 60000;
 
 const map = L.map("map", {zoomControl:false, attributionControl:true})
   .setView([19.0, 96.2], 6);
@@ -356,22 +429,64 @@ document.getElementById("layers-head").addEventListener("click", e => {
   if (e.target.closest(".pillbtn")) return;
   layersCard.classList.toggle("collapsed");
 });
+/* Info cards (NEWS / MARKETS) collapse from their headers; on narrow
+   screens they start collapsed to a one-line summary. */
+for (const cid of ["news", "markets"]){
+  const card = document.getElementById(cid + "-card");
+  document.getElementById(cid + "-head").addEventListener("click",
+    () => card.classList.toggle("collapsed"));
+  if (window.innerWidth < 720) card.classList.add("collapsed");
+}
 
 /* ------------------------------------------------------------- layers */
 const groups = {};   // layer -> L.layerGroup
 const state = {};    // layer -> {count, updated, mode, visible}
 const LAYER_DEFS = [
-  {id:"earthquakes", name:"EARTHQUAKES",    color:"#EF4444"},
-  {id:"fires",       name:"FIRES (FIRMS)",  color:"#ff9f43"},
-  {id:"flights",     name:"FLIGHTS (ADS-B)",color:"#22D3EE"},
-  {id:"weather",     name:"WEATHER",        color:"#ffd24d"},
-  {id:"rivers",      name:"RIVERS (GLOFAS)",color:"#4da3ff"},
-  {id:"satellites",  name:"SATELLITES",     color:"#00E676"},
-  {id:"news",        name:"NEWS (GDELT)",   color:"#EC4899"},
-  {id:"markets",     name:"MARKETS",        color:"#D4AF37"},
-  {id:"ships",       name:"SHIPS (AIS)",    color:"#b48cff"},
-  {id:"cctv",        name:"CCTV",           color:"#8fa6ba"},
+  {id:"earthquakes", name:"EARTHQUAKES",    color:"#EF4444", icon:"quake"},
+  {id:"fires",       name:"FIRES (FIRMS)",  color:"#ff9f43", icon:"flame"},
+  {id:"flights",     name:"FLIGHTS (ADS-B)",color:"#22D3EE", icon:"plane"},
+  {id:"weather",     name:"WEATHER",        color:"#ffd24d", icon:"weather"},
+  {id:"rivers",      name:"RIVERS (GLOFAS)",color:"#4da3ff", icon:"drop"},
+  {id:"satellites",  name:"SATELLITES",     color:"#00E676", icon:"satellite"},
+  {id:"news",        name:"NEWS (GDELT)",   color:"#EC4899", icon:"news"},
+  {id:"markets",     name:"MARKETS",        color:"#D4AF37", icon:"chart"},
+  {id:"ships",       name:"SHIPS (AIS)",    color:"#b48cff", icon:"ship"},
+  {id:"cctv",        name:"CCTV",           color:"#8fa6ba", icon:"camoutline"},
+  {id:"cctv_regional", name:"REGIONAL CCTV", color:"#00E676", icon:"camera"},
 ];
+/* ------------------------------------------- SVG pictogram icons */
+/* Hand-written simple silhouettes (24x24 viewBox, filled with
+   currentColor) so every layer reads as a picture, not a dot:
+   plane, flame, camera, satellite, seismic pulse, sun-cloud, drop,
+   ship, newspaper, bar chart. camoutline is the stroke-only camera
+   kept ready for the (empty) Myanmar CCTV layer. */
+const ICON_PATHS = {
+  plane: '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 1 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>',
+  flame: '<path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/>',
+  camera: '<path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>',
+  camoutline: '<path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" fill="none" stroke="currentColor" stroke-width="1.7"/>',
+  satellite: '<rect x="10.1" y="10.1" width="5.4" height="5.4" rx="1" transform="rotate(45 12.8 12.8)"/><rect x="2.6" y="4.4" width="7" height="4.4" rx="1" transform="rotate(45 6.1 6.6)"/><rect x="16.4" y="15.2" width="7" height="4.4" rx="1" transform="rotate(45 19.9 17.4)"/><path d="M10.9 14.7L8.7 16.9" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="17.6" r="1.3"/>',
+  quake: '<path d="M2 12h3.6l2-5.5 3.4 11 2.6-7.5 1.6 2H22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>',
+  weather: '<circle cx="17.2" cy="5.8" r="2.9"/><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.99 5.99 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/>',
+  drop: '<path d="M12 2.6s6.4 7 6.4 11.1a6.4 6.4 0 1 1-12.8 0C5.6 9.6 12 2.6 12 2.6z"/>',
+  ship: '<path d="M3.5 15.5l1.6 4.2h13.8l1.6-4.2-3.4.9H6.9l-3.4-.9zM11 3h2v9.5h-2V3zm2.2 1.6l4.6 6.2h-4.6V4.6zM9.9 7.2L6 12h3.9V7.2z"/>',
+  news: '<path fill-rule="evenodd" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/>',
+  chart: '<path d="M4 20V9.5h3.2V20H4zm6.4 0V4h3.2v16h-3.2zM16.8 20v-6.5H20V20h-3.2z"/>'
+};
+function svgStr(name, px){
+  return `<svg width="${px}" height="${px}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${ICON_PATHS[name] || ""}</svg>`;
+}
+/* Map marker: the pictogram on a dark backing disc with a soft glow
+   in the layer colour, so it reads on any basemap. `rotate` turns the
+   inner pictogram (flight heading). */
+function mkIcon(name, color, size, rotate){
+  const box = size || 28, inner = Math.max(12, Math.round(box * 0.64));
+  return L.divIcon({className:"", iconSize:[box, box], iconAnchor:[box/2, box/2],
+    html:`<div class="mkicon" style="width:${box}px;height:${box}px;color:${color};` +
+      `border-color:${color}66;box-shadow:0 0 9px ${color}55, 0 1px 5px rgba(0,0,0,.6)">` +
+      `<span class="mkrot" style="transform:rotate(${rotate || 0}deg)">${svgStr(name, inner)}</span></div>`});
+}
+
 const panel = document.getElementById("layers");
 for (const def of LAYER_DEFS){
   state[def.id] = {count:0, updated:null, mode:"snapshot", visible:true};
@@ -382,10 +497,12 @@ for (const def of LAYER_DEFS){
   el.className = "layer"; el.id = "row-" + def.id;
   el.innerHTML = `<div class="r1"><span class="pill" style="background:${def.color}22">
       <span class="knob"></span></span>
+    <span class="lgicon" style="color:${def.color}">${svgStr(def.icon, 17)}</span>
     <span class="nm">${def.name}</span><span class="ct" id="ct-${def.id}">0</span></div>
     <div class="r2"><span class="up" id="up-${def.id}">—</span>
     <span class="badge" id="badge-${def.id}">SNAPSHOT</span></div>
-    <div class="note" id="note-${def.id}"></div>`;
+    <div class="note" id="note-${def.id}"></div>
+    <div class="chips" id="chips-${def.id}"></div>`;
   el.title = "Click to toggle layer";
   el.addEventListener("click", () => applyVisibility(def.id, !state[def.id].visible));
   panel.appendChild(el);
@@ -400,9 +517,9 @@ function applyVisibility(id, on){
   const s = state[id]; s.visible = on;
   document.getElementById("row-" + id).classList.toggle("off", !on);
   if (id === "news"){
-    document.getElementById("news-sec").style.display = on ? "" : "none";
+    document.getElementById("news-card").style.display = on ? "" : "none";
   } else if (id === "markets"){
-    document.getElementById("tickerbar").style.display = on ? "" : "none";
+    document.getElementById("markets-card").style.display = on ? "" : "none";
   } else if (groups[id]){
     if (on) groups[id].addTo(map); else map.removeLayer(groups[id]);
   }
@@ -419,6 +536,29 @@ document.getElementById("note-ships").textContent =
   "Not configured — needs a free AIS key (aisstream.io). No ship positions are shown until then.";
 document.getElementById("note-cctv").textContent =
   "0 public cameras in Myanmar. Government CCTV networks exist but their feeds are closed; nothing is published as a public live stream.";
+document.getElementById("note-cctv_regional").textContent =
+  "Thailand: live highway streams exist but their server certificate is broken — relay planned.";
+let regionalCams = [];
+function flyToCountry(country){
+  if (!state.cctv_regional.visible) applyVisibility("cctv_regional", true);
+  const pts = regionalCams
+    .filter(it => it.props && it.props.country === country)
+    .map(it => [it.lat, it.lon]);
+  if (!pts.length) return;
+  if (pts.length === 1) map.flyTo(pts[0], 12, {duration: 1.2});
+  else map.flyToBounds(L.latLngBounds(pts).pad(0.18), {duration: 1.2});
+}
+{
+  const chipsBox = document.getElementById("chips-cctv_regional");
+  for (const [code, country] of [["SG", "Singapore"], ["MY", "Malaysia"], ["JP", "Japan"]]){
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.textContent = code;
+    b.title = "Fly to " + country + " cameras";
+    b.addEventListener("click", e => { e.stopPropagation(); flyToCountry(country); });
+    chipsBox.appendChild(b);
+  }
+  chipsBox.classList.add("show");
+}
 
 function fmtTime(iso){
   if (!iso) return "—";
@@ -451,7 +591,12 @@ function esc(s){
   return String(s ?? "").replace(/[&<>"']/g,
     c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
+let detailTimer = null;
+function clearDetailTimer(){
+  if (detailTimer){ clearInterval(detailTimer); detailTimer = null; }
+}
 function showDetail(it, sourceName){
+  clearDetailTimer();
   const d = document.getElementById("detail");
   const sev = it.severity
     ? `<span class="sev" style="background:${SEV_COLOR[it.severity] || "#999"}">${it.severity.toUpperCase()}</span>` : "";
@@ -472,50 +617,58 @@ function showDetail(it, sourceName){
      <table>${rows}</table>`;
   d.style.display = "block";
 }
-document.getElementById("detail-x").addEventListener("click", () =>
-  document.getElementById("detail").style.display = "none");
+document.getElementById("detail-x").addEventListener("click", () => {
+  clearDetailTimer();
+  document.getElementById("detail").style.display = "none";
+});
 
-function plotItems(id, items, sourceName, markerFn){
+function plotItems(id, items, sourceName, markerFn, clickFn){
   const g = groups[id]; g.clearLayers();
   for (const it of items){
     if (it.lat === null || it.lon === null) continue;
     const m = markerFn(it);
-    m.on("click", () => showDetail(it, sourceName));
+    if (!m) continue;
+    m.on("click", () => (clickFn || showDetail)(it, sourceName));
     m.addTo(g);
   }
 }
-const sevMarker = (it, base) => L.circleMarker([it.lat, it.lon], {
-  radius: base || 6, color: SEV_COLOR[it.severity] || "#4da3ff",
-  weight: 1.5, fillColor: SEV_COLOR[it.severity] || "#4da3ff", fillOpacity: .55});
 
-/* --------------------------------------------------------------- ticker */
-const TICK = {gold:null, mmk:null, brent:null, wti:null};
-window._latestQuake = null;
-window._newsHeads = [];
-function buildTicker(){
-  const money = (v, dec) => v == null ? "—" :
-    "$" + Number(v).toLocaleString("en-US", {maximumFractionDigits:dec});
-  const parts = [];
-  parts.push(`<span class="tk"><span class="tl">GOLD XAU</span><b class="gold">${money(TICK.gold, 2)}/oz</b></span>`);
-  parts.push(`<span class="tk"><span class="tl">USD/MMK</span><b class="cyan">${TICK.mmk == null ? "—" : Number(TICK.mmk).toLocaleString("en-US", {maximumFractionDigits:0})}</b></span>`);
-  parts.push(`<span class="tk"><span class="tl">BRENT</span><b>${money(TICK.brent, 2)}</b></span>`);
-  parts.push(`<span class="tk"><span class="tl">WTI</span><b>${money(TICK.wti, 2)}</b></span>`);
-  const q = window._latestQuake;
-  parts.push(q
-    ? `<span class="tk"><span class="tl red">LATEST QUAKE</span><b class="red">M${q.props.mag} — ${esc(q.title)}</b></span>`
-    : `<span class="tk"><span class="tl">EARTHQUAKES</span><b class="grn">NO EARTHQUAKES IN MYANMAR TODAY</b></span>`);
-  for (const h of window._newsHeads)
-    parts.push(`<span class="tk"><span class="tl pink">NEWS</span><span class="thead">${esc(h)}</span></span>`);
-  const half = parts.join('<span class="tsep">//</span>');
-  document.getElementById("ticker-track").innerHTML =
-    half + '<span class="tsep">//</span>' + half + '<span class="tsep">//</span>';
+/* ----------------------------------------------------- markets card */
+const MKT = {gold:{v:null, at:null}, mmk:{v:null, at:null},
+             brent:{v:null, at:null}, wti:{v:null, at:null}};
+function fmtMoney(v, dec){
+  return v == null ? "—" :
+    "$" + Number(v).toLocaleString("en-US",
+      {minimumFractionDigits:dec, maximumFractionDigits:dec});
 }
-function setTicker(gold, mmk, brent, wti){
-  if (gold != null) TICK.gold = gold;
-  if (mmk != null) TICK.mmk = mmk;
-  if (brent != null) TICK.brent = brent;
-  if (wti != null) TICK.wti = wti;
-  buildTicker();
+function fmtClock(iso){
+  if (!iso) return "";
+  const d = new Date(iso); if (isNaN(d)) return "";
+  return d.toLocaleTimeString("en-GB", {timeZone:"Asia/Yangon",
+    hour:"2-digit", minute:"2-digit", hour12:false}) + " MMT";
+}
+function renderMarkets(){
+  document.getElementById("mk-gold").textContent =
+    MKT.gold.v == null ? "—" : fmtMoney(MKT.gold.v, 2) + "/oz";
+  document.getElementById("mk-mmk").textContent =
+    MKT.mmk.v == null ? "—" :
+      Number(MKT.mmk.v).toLocaleString("en-US", {maximumFractionDigits:0});
+  document.getElementById("mk-brent").textContent = fmtMoney(MKT.brent.v, 2);
+  document.getElementById("mk-wti").textContent = fmtMoney(MKT.wti.v, 2);
+  for (const k of ["gold", "mmk", "brent", "wti"])
+    document.getElementById("mk-" + k + "-at").textContent = fmtClock(MKT[k].at);
+  const stamps = Object.values(MKT).map(m => m.at).filter(Boolean).sort();
+  document.getElementById("markets-updated").textContent =
+    stamps.length ? fmtRow(stamps[stamps.length - 1]) : "—";
+  document.getElementById("markets-sum").textContent =
+    `GOLD ${MKT.gold.v == null ? "—" : fmtMoney(MKT.gold.v, 2) + "/oz"}` +
+    ` · USD/MMK ${MKT.mmk.v == null ? "—" :
+      Number(MKT.mmk.v).toLocaleString("en-US", {maximumFractionDigits:0})}`;
+}
+function setMarket(key, v, atIso){
+  if (v == null || isNaN(Number(v))) return;
+  MKT[key] = {v: Number(v), at: atIso || new Date().toISOString()};
+  renderMarkets();
 }
 
 /* ---------------------------------------------------------- snapshots */
@@ -568,13 +721,10 @@ function quakeMarkerFn(newest){
         icon: L.divIcon({className:"", iconSize:[38,38], iconAnchor:[19,19],
           html:'<div class="qpulse"></div>'})}).addTo(groups.earthquakes);
     }
-    return sevMarker(it, 3 + (it.props.mag || 0));
+    const size = Math.round(Math.min(42, 26 + (it.props.mag || 0) * 2.2));
+    return L.marker([it.lat, it.lon],
+      {icon: mkIcon("quake", SEV_COLOR[it.severity] || "#4da3ff", size)});
   };
-}
-function noteLatestQuake(items){
-  window._latestQuake = items.length
-    ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
-  buildTicker();
 }
 async function refreshQuakes(){
   const urls = [
@@ -590,44 +740,102 @@ async function refreshQuakes(){
       ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
     plotItems("earthquakes", items, "USGS (live)", quakeMarkerFn(newest));
     setRow("earthquakes", items.length, new Date().toISOString(), "live");
-    noteLatestQuake(items);
   } catch(e){
-    const doc = await snapshotLayer("earthquakes", it => sevMarker(it, 6));
-    if (doc){
-      setRow("earthquakes", doc.count ?? (doc.items || []).length, doc.fetched_at, "fallback");
-      noteLatestQuake(doc.items || []);
-    }
+    try {
+      const doc = await loadSnapshot("earthquakes");
+      const items = doc.items || [];
+      const newest = items.length
+        ? items.reduce((a, b) => (new Date(b.time) > new Date(a.time) ? b : a)) : null;
+      plotItems("earthquakes", items, "USGS (snapshot)", quakeMarkerFn(newest));
+      setRow("earthquakes", doc.count ?? items.length, doc.fetched_at, "fallback");
+    } catch(e2){ setRow("earthquakes", 0, null, "fallback"); }
   }
 }
 
 /* -------------------------------------------------------------- fires */
 function fireMarker(it){
-  // soft glow halo under the core dot (halo ignores pointer events)
-  L.circleMarker([it.lat, it.lon], {radius: 10, stroke:false,
+  // soft glow halo under the flame icon (halo ignores pointer events)
+  L.circleMarker([it.lat, it.lon], {radius: 13, stroke:false,
     fillColor:"#ff9f43", fillOpacity:.16, interactive:false}).addTo(groups.fires);
-  return L.circleMarker([it.lat, it.lon], {
-    radius: 3.5, color:"#ff9f43", weight:1,
-    fillColor: (it.props.frp_mw || 0) >= 50 ? "#ff5252" : "#ffb347", fillOpacity:.85});
+  const hot = (it.props.frp_mw || 0) >= 50;
+  return L.marker([it.lat, it.lon],
+    {icon: mkIcon("flame", hot ? "#ff5252" : "#ffb347", 26)});
 }
 
 /* ------------------------------------------------------------ flights */
 function planeMarker(it){
-  const rot = it.props.track || 0;
-  const icon = L.divIcon({className:"", iconSize:[16,16], iconAnchor:[8,8],
-    html:`<div class="planeicon" style="transform:rotate(${rot}deg)">▲</div>`});
-  return L.marker([it.lat, it.lon], {icon});
+  return L.marker([it.lat, it.lon],
+    {icon: mkIcon("plane", "#22D3EE", 28, it.props.track || 0)});
 }
 
 /* ------------------------------------------------------------ weather */
 function weatherMarker(it){
-  const icon = L.divIcon({className:"", iconSize:[86,34], iconAnchor:[43,17],
-    html:`<div class="wxicon"><small>${(it.props.city || "").toUpperCase()}</small>${it.props.temperature_c}°C</div>`});
+  const icon = L.divIcon({className:"", iconSize:[86,36], iconAnchor:[43,18],
+    html:`<div class="wxicon"><small>${(it.props.city || "").toUpperCase()}</small>` +
+      `<span class="wxrow"><span style="color:#ffd24d">${svgStr("weather", 13)}</span>${it.props.temperature_c}°C</span></div>`});
   return L.marker([it.lat, it.lon], {icon});
 }
 
 /* ------------------------------------------------------------- rivers */
-const riverMarker = it => L.circleMarker([it.lat, it.lon], {
-  radius: 7, color:"#4da3ff", weight:1.5, fillColor:"#4da3ff", fillOpacity:.5});
+const riverMarker = it => L.marker([it.lat, it.lon],
+  {icon: mkIcon("drop", "#4da3ff", 26)});
+
+/* ------------------------------------------- ships / Myanmar CCTV */
+/* Both layers are empty today (no AIS key; 0 public cameras in
+   Myanmar) — these markers keep their icons ready for when items
+   exist. */
+const shipMarker = it => L.marker([it.lat, it.lon],
+  {icon: mkIcon("ship", "#b48cff", 28)});
+const mmCamMarker = it => L.marker([it.lat, it.lon],
+  {icon: mkIcon("camoutline", "#8fa6ba", 28)});
+
+/* ----------------------------------------------------- regional CCTV */
+function camMarker(it){
+  return L.marker([it.lat, it.lon],
+    {icon: mkIcon("camera", "#00E676", 28)});
+}
+function showCameraDetail(it){
+  clearDetailTimer();
+  const d = document.getElementById("detail");
+  const p = it.props || {};
+  // Malaysia's LLM URLs are HMAC-signed: appending any query parameter
+  // invalidates the signature (verified — the signed URL answers 200,
+  // the same URL with &cb= answers 403). Cache-bust only unsigned URLs
+  // (Singapore snapshots, Japan's stable stills); signed URLs are
+  // re-assigned untouched and replaced wholesale on the next data cycle.
+  const signed = (p.url || "").includes("signature=");
+  const bust = u => signed ? u : u + (u.includes("?") ? "&" : "?") + "cb=" + Date.now();
+  document.getElementById("detail-body").innerHTML =
+    `<h2>${esc(it.title || "")}</h2>
+     <span class="livepill"><span class="livedot"></span>LIVE IMAGE</span>
+     <img class="camimg" id="cam-img" alt="Live traffic camera image">
+     <div class="feederr" id="cam-err">Feed image expired — it refreshes on the next data cycle.</div>
+     <div class="row">LAYER&nbsp;&nbsp; <b>REGIONAL CCTV</b></div>
+     <div class="row">PLACE&nbsp;&nbsp;&nbsp; <b>${esc(p.city || "")}, ${esc(p.country || "")}</b></div>
+     <div class="row">COORDS&nbsp; <b>${Number(it.lat).toFixed(4)}, ${Number(it.lon).toFixed(4)}</b></div>
+     <div class="row">IMAGE&nbsp;&nbsp; <b>${esc(fmtTime(it.time))}</b></div>
+     <div class="row">SOURCE&nbsp; <b>${esc(p.source || "")}</b></div>
+     <div class="sum">${esc(it.summary || "")}</div>`;
+  d.style.display = "block";
+  const img = document.getElementById("cam-img");
+  const err = document.getElementById("cam-err");
+  img.onload = () => { img.style.display = "block"; err.style.display = "none"; };
+  img.onerror = () => { img.style.display = "none"; err.style.display = "block"; };
+  const load = () => { img.src = bust(p.url); };
+  load();
+  detailTimer = setInterval(load, Math.max(15, p.refresh_s || 300) * 1000);
+}
+async function refreshRegionalCctv(){
+  try {
+    const doc = await loadSnapshot("cctv_regional");
+    regionalCams = doc.items || [];
+    plotItems("cctv_regional", regionalCams, doc.source && doc.source.name,
+      camMarker, it => showCameraDetail(it));
+    setRow("cctv_regional", doc.count ?? regionalCams.length,
+      doc.fetched_at, "snapshot");
+    return doc;
+  } catch(e){ setRow("cctv_regional", 0, null, "snapshot"); return null; }
+}
 
 /* --------------------------------------------------------- satellites */
 let satRecords = [];
@@ -666,9 +874,7 @@ function tickSatellites(){
       const disp = {...it, lat, lon,
         props: {...it.props, altitude_km: Math.round(geo.height),
                 computed_at: now.toISOString()}};
-      const icon = L.divIcon({className:"", iconSize:[10,10], iconAnchor:[5,5],
-        html:`<div class="saticon">◆</div>`});
-      const m = L.marker([lat, lon], {icon});
+      const m = L.marker([lat, lon], {icon: mkIcon("satellite", "#00E676", 24)});
       m.on("click", () => showDetail(disp, "CelesTrak TLE + satellite.js"));
       m.addTo(g);
     } catch(e){ /* decayed/bad TLE — skip */ }
@@ -679,14 +885,23 @@ function tickSatellites(){
 }
 
 /* --------------------------------------------------------------- news */
-function renderNews(items){
+function relTime(iso){
+  if (!iso) return "";
+  const s = (Date.now() - new Date(iso).getTime()) / 1000;
+  if (!(s >= 0)) return "";
+  if (s < 3600) return Math.max(1, Math.round(s / 60)) + "m ago";
+  if (s < 86400) return Math.round(s / 3600) + "h ago";
+  return Math.round(s / 86400) + "d ago";
+}
+function renderNews(items, stampIso){
   const box = document.getElementById("newslist");
-  window._newsHeads = items.slice(0, 5).map(it => it.title);
-  buildTicker();
+  document.getElementById("news-updated").textContent = fmtRow(stampIso);
+  document.getElementById("news-sum").textContent = items.length
+    ? items[0].title : "No Myanmar articles in the last 24 h.";
   if (!items.length){ box.innerHTML = `<div class="newsitem">No Myanmar articles in the last 24 h.</div>`; return; }
-  box.innerHTML = items.slice(0, 25).map(it =>
+  box.innerHTML = items.slice(0, 6).map(it =>
     `<div class="newsitem"><a href="${esc(it.props.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-     <div class="meta">${esc(it.props.domain || "")} · ${esc(fmtTime(it.time))}</div></div>`).join("");
+     <div class="meta">${esc(it.props.domain || "")} · ${esc(relTime(it.time))}</div></div>`).join("");
 }
 async function refreshNews(){
   const url = "https://api.gdeltproject.org/api/v2/doc/doc?query=Myanmar&mode=ArtList&maxrecords=25&format=json&sort=DateDesc&timespan=24h";
@@ -699,12 +914,12 @@ async function refreshNews(){
       return {title: a.title, time: iso,
         props:{url: a.url, domain: a.domain}};
     });
-    renderNews(items);
+    renderNews(items, new Date().toISOString());
     setRow("news", items.length, new Date().toISOString(), "live");
   } catch(e){
     try {
       const doc = await loadSnapshot("news");
-      renderNews(doc.items || []);
+      renderNews(doc.items || [], doc.fetched_at);
       setRow("news", (doc.items || []).length, doc.fetched_at, "fallback");
     } catch(e2){ /* keep last list */ }
   }
@@ -712,27 +927,28 @@ async function refreshNews(){
 
 /* ------------------------------------------------------------ markets */
 async function refreshMarkets(){
-  let snapAt = null;
+  let snapAt = null, liveOk = false;
   // Oil always comes from the collector snapshot (Yahoo has no open CORS).
   try {
     const doc = await loadSnapshot("markets");
     snapAt = doc.fetched_at;
     const by = {}; for (const it of doc.items || []) by[it.id] = it;
-    setTicker(null, null,
-      by["markets:bz"] && by["markets:bz"].props.price,
-      by["markets:cl"] && by["markets:cl"].props.price);
+    if (by["markets:bz"]) setMarket("brent", by["markets:bz"].props.price, snapAt);
+    if (by["markets:cl"]) setMarket("wti", by["markets:cl"].props.price, snapAt);
     window._snapMarkets = by;
-  } catch(e){ /* ticker keeps last values */ }
+  } catch(e){ /* card keeps last values */ }
   // FX + gold are CORS-open: fetch live, fall back to snapshot values.
   try {
     const fx = await (await fetch("https://open.er-api.com/v6/latest/USD")).json();
-    setTicker(null, fx.rates && fx.rates.MMK, null, null);
-  } catch(e){ const b = window._snapMarkets; if (b && b["markets:usd-mmk"]) setTicker(null, b["markets:usd-mmk"].props.rate, null, null); }
+    if (fx.rates && fx.rates.MMK){
+      setMarket("mmk", fx.rates.MMK, new Date().toISOString()); liveOk = true;
+    }
+  } catch(e){ const b = window._snapMarkets; if (b && b["markets:usd-mmk"]) setMarket("mmk", b["markets:usd-mmk"].props.rate, snapAt); }
   try {
     const g = await (await fetch("https://api.gold-api.com/price/XAU")).json();
-    setTicker(g.price, null, null, null);
-  } catch(e){ const b = window._snapMarkets; if (b && b["markets:xau-usd"]) setTicker(b["markets:xau-usd"].props.price, null, null, null); }
-  setRow("markets", 4, snapAt || new Date().toISOString(), "live");
+    if (g.price){ setMarket("gold", g.price, new Date().toISOString()); liveOk = true; }
+  } catch(e){ const b = window._snapMarkets; if (b && b["markets:xau-usd"]) setMarket("gold", b["markets:xau-usd"].props.price, snapAt); }
+  setRow("markets", 4, snapAt || new Date().toISOString(), liveOk ? "live" : "snapshot");
 }
 
 /* --------------------------------------------------------------- clock */
@@ -745,30 +961,44 @@ function tickClock(){
 }
 
 /* ------------------------------------------------------------ refresh */
+/* Snapshot layers only: re-read data/*.json and re-render in place.
+   Layer on/off state lives in the layer groups + row state, the
+   detail card is plain DOM, and the map view is never touched here,
+   so all three survive a re-render. */
 async function refreshSnapshots(){
   await snapshotLayer("fires", fireMarker);
   await snapshotLayer("flights", planeMarker);
   await snapshotLayer("weather", weatherMarker);
   await snapshotLayer("rivers", riverMarker);
-  await snapshotLayer("ships", () => null);
-  await snapshotLayer("cctv", () => null);
+  await snapshotLayer("ships", shipMarker);
+  await snapshotLayer("cctv", mmCamMarker);
+  await refreshRegionalCctv();
   await loadSatellites();
+}
+/* Browser-live layers (CORS-verified feeds): 60 s poll. */
+async function refreshLive(){
+  await refreshQuakes();
+  await refreshNews();
   await refreshMarkets();
 }
 async function refreshAll(){
   tickClock();
-  await refreshQuakes();
-  await refreshNews();
+  await refreshLive();
   await refreshSnapshots();
 }
-buildTicker();
+renderMarkets();
 refreshAll();
 tickSatellites();
 updateTerminator();
 setInterval(tickClock, 1000);
 setInterval(tickSatellites, 5000);
 setInterval(updateTerminator, 60000);
-setInterval(refreshAll, REFRESH_MS);
+setInterval(refreshLive, LIVE_POLL_MS);
+/* Snapshot re-reads only make sense when the files are actually
+   served (and can change under us); on file:// the standalone keeps
+   its embedded snapshot and never fires a doomed fetch. */
+if (location.protocol === "http:" || location.protocol === "https:")
+  setInterval(refreshSnapshots, SNAPSHOT_POLL_MS);
 </script>
 </body>
 </html>

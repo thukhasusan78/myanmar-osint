@@ -1,0 +1,289 @@
+{
+ "layer": "cctv_regional",
+ "source": {
+  "name": "Regional traffic CCTV — LTA (SG) · LLM (MY) · MLIT (JP)",
+  "url": "https://api.data.gov.sg/v1/transport/traffic-images"
+ },
+ "fetched_at": "2026-12-03T10:47:06Z",
+ "count": 14,
+ "items": [
+  {
+   "id": "cctv_regional:sg-lta-2701",
+   "layer": "cctv_regional",
+   "lat": 1.447023728,
+   "lon": 103.7716543,
+   "title": "LTA Camera 2701 — Woodlands Causeway approach",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 2701 (Woodlands Causeway approach). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Woodlands",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/dd807912-94b6-4bab-b918-a5c7f656a4dc.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "2701"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-2702",
+   "layer": "cctv_regional",
+   "lat": 1.445554109,
+   "lon": 103.7683397,
+   "title": "LTA Camera 2702 — Woodlands Checkpoint area",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 2702 (Woodlands Checkpoint area). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Woodlands",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/4b9856e2-b4df-4039-a3f8-576870675ee7.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "2702"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-2704",
+   "layer": "cctv_regional",
+   "lat": 1.429588536,
+   "lon": 103.769311,
+   "title": "LTA Camera 2704 — Woodlands / BKE",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 2704 (Woodlands / BKE). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Woodlands",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/e995eaa3-46b6-4e59-bde3-a3a604ad23e6.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "2704"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-4703",
+   "layer": "cctv_regional",
+   "lat": 1.348697862,
+   "lon": 103.6350413,
+   "title": "LTA Camera 4703 — Tuas Checkpoint area",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 4703 (Tuas Checkpoint area). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Tuas",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/4f60e34b-82f5-41ae-8743-14806b433557.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "4703"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-4712",
+   "layer": "cctv_regional",
+   "lat": 1.341244001,
+   "lon": 103.6439134,
+   "title": "LTA Camera 4712 — Tuas Second Link area",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 4712 (Tuas Second Link area). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Tuas",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/e77bdf2a-9943-4b3b-af52-4a435bd59d5a.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "4712"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-4713",
+   "layer": "cctv_regional",
+   "lat": 1.347645829,
+   "lon": 103.6366955,
+   "title": "LTA Camera 4713 — Tuas Checkpoint area",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 4713 (Tuas Checkpoint area). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Tuas",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/79942704-0437-4ffb-b2b2-6075bc19f879.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "4713"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-4798",
+   "layer": "cctv_regional",
+   "lat": 1.25999999687243,
+   "lon": 103.823611110166,
+   "title": "LTA Camera 4798 — Sentosa Gateway",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 4798 (Sentosa Gateway). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Sentosa",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/56cb1b3a-c7f0-4ae2-abdb-701ca7e26ffc.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "4798"
+   }
+  },
+  {
+   "id": "cctv_regional:sg-lta-4799",
+   "layer": "cctv_regional",
+   "lat": 1.26027777363278,
+   "lon": 103.823888890049,
+   "title": "LTA Camera 4799 — Sentosa Gateway",
+   "time": "2026-12-03T10:46:20Z",
+   "severity": null,
+   "summary": "Live traffic still from Singapore LTA camera 4799 (Sentosa Gateway). One-time snapshot URL from the data.gov.sg API; the collector re-polls the API every run.",
+   "props": {
+    "country": "Singapore",
+    "city": "Sentosa",
+    "kind": "image",
+    "url": "https://images.data.gov.sg/api/traffic-images/2026/12/dcda20eb-aa6d-4618-96ce-47e9bcad170c.jpg",
+    "refresh_s": 60,
+    "source": "Singapore LTA traffic images via data.gov.sg API",
+    "camera_id": "4799"
+   }
+  },
+  {
+   "id": "cctv_regional:my-llm-pls-cam-n5-menora-km260-nb",
+   "layer": "cctv_regional",
+   "lat": 4.6849,
+   "lon": 101.02992,
+   "title": "LLM Camera — PLUS North (N5) Menora Tunnel KM260 NB",
+   "time": "2026-12-03T10:42:42Z",
+   "severity": null,
+   "summary": "Live traffic still from LLM camera PLS CAM N5 MENORA KM260 NB (Ipoh, Perak). Signed image URL expires ~10-35 min after issue; the collector re-resolves it every run. Camera position is the named highway feature (verified).",
+   "props": {
+    "country": "Malaysia",
+    "city": "Ipoh, Perak",
+    "kind": "image",
+    "url": "https://cctv.llm.gov.my/cctv/image/PLS/UExTX0NBTV9ONV9NRU5PUkFfS00yNjBfTkIud2ViLmpwZw?expires=1796296638&signature=75f36cd30559fdb516fddc3c3b3e709ccf58558d705db6f0835ae359246548d3",
+    "refresh_s": 300,
+    "source": "Lembaga Lebuhraya Malaysia (LLM) — llm.gov.my/awam/cctv1 signed image feed (cctv.llm.gov.my)",
+    "geo": "verified",
+    "file_name": "PLS_CAM_N5_MENORA_KM260_NB.web.jpg",
+    "location_name": "PLS CAM N5 MENORA KM260 NB"
+   }
+  },
+  {
+   "id": "cctv_regional:my-llm-pls-cam-n5-sg-perak-rsa-nb",
+   "layer": "cctv_regional",
+   "lat": 4.7141,
+   "lon": 100.94441,
+   "title": "LLM Camera — PLUS North (N5) Sungai Perak RSA NB",
+   "time": "2026-12-03T10:42:42Z",
+   "severity": null,
+   "summary": "Live traffic still from LLM camera PLS CAM N5 SG PERAK RSA NB (Kuala Kangsar, Perak). Signed image URL expires ~10-35 min after issue; the collector re-resolves it every run. Camera position is the named highway feature (verified).",
+   "props": {
+    "country": "Malaysia",
+    "city": "Kuala Kangsar, Perak",
+    "kind": "image",
+    "url": "https://cctv.llm.gov.my/cctv/image/PLS/UExTX0NBTV9ONV9TR19QRVJBS19SU0FfTkIud2ViLmpwZw?expires=1796296638&signature=653cb72ba174aad890211756abe48573e1d06d5bcc044101743cef4caf9f5667",
+    "refresh_s": 300,
+    "source": "Lembaga Lebuhraya Malaysia (LLM) — llm.gov.my/awam/cctv1 signed image feed (cctv.llm.gov.my)",
+    "geo": "verified",
+    "file_name": "PLS_CAM_N5_SG_PERAK_RSA_NB.web.jpg",
+    "location_name": "PLS CAM N5 SG PERAK RSA NB"
+   }
+  },
+  {
+   "id": "cctv_regional:my-llm-klk-cam-genting-sempah-rsa-km38.5-wb",
+   "layer": "cctv_regional",
+   "lat": 3.35234,
+   "lon": 101.7919,
+   "title": "LLM Camera — KL-Karak (KLK) Genting Sempah RSA KM38.5 WB",
+   "time": "2026-12-03T10:42:25Z",
+   "severity": null,
+   "summary": "Live traffic still from LLM camera KLK CAM GENTING SEMPAH RSA KM38.5 WB (Bentong, Pahang). Signed image URL expires ~10-35 min after issue; the collector re-resolves it every run. Camera position is the named highway feature (approximate).",
+   "props": {
+    "country": "Malaysia",
+    "city": "Bentong, Pahang",
+    "kind": "image",
+    "url": "https://cctv.llm.gov.my/cctv/image/KLK/S0xLX0NBTV9HRU5USU5HX1NFTVBBSF9SU0FfS00zOC41X1dCLndlYi5qcGc?expires=1796296648&signature=ca2c1bd497c8cf981e1e32a1044673ed5d8b1e5ea8f9b9f1383e546b9777cb90",
+    "refresh_s": 300,
+    "source": "Lembaga Lebuhraya Malaysia (LLM) — llm.gov.my/awam/cctv1 signed image feed (cctv.llm.gov.my)",
+    "geo": "approximate",
+    "file_name": "KLK_CAM_GENTING_SEMPAH_RSA_KM38.5_WB.web.jpg",
+    "location_name": "KLK CAM GENTING SEMPAH RSA KM38.5 WB"
+   }
+  },
+  {
+   "id": "cctv_regional:jp-mlit-hokusei-a-19",
+   "layer": "cctv_regional",
+   "lat": 34.83974,
+   "lon": 136.31899,
+   "title": "MLIT Camera A-19 — Itaya IC (National Route 25 Meihan, 10.4 KP, uphill)",
+   "time": "2026-12-03T10:41:28Z",
+   "severity": null,
+   "summary": "Live traffic still from MLIT Hokusei office camera A-19 at Itaya IC, National Route 25 (Meihan), Kameyama, Mie. Stable URL; a new frame is published roughly every 10 minutes.",
+   "props": {
+    "country": "Japan",
+    "city": "Kameyama, Mie",
+    "kind": "image",
+    "url": "https://www.cbr.mlit.go.jp/hokusei/cctv/A-19.jpg",
+    "refresh_s": 600,
+    "source": "MLIT Chubu Regional Bureau, Hokusei National Highway Office — Meihan National Route live cameras",
+    "camera_id": "A-19"
+   }
+  },
+  {
+   "id": "cctv_regional:jp-mlit-hokusei-a-26",
+   "layer": "cctv_regional",
+   "lat": 34.83903,
+   "lon": 136.32324,
+   "title": "MLIT Camera A-26 — Itaya IC 1 (National Route 25 Meihan, 10.0 KP)",
+   "time": "2026-12-03T10:41:41Z",
+   "severity": null,
+   "summary": "Live traffic still from MLIT Hokusei office camera A-26 at Itaya IC, National Route 25 (Meihan), Kameyama, Mie. Stable URL; a new frame is published roughly every 10 minutes.",
+   "props": {
+    "country": "Japan",
+    "city": "Kameyama, Mie",
+    "kind": "image",
+    "url": "https://www.cbr.mlit.go.jp/hokusei/cctv/A-26.jpg",
+    "refresh_s": 600,
+    "source": "MLIT Chubu Regional Bureau, Hokusei National Highway Office — Meihan National Route live cameras",
+    "camera_id": "A-26"
+   }
+  },
+  {
+   "id": "cctv_regional:jp-mlit-hokusei-a-27",
+   "layer": "cctv_regional",
+   "lat": 34.83939,
+   "lon": 136.31616,
+   "title": "MLIT Camera A-27 — Itaya IC 3 (National Route 25 Meihan, 10.8 KP)",
+   "time": "2026-12-03T10:41:06Z",
+   "severity": null,
+   "summary": "Live traffic still from MLIT Hokusei office camera A-27 at Itaya IC, National Route 25 (Meihan), Kameyama, Mie. Stable URL; a new frame is published roughly every 10 minutes.",
+   "props": {
+    "country": "Japan",
+    "city": "Kameyama, Mie",
+    "kind": "image",
+    "url": "https://www.cbr.mlit.go.jp/hokusei/cctv/A-27.jpg",
+    "refresh_s": 600,
+    "source": "MLIT Chubu Regional Bureau, Hokusei National Highway Office — Meihan National Route live cameras",
+    "camera_id": "A-27"
+   }
+  }
+ ],
+ "countries": {
+  "Singapore": 8,
+  "Malaysia": 3,
+  "Japan": 3
+ },
+ "note": "Singapore image URLs are one-time snapshots and Malaysia's are signed (expire ~10-35 min); the collector re-resolves both every run. Japan's MLIT URLs are stable (~10-min cycle). Thailand is excluded: DOH live highway streams exist but the streaming hosts' TLS certificate fails verification in browsers — relay planned. China and Laos publish no public traffic-camera feeds."
+}
