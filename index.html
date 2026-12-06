@@ -42,7 +42,7 @@
     box-shadow:inset 0 1px 0 rgba(255,255,255,.06), 0 14px 40px rgba(0,0,0,.62);
     backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px)}
   /* shooting star: a white streak that runs along the card's bottom
-     edge every --shoot-dur seconds (travel ~1.2 s, then invisible) */
+     edge every --shoot-dur seconds (travel ~3.3 s, then invisible) */
   .fpanel.shoot{overflow:hidden}
   #detail.fpanel.shoot{overflow-y:auto; overflow-x:hidden}
   .fpanel.shoot::after{content:""; position:absolute; left:-95px; bottom:0;
@@ -54,9 +54,9 @@
     animation:shoot var(--shoot-dur,11s) linear infinite;
     animation-delay:var(--shoot-delay,0s)}
   @keyframes shoot{0%{transform:translateX(0); opacity:0}
-    1.5%{opacity:1}
-    10%{transform:translateX(480px); opacity:1}
-    12%,100%{transform:translateX(480px); opacity:0}}
+    3%{opacity:1}
+    30%{transform:translateX(480px); opacity:1}
+    34%,100%{transform:translateX(480px); opacity:0}}
   @media (prefers-reduced-motion: reduce){
     .fpanel.shoot::after{animation:none; opacity:0}}
   /* ---- top bar ---- */
